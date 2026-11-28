@@ -1,0 +1,81 @@
+{
+ "slug": "igualar-a-cor-de-dois-clipes",
+ "dia": "2026-11-28",
+ "tipo": "educativo",
+ "titulo": "Por que seus clipes não combinam",
+ "perfil": "@andrstudios",
+ "legenda": "O que entrega edição amadora não é o corte, é a cor que pula de um clipe pro outro.\n\nO jeito que eu igualo: acerto o branco e o preto primeiro, depois a temperatura e o tom de pele, sempre olhando pra um clipe de referência.\n\nParece detalhe, mas é o que faz parecer a mesma câmera.\n\nOnde você mais sofre pra deixar bonito: cor ou áudio?\n\nSalva pra usar na próxima edição.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFontes: Blackmagic (DaVinci Resolve), Adobe (Premiere Pro).",
+ "fontes": [
+  {
+   "titulo": "Blackmagic — DaVinci Resolve (color)",
+   "url": "https://www.blackmagicdesign.com/products/davinciresolve/color"
+  },
+  {
+   "titulo": "Adobe — Premiere Pro (Lumetri Color)",
+   "url": "https://helpx.adobe.com/premiere-pro/using/lumetri-color-tools.html"
+  }
+ ],
+ "notas": "Educativo de edição/IA. Ilustrações próprias on-brand (diagramas em Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina (cores do site: fundo escuro, azul educativo, toque verde Matrix). Sem rosto de pessoa porque o 'assunto' é a própria técnica (regra 27/11: protagonista é o tema/Anderson/ref BR, nunca rosto desconhecido). Escolha autônoma: ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada e o Magnific é proibido para imagem, então usei ilustração própria no lugar de foto crua ou geração externa. Prompt copiável em inglês na lâmina 6 do carrossel de enquadramento.",
+ "slides": [
+  {
+   "texto": "Clipes que **não combinam**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/igualar-a-cor-de-dois-clipes/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Você junta dois clipes e um tá **azulado**, o outro **amarelado**.\n\nParece remendo, e o olho sacou na hora.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/igualar-a-cor-de-dois-clipes/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Passo 1: escolhe o clipe-**referência** (o que já tá mais bonito) e deixa ele como alvo.\n\nOs outros vão correr atrás dele, não o contrário.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/igualar-a-cor-de-dois-clipes/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Passo 2: iguala primeiro o **branco e o preto**.\n\nO ponto mais claro e o mais escuro têm que bater nos dois clipes. É a base de tudo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/igualar-a-cor-de-dois-clipes/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Passo 3: aí sim a **temperatura** (quente/frio) e o tom de pele.\n\nOlha sempre pra **pele**: ela denuncia na hora se a cor tá torta.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/igualar-a-cor-de-dois-clipes/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Atalho: no **DaVinci** tem o Shot Match, que iguala sozinho.\n\nNo CapCut e no Premiere dá no olho, com as rodas de sombra, meio e alta.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/igualar-a-cor-de-dois-clipes/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Cena igualada = parece a **mesma câmera, no mesmo dia**, não uma colagem.\n\nOnde você mais sofre: cor ou áudio?\n\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/igualar-a-cor-de-dois-clipes/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

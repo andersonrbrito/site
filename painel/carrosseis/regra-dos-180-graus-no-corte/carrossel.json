@@ -1,0 +1,77 @@
+{
+ "slug": "regra-dos-180-graus-no-corte",
+ "dia": "2026-11-28",
+ "tipo": "educativo",
+ "titulo": "Por que seu corte parece 'errado'",
+ "perfil": "@andrstudios",
+ "legenda": "Tem um corte que 'parece errado' e quase ninguém sabe explicar: é a regra dos 180°.\n\nExiste uma linha imaginária entre as pessoas da cena, e a câmera tem que ficar sempre de um lado só dela. Atravessou, inverteu quem olha pra quem, e o cérebro estranha na hora.\n\nVale até pra cena de diálogo feita com IA: é só manter cada um no mesmo lado nos dois prompts.\n\nVocê já conhecia a regra dos 180°?\n\nSalva pra lembrar na próxima cena de conversa.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: linguagem de cinema (regra do eixo / 180-degree rule).",
+ "fontes": [
+  {
+   "titulo": "180-degree rule (linguagem de cinema)",
+   "url": "https://en.wikipedia.org/wiki/180-degree_rule"
+  }
+ ],
+ "notas": "Educativo de edição/IA. Ilustrações próprias on-brand (diagramas em Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina (cores do site: fundo escuro, azul educativo, toque verde Matrix). Sem rosto de pessoa porque o 'assunto' é a própria técnica (regra 27/11: protagonista é o tema/Anderson/ref BR, nunca rosto desconhecido). Escolha autônoma: ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada e o Magnific é proibido para imagem, então usei ilustração própria no lugar de foto crua ou geração externa. Prompt copiável em inglês na lâmina 6 do carrossel de enquadramento.",
+ "slides": [
+  {
+   "texto": "A linha dos **180°**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/regra-dos-180-graus-no-corte/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Numa conversa, de repente os dois parecem olhar **pro mesmo lado**.\n\nO cérebro estranha e você não sabe dizer por quê.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/regra-dos-180-graus-no-corte/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Existe uma **linha imaginária** entre as duas pessoas.\n\nA regra: a câmera fica sempre **de um lado só** dessa linha.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/regra-dos-180-graus-no-corte/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Se você **atravessa a linha**, inverte quem olha pra quem.\n\nParece que a pessoa virou de lado sem motivo. É o corte que 'parece errado'.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/regra-dos-180-graus-no-corte/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Vale pra IA também: gerando cena de diálogo, mantém **o mesmo lado** nos dois prompts (ele à esquerda, ela à direita) pra bater.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/regra-dos-180-graus-no-corte/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Dá pra quebrar de propósito: cruza a linha com um plano de **movimento** no meio, mostrando a virada. Aí o olho acompanha.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/regra-dos-180-graus-no-corte/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Respeitar o eixo = diálogo que o olho **entende sozinho**, sem sentir que algo tá torto.\n\nVocê já tinha ouvido falar dessa regra?\n\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/regra-dos-180-graus-no-corte/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

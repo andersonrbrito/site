@@ -1,0 +1,81 @@
+{
+ "slug": "som-que-nao-estoura-no-reel",
+ "dia": "2026-11-28",
+ "tipo": "educativo",
+ "titulo": "Seu som estoura no celular dos outros",
+ "perfil": "@andrstudios",
+ "legenda": "Quase todo vídeo que 'parece amador' tem o mesmo problema: o som estoura no celular dos outros, mesmo soando ok no seu fone.\n\nO ajuste que eu faço: normalizo perto de -14 LUFS, ponho um limitador no teto e deixo a voz uns 6 dB na frente da trilha.\n\nÉ barato e ninguém repara, é só o som ficar parelho.\n\nQual te irrita mais: som baixo ou som estourado?\n\nSalva pra conferir antes de postar o próximo.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFontes: Meta (specs de mídia do Instagram), Blackmagic (DaVinci Resolve).",
+ "fontes": [
+  {
+   "titulo": "Meta — especificações de mídia do Instagram",
+   "url": "https://help.instagram.com/1038071743007909"
+  },
+  {
+   "titulo": "Blackmagic — DaVinci Resolve (Fairlight)",
+   "url": "https://www.blackmagicdesign.com/products/davinciresolve/fairlight"
+  }
+ ],
+ "notas": "Educativo de edição/IA. Ilustrações próprias on-brand (diagramas em Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina (cores do site: fundo escuro, azul educativo, toque verde Matrix). Sem rosto de pessoa porque o 'assunto' é a própria técnica (regra 27/11: protagonista é o tema/Anderson/ref BR, nunca rosto desconhecido). Escolha autônoma: ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada e o Magnific é proibido para imagem, então usei ilustração própria no lugar de foto crua ou geração externa. Prompt copiável em inglês na lâmina 6 do carrossel de enquadramento.",
+ "slides": [
+  {
+   "texto": "Som que **estoura**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/som-que-nao-estoura-no-reel/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "No seu fone tá perfeito. No celular dos outros **estoura e distorce**.\n\nÉ volume no grito, sem controle.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/som-que-nao-estoura-no-reel/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O que manda não é o 'volume', é o **loudness** (o quão alto soa no geral).\n\nO Instagram entrega perto de **-14 LUFS**. Passou muito disso, ele abaixa e achata.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/som-que-nao-estoura-no-reel/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Passo 1: **normaliza** o vídeo pra -14 LUFS e põe um **limitador** com teto em -1 dB.\n\nAssim nada estoura, nem no pico mais alto.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/som-que-nao-estoura-no-reel/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Passo 2: deixa a **voz na frente** e a trilha uns **6 dB abaixo**.\n\nSom tudo no mesmo volume vira pasta, ninguém entende a fala.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/som-que-nao-estoura-no-reel/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Onde fazer: CapCut e Premiere têm **normalizar / loudness** automático.\n\nNo DaVinci é o Normalize mirando -14 LUFS.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/som-que-nao-estoura-no-reel/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Som parelho = ninguém abaixa o celular no meio do seu vídeo.\n\nQual te irrita mais: som baixo ou som estourado?\n\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/som-que-nao-estoura-no-reel/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

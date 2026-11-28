@@ -1,0 +1,81 @@
+{
+ "slug": "enquadramento-no-prompt-de-ia",
+ "dia": "2026-11-28",
+ "tipo": "educativo",
+ "titulo": "A IA erra o enquadramento? Fala assim",
+ "perfil": "@andrstudios",
+ "legenda": "A IA não erra o enquadramento por ser burra, erra porque você não disse qual era.\n\nEu sempre falo três coisas no prompt: o tamanho do plano, a lente e a altura da câmera. Com isso ela para de sortear e entrega o plano que eu imaginei.\n\nO prompt pronto tá na lâmina 6, pode copiar.\n\nQual plano você mais usa nos seus vídeos?\n\nSalva pra colar no seu próximo prompt.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFontes: linguagem de câmera aplicada a prompt (Kling AI, Google Gemini / Nano Banana).",
+ "fontes": [
+  {
+   "titulo": "Kling AI",
+   "url": "https://klingai.com/"
+  },
+  {
+   "titulo": "Google — Gemini (Nano Banana)",
+   "url": "https://gemini.google.com/"
+  }
+ ],
+ "notas": "Educativo de edição/IA. Ilustrações próprias on-brand (diagramas em Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina (cores do site: fundo escuro, azul educativo, toque verde Matrix). Sem rosto de pessoa porque o 'assunto' é a própria técnica (regra 27/11: protagonista é o tema/Anderson/ref BR, nunca rosto desconhecido). Escolha autônoma: ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada e o Magnific é proibido para imagem, então usei ilustração própria no lugar de foto crua ou geração externa. Prompt copiável em inglês na lâmina 6 do carrossel de enquadramento.",
+ "slides": [
+  {
+   "texto": "Diga o **enquadramento**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/enquadramento-no-prompt-de-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Você pede 'um homem andando' e a IA te dá um plano qualquer: **longe demais** ou perto demais.\n\nFaltou dizer de onde a câmera olha.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/enquadramento-no-prompt-de-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "1) Diga o **tamanho do plano**: close-up, plano médio ou plano aberto.\n\nClose pra emoção, aberto pra mostrar o lugar. Só isso já muda tudo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/enquadramento-no-prompt-de-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "2) Diga a **lente**: 24mm (aberta, dramática), 50mm (natural) ou 85mm (rosto com fundo desfocado).\n\nÉ o que dá o 'cheiro' de cinema.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/enquadramento-no-prompt-de-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "3) Diga a **altura da câmera**: baixa (a pessoa fica imponente), na altura dos olhos (natural) ou alta (a pessoa fica pequena).",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/enquadramento-no-prompt-de-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Junta tudo num pedaço só do prompt (em inglês costuma funcionar melhor):\n\n**\"medium close-up, 85mm lens, eye level, shallow depth of field, cinematic\"**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/enquadramento-no-prompt-de-ia/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Enquadramento dito = a IA **para de sortear** e te entrega o plano que você viu na cabeça.\n\nQual plano você mais usa?\n\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/enquadramento-no-prompt-de-ia/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
