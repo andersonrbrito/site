@@ -280,7 +280,8 @@ export default async function aprovacoes({ sb, query, go }) {
   const paraInput = (iso) => { const d = iso ? new Date(iso) : new Date(Date.now() + 15 * 60e3); return new Date(d.getTime() - d.getTimezoneOffset() * 60e3).toISOString().slice(0, 16); };
   const agendarBtn = (a) => {
     const c = contaIg(a.perfil);
-    if (!c || isPdf(a.arquivo) || !midia(a).length) return null;
+    if (isPdf(a.arquivo) || !midia(a).length) return null;
+    if (!c) return h("a", { class: "btn btn-ghost btn-sm", href: "#/social?aba=contas", title: "Conecte o Instagram deste perfil para agendar direto" }, `Instagram de ${nome(a.perfil)} não conectado · Conectar`);
     return h("button", { class: "btn btn-sm ap-ok", type: "button", title: `Publica sozinho em ${c.name} no horário escolhido`, onclick: () => {
       const inp = h("input", { class: "input", type: "datetime-local", value: paraInput(a.sugestao_em && Date.parse(a.sugestao_em) > Date.now() ? a.sugestao_em : null) });
       const dlg = h("dialog", { class: "copy-dlg" }, h("b", null, `Agendar em ${c.name}`), h("p", { class: "muted small" }, a.titulo), inp,
@@ -299,7 +300,7 @@ export default async function aprovacoes({ sb, query, go }) {
     const [sl, sc] = ST[a.status] || ST.pendente;
     const decisao = a.status === "agendado"
       ? [a.ig_erro ? h("button", { class: "btn btn-sm ap-ok", type: "button", onclick: () => salvar(a, { ig_erro: null, ig_container: null }, "Vai tentar publicar de novo no próximo minuto.") }, "Tentar de novo") : null,
-         agendarBtn(a) && h("button", { class: "btn btn-ghost btn-sm", type: "button", onclick: () => agendarBtn(a).click() }, "Mudar horário"),
+         contaIg(a.perfil) && agendarBtn(a) && h("button", { class: "btn btn-ghost btn-sm", type: "button", onclick: () => agendarBtn(a).click() }, "Mudar horário"),
          h("button", { class: "btn btn-ghost btn-sm", type: "button", onclick: () => salvar(a, { status: "pendente", agendar_em: null, ig_erro: null, ig_container: null }, "Agendamento cancelado. Voltou para aprovação.") }, "Cancelar agendamento")]
       : a.status === "pendente" || a.status === "ajustar"
       ? [agendarBtn(a), h("button", { class: "btn btn-sm ap-ok", type: "button", onclick: () => salvar(a, { status: "aprovado", decidido_em: agora(), comentario: null }, "Aprovado. Está na aba Aprovados (publicar).") }, "Aprovar"),

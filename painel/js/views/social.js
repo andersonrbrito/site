@@ -134,7 +134,7 @@ async function rules(sb, refresh) {
 }
 
 async function accounts(sb, refresh) {
-  const { data } = await sb.from("meta_accounts").select("kind, account_id, name, expires_at, updated_at").order("updated_at", { ascending: false });
+  const { data } = await sb.from("meta_accounts").select("kind, account_id, name, expires_at, updated_at, perfil").order("updated_at", { ascending: false });
   const st = await callMeta(sb, "status").catch(() => ({}));
   const connect = (kind) => async (e) => {
     const b = e.currentTarget; b.disabled = true;
@@ -150,5 +150,13 @@ async function accounts(sb, refresh) {
         !ok && h("p", { class: "alert" }, kind === "instagram" ? "Falta colar a chave secreta do app do Instagram no Supabase (IG_APP_SECRET)." : "Falta colar a chave secreta do app da Meta no Supabase (FB_APP_SECRET)."),
         h("div", null, h("button", { class: "btn btn-sm", type: "button", disabled: !ok, onclick: connect(kind) }, acc.length ? "Reconectar" : "Conectar"))));
   };
-  return h("div", null, row("instagram", "Instagram · @andersonbrito.mp4", st.ig_secret), row("page", "Página do Facebook (comentários, Messenger e leads)", st.fb_secret));
+  const { data: pfs } = await sb.from("perfis").select("slug, handle").is("archived_at", null).order("handle");
+  const igs = (data || []).filter((a) => a.kind === "instagram");
+  const porPerfil = h("section", { class: "panel", style: { marginBottom: "16px" } },
+    h("div", { class: "panel-head" }, h("h2", { class: "mono grow" }, "Postar direto: Instagram de cada perfil")),
+    h("div", { class: "panel-body stack" },
+      h("p", { class: "muted small" }, "Só perfil conectado ganha o botão Agendar no AprovaçõeS_. Para conectar: entre no Instagram do perfil (no app ou em instagram.com) e clique em Conectar. O painel liga a conta ao perfil pelo @."),
+      ...(pfs || []).map((p) => { const c = igs.find((a) => a.perfil === p.slug); return h("div", { class: "flex" }, h("span", { class: "pd", style: { background: c ? "var(--accent)" : "var(--tx-4)" } }), h("b", { class: "grow" }, p.handle || p.slug), h("span", { class: "mono small" + (c ? "" : " muted") }, c ? "conectado" : "não conectado"), h("button", { class: "btn btn-sm" + (c ? " btn-ghost" : ""), type: "button", disabled: !st.ig_secret, onclick: connect("instagram") }, c ? "Reconectar" : "Conectar")); }),
+      ...igs.filter((a) => !a.perfil).map((a) => h("p", { class: "small", style: { color: "var(--danger)" } }, `${a.name} está conectado mas não bate com o @ de nenhum perfil do painel, então não agenda. Ajuste o @ do perfil em PerfiS_ e reconecte.`))));
+  return h("div", null, porPerfil, row("instagram", "Instagram (todas as contas conectadas)", st.ig_secret), row("page", "Página do Facebook (comentários, Messenger e leads)", st.fb_secret));
 }
