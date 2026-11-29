@@ -1,0 +1,81 @@
+{
+ "slug": "b-roll-de-ia-tapa-o-corte",
+ "dia": "2026-11-29",
+ "tipo": "educativo",
+ "titulo": "Tapa o corte feio com B-roll de IA",
+ "perfil": "@andrstudios",
+ "legenda": "O corte da fala ficou com aquele pulo feio na imagem? Tem um truque velho de TV pra isso.\n\nVocê cobre a emenda com uma imagem de apoio por 1 ou 2 segundos (o B-roll) e deixa o áudio da fala correndo por baixo. O olho não vê o salto.\n\nE se você não gravou nada a mais, dá pra gerar esse B-roll com IA a partir de um frame do próprio vídeo.\n\nVocê usa B-roll pra esconder corte?\n\nSalva pra usar no próximo corte.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: linguagem de cinema (corte de cobertura / cutaway).",
+ "fontes": [
+  {
+   "titulo": "Cutaway (filmmaking)",
+   "url": "https://en.wikipedia.org/wiki/Cutaway_(filmmaking)"
+  },
+  {
+   "titulo": "Kling AI — image to video (start/end frame)",
+   "url": "https://app.klingai.com/"
+  }
+ ],
+ "notas": "Educativo de edição/IA. Ilustrações próprias on-brand (Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina, nas cores do site (fundo escuro, grade de pontos, azul educativo #3D8BFF, verde Matrix, vermelho pro erro). Sem rosto de pessoa real porque o 'assunto' é a própria técnica (regra 27/11: protagonista é o tema/Anderson/ref BR, nunca rosto desconhecido) — os rostos da lâmina de exemplo são avatares esquemáticos, não pessoas. ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada (mesma situação de 28/11) e Magnific é proibido para imagem, então usei ilustração própria no lugar de foto crua. CTA do Kit sem preço (após 23/11). Prompt copiável em inglês na lâmina 5.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/b-roll-de-ia-tapa-o-corte/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Cortou a fala e ficou aquele **pulo** na imagem.\n\nChama jump cut: o olho vê o salto e sente que o vídeo tá picotado.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/b-roll-de-ia-tapa-o-corte/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Truque antigo da TV: **cobre o corte** com outra imagem por 1 ou 2 segundos.\n\nÉ o corte de cobertura (cutaway / B-roll). A emenda some embaixo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/b-roll-de-ia-tapa-o-corte/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "De onde tirar esse B-roll?\n\n• um detalhe da própria cena (mão, objeto, ambiente)\n• um plano que você gravou a mais\n• ou um clipe **gerado por IA**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/b-roll-de-ia-tapa-o-corte/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Sem material extra? Pega **1 frame** do seu vídeo e manda a IA criar o movimento (Kling, Seedance).\n\nPrompt: \"slow push-in on the hands typing, same room, cinematic\".",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/b-roll-de-ia-tapa-o-corte/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A regra de ouro: o **áudio da fala continua** por baixo. Só a imagem troca.\n\nAssim o corte some e a conversa não trava.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/b-roll-de-ia-tapa-o-corte/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Resultado: corte invisível e vídeo que **prende até o fim**.\n\nVocê usa B-roll nos seus cortes? Salva pra lembrar no próximo.\n\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/b-roll-de-ia-tapa-o-corte/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

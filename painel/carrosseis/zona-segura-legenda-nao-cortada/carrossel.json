@@ -1,0 +1,81 @@
+{
+ "slug": "zona-segura-legenda-nao-cortada",
+ "dia": "2026-11-29",
+ "tipo": "educativo",
+ "titulo": "Sua legenda tá sendo cortada e você nem viu",
+ "perfil": "@andrstudios",
+ "legenda": "Você capricha na legenda e no corte, mas no celular a interface do Reels/TikTok tampa parte do vídeo.\n\nTem uma zona morta: topo (perfil), base (legenda e botões) e a faixa da direita. A zona segura é o miolo da tela, e é ali que a legenda e o rosto precisam ficar.\n\nLiga as guias de margem, sobe a legenda uns 18% da base e testa postando como rascunho.\n\nJá tinha reparado na interface comendo seu texto?\n\nSalva pra conferir antes de postar o próximo reel.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: especificações de Reels da Meta (zona segura ~14% topo / ~35% base).",
+ "fontes": [
+  {
+   "titulo": "Instagram Reels safe zones (guia 2026)",
+   "url": "https://www.hopperhq.com/blog/instagram-reel-size/"
+  },
+  {
+   "titulo": "Adobe Express — safe zones for social media",
+   "url": "https://helpx.adobe.com/express/web/publish-and-share/share-to-social-media/optimize-your-design-for-social-media-using-social-safezones.html"
+  }
+ ],
+ "notas": "Educativo de edição/IA. Ilustrações próprias on-brand (Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina, nas cores do site (fundo escuro, grade de pontos, azul educativo #3D8BFF, verde Matrix, vermelho pro erro). Sem rosto de pessoa real porque o 'assunto' é a própria técnica (regra 27/11: protagonista é o tema/Anderson/ref BR, nunca rosto desconhecido) — os rostos da lâmina de exemplo são avatares esquemáticos, não pessoas. ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada (mesma situação de 28/11) e Magnific é proibido para imagem, então usei ilustração própria no lugar de foto crua. CTA do Kit sem preço (após 23/11). Diagramas de celular com zona morta (topo/base/direita) e zona segura verde no centro. Números conferidos por WebSearch: topo ~14%, base ~35%, laterais ~6% (specs de Reels da Meta).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zona-segura-legenda-nao-cortada/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Você caprichou na legenda e no corte, mas no celular a **interface tampa**.\n\nNome, legenda e botões entram por cima do seu vídeo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zona-segura-legenda-nao-cortada/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Toda rede tem uma **zona morta**:\n\n• topo ~14% (relógio, perfil)\n• base ~35% (legenda, botões)\n• a faixa da direita (curtir, comentar, enviar)",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zona-segura-legenda-nao-cortada/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A **zona segura** é o miolo da tela.\n\nMantém legenda, rosto e qualquer informação importante no centro, longe das bordas.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zona-segura-legenda-nao-cortada/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Como garantir:\n\n• liga as **guias de margem** (title/action safe) no editor\n• sobe a legenda uns 18% da base\n• nada importante colado na borda",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zona-segura-legenda-nao-cortada/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Testa antes: exporta **9:16 cheio** (1080x1920) e posta como rascunho pra ver onde a interface tampa de verdade.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zona-segura-legenda-nao-cortada/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Zona segura = ninguém perde sua mensagem.\n\nJá tinha reparado na interface comendo seu texto? Salva pra usar no próximo reel.\n\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zona-segura-legenda-nao-cortada/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "primeiro-e-ultimo-frame-controla-ia",
+ "dia": "2026-11-29",
+ "tipo": "educativo",
+ "titulo": "Controla o movimento da IA com 2 frames",
+ "perfil": "@andrstudios",
+ "legenda": "Gerou um vídeo de IA e ele fez um movimento que você não pediu? Com uma imagem só, a IA inventa o resto.\n\nO controle está em dar dois frames: o primeiro e o último. A IA só preenche o caminho entre eles (Kling, Seedance, Runway têm o campo de 'end frame').\n\nNo prompt, você descreve só o movimento contínuo entre os dois.\n\nVocê já tinha usado o último frame?\n\nSalva pra testar no próximo vídeo de IA.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: documentação do Kling (start/end frame).",
+ "fontes": [
+  {
+   "titulo": "Kling AI — start & end frames (quickstart)",
+   "url": "https://app.klingai.com/"
+  },
+  {
+   "titulo": "Kling 2.1 Pro: start and end frame (Leonardo docs)",
+   "url": "https://docs.leonardo.ai/docs/generate-with-kling-21-pro-using-start-and-end-frame"
+  }
+ ],
+ "notas": "Educativo de edição/IA. Ilustrações próprias on-brand (Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina, nas cores do site (fundo escuro, grade de pontos, azul educativo #3D8BFF, verde Matrix, vermelho pro erro). Sem rosto de pessoa real porque o 'assunto' é a própria técnica (regra 27/11: protagonista é o tema/Anderson/ref BR, nunca rosto desconhecido) — os rostos da lâmina de exemplo são avatares esquemáticos, não pessoas. ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada (mesma situação de 28/11) e Magnific é proibido para imagem, então usei ilustração própria no lugar de foto crua. CTA do Kit sem preço (após 23/11). Diagramas de interpolação A→B e mock de UI com 2 slots (início/fim). Prompt copiável na lâmina 6. Os rostos da lâmina 4 são avatares (círculo com traços), não pessoa real.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/primeiro-e-ultimo-frame-controla-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Gerou um vídeo de IA e ele fez um movimento **que você não pediu**?\n\nCom uma imagem só, a IA inventa o resto do caminho.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/primeiro-e-ultimo-frame-controla-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O controle tá em dar **dois frames**: o primeiro (início) e o último (fim).\n\nA IA só preenche o meio entre eles.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/primeiro-e-ultimo-frame-controla-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Exemplo simples:\n\nframe 1 = rosto sério, frame 2 = **sorrindo**.\n\nA IA faz a transição acontecer, sem surpresa no meio.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/primeiro-e-ultimo-frame-controla-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Onde fica (Kling, Seedance, Runway):\n\n• sobe a imagem de **início**\n• ativa 'end frame' / 'último quadro'\n• sobe a imagem de **fim**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/primeiro-e-ultimo-frame-controla-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "No prompt, descreve só o **movimento contínuo** entre os dois:\n\n\"camera slowly pushes in, subject turns head right, single continuous take\".",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/primeiro-e-ultimo-frame-controla-ia/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Resultado: o movimento **do jeito que você quis**, não o que a IA sorteou.\n\nVocê já tinha usado o último frame? Salva pra testar.\n\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/primeiro-e-ultimo-frame-controla-ia/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

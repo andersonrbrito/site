@@ -1,0 +1,81 @@
+{
+ "slug": "zoom-suave-ken-burns-na-foto",
+ "dia": "2026-11-29",
+ "tipo": "educativo",
+ "titulo": "Foto parada que respira (zoom com easing)",
+ "perfil": "@andrstudios",
+ "legenda": "Foto parada no vídeo é tela morta: o olho desgruda em 1 segundo.\n\nO truque é o efeito Ken Burns, um zoom lento de 5 a 10%. Mas o segredo não é o zoom, é a curva de velocidade: linear parece robô, ease in e out parece cinema.\n\nDois keyframes de escala e a suavização ligada já resolvem.\n\nQual foto do seu acervo ia ficar boa com isso?\n\nSalva pra usar na próxima sequência de fotos.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: efeito Ken Burns (linguagem de edição).",
+ "fontes": [
+  {
+   "titulo": "Ken Burns effect",
+   "url": "https://en.wikipedia.org/wiki/Ken_Burns_effect"
+  },
+  {
+   "titulo": "Easing / ease-in-out (animação)",
+   "url": "https://en.wikipedia.org/wiki/Inbetweening"
+  }
+ ],
+ "notas": "Educativo de edição/IA. Ilustrações próprias on-brand (Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina, nas cores do site (fundo escuro, grade de pontos, azul educativo #3D8BFF, verde Matrix, vermelho pro erro). Sem rosto de pessoa real porque o 'assunto' é a própria técnica (regra 27/11: protagonista é o tema/Anderson/ref BR, nunca rosto desconhecido) — os rostos da lâmina de exemplo são avatares esquemáticos, não pessoas. ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada (mesma situação de 28/11) e Magnific é proibido para imagem, então usei ilustração própria no lugar de foto crua. CTA do Kit sem preço (após 23/11). Diagramas: moldura de foto com setas de escala e comparação de curva linear x ease in/out.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zoom-suave-ken-burns-na-foto/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Foto parada no vídeo é **tela morta**.\n\nO olho desgruda em 1 segundo e a pessoa pula o seu conteúdo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zoom-suave-ken-burns-na-foto/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O movimento clássico (efeito Ken Burns): um **zoom lento** de 5 a 10% do início ao fim do plano.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zoom-suave-ken-burns-na-foto/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O segredo não é o zoom. É a **curva de velocidade**.\n\nLinear parece robô. Use ease in e out: começa devagar, acelera e freia no fim.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zoom-suave-ken-burns-na-foto/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Como fazer em qualquer editor:\n\n• 2 keyframes de **escala** (100% → 107%)\n• liga a suavização (Easy Ease)\n• dá pra misturar com um pan de leve",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zoom-suave-ken-burns-na-foto/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A direção muda a emoção:\n\n**zoom in** puxa pra dentro, pro sentimento.\n**zoom out** revela o contexto. Alterna pra não enjoar.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zoom-suave-ken-burns-na-foto/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Pronto: uma galeria de fotos vira sequência **com vida**.\n\nQual foto do seu acervo ia ficar boa com isso? Salva esse truque.\n\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/zoom-suave-ken-burns-na-foto/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
