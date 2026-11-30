@@ -1,0 +1,81 @@
+{
+ "slug": "ducking-a-musica-abaixa-na-fala",
+ "dia": "2026-11-30",
+ "tipo": "educativo",
+ "titulo": "A música engole a sua voz? Ducking resolve",
+ "perfil": "@andrstudios",
+ "legenda": "Põe uma trilha no vídeo e a música engole a sua voz? Subir o volume da voz na mão não resolve.\n\nO truque é o ducking: a música abaixa sozinha toda vez que você fala e volta quando você para. No Premiere é Essential Sound > Música > Ducking; CapCut e DaVinci têm o mesmo atalho. No código, o FFmpeg faz com sidechaincompress.\n\nVocê usava ducking ou mexia no volume na mão?\n\nSalva pra usar no próximo vídeo com trilha.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Ducking (Wikipedia) e Corel VideoStudio (Audio Ducking).",
+ "fontes": [
+  {
+   "titulo": "Ducking (audio) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ducking"
+  },
+  {
+   "titulo": "Corel VideoStudio — Audio Ducking",
+   "url": "https://help.corel.com/videostudio/v24/en/official-help/videostudio/h2-audio-ducking.html"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina, nas cores do site (fundo escuro #0B0C0E, grade de pontos verdes, brilho verde nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro). Sem rosto de pessoa real porque o assunto é a própria técnica (regra 27/11: o protagonista é o tema, nunca rosto desconhecido); glifos esquemáticos. ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. Capa com o título escrito na arte (texto da lâmina 1 vazio). CTA do Kit sem preço (após 23/11). Comando FFmpeg copiável na lâmina 6 (sidechaincompress).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ducking-a-musica-abaixa-na-fala/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Botou aquela trilha e agora a **música cobre a sua voz**?\n\nAumentar o volume da voz na mão não resolve: a hora que a música sobe, ela engole de novo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ducking-a-musica-abaixa-na-fala/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A solução chama **ducking**.\n\nA voz vira o chefe: toda vez que você fala, a música **abaixa sozinha**. Parou de falar, ela volta.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ducking-a-musica-abaixa-na-fala/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "No Premiere é 1 clique:\n\n**Essential Sound → Música → Ducking** e aponta pro clipe de diálogo.\n\nCapCut e DaVinci têm o mesmo atalho. No fundo é um compressor com sidechain na voz.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ducking-a-musica-abaixa-na-fala/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Os ajustes que importam:\n\n• **quanto abaixa** (uns -12 a -18 dB)\n• **sensibilidade** (quando dispara)\n• **ataque e soltura** (pra não dar solavanco)",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ducking-a-musica-abaixa-na-fala/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Pra quem edita no código, o FFmpeg faz direto:\n\n**ffmpeg -i musica.wav -i voz.wav -filter_complex \"[0][1]sidechaincompress\" out.wav**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ducking-a-musica-abaixa-na-fala/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Resultado: trilha o tempo todo e a **voz sempre na frente**.\n\nVocê já usava ducking ou mexia no volume na mão?\n\nSalva pra usar no próximo vídeo com trilha.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ducking-a-musica-abaixa-na-fala/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "trava-a-seed-pra-ia-nao-mudar-tudo",
+ "dia": "2026-11-30",
+ "tipo": "educativo",
+ "titulo": "Gerou a imagem certa e a IA mudou tudo? Trava a seed",
+ "perfil": "@andrstudios",
+ "legenda": "Gera a imagem perfeita, clica pra variar e a IA te dá outra pessoa? O que muda é a seed, o número que define o ruído inicial de cada geração.\n\nCopia a seed da imagem boa, cola na próxima e mantém prompt, resolução e modelo iguais. Aí muda uma coisa de cada vez e o personagem se mantém. Só lembra: a seed só vale dentro do mesmo modelo.\n\nVocê travava a seed ou gerava no chute?\n\nSalva pra manter teu personagem consistente.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Runway (What is an AI Image Seed) e Google Vertex AI (deterministic images).",
+ "fontes": [
+  {
+   "titulo": "Runway — What is an AI Image Seed?",
+   "url": "https://runwayml.com/resources/what-is-an-ai-image-seed"
+  },
+  {
+   "titulo": "Google Vertex AI — Generate deterministic images (seed)",
+   "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/generate-deterministic-images"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina, nas cores do site (fundo escuro #0B0C0E, grade de pontos verdes, brilho verde nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro). Sem rosto de pessoa real porque o assunto é a própria técnica (regra 27/11: o protagonista é o tema, nunca rosto desconhecido); glifos esquemáticos. ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. Capa com o título escrito na arte (texto da lâmina 1 vazio). CTA do Kit sem preço (após 23/11). Conceito de seed e passo a passo copiável nas lâminas 3 e 4.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/trava-a-seed-pra-ia-nao-mudar-tudo/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Você gera a imagem perfeita, clica de novo pra variar e **a IA te dá outra pessoa**.\n\nMesmo prompt, resultado sempre diferente. Parece aleatório porque é mesmo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/trava-a-seed-pra-ia-nao-mudar-tudo/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O que muda é a **seed**: o número que define o ruído inicial de cada geração.\n\nSem travar, a ferramenta sorteia uma nova toda vez.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/trava-a-seed-pra-ia-nao-mudar-tudo/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Pra fixar:\n\n1. gerou a imagem boa? **copia a seed** dela\n2. cola a **mesma seed** na próxima\n3. mantém **prompt, resolução e modelo** iguais",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/trava-a-seed-pra-ia-nao-mudar-tudo/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Agora muda **uma coisa de cada vez**:\n\nseed travada + só o prompt diferente = **mesma pessoa**, outra pose, outro cenário. É assim que se mantém o personagem.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/trava-a-seed-pra-ia-nao-mudar-tudo/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Alguns cuidados:\n\n• a seed só vale **dentro do mesmo modelo**\n• mudou resolução ou setting, a imagem muda\n• nem toda ferramenta deixa travar (confere antes)",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/trava-a-seed-pra-ia-nao-mudar-tudo/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Resultado: o **mesmo personagem** em toda cena, sem a IA reinventar o rosto.\n\nVocê já travava a seed ou gerava no chute?\n\nSalva pra manter teu personagem consistente.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/trava-a-seed-pra-ia-nao-mudar-tudo/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

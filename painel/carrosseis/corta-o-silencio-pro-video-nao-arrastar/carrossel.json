@@ -1,0 +1,81 @@
+{
+ "slug": "corta-o-silencio-pro-video-nao-arrastar",
+ "dia": "2026-11-30",
+ "tipo": "educativo",
+ "titulo": "Seu vídeo arrasta? Corta a respiração",
+ "perfil": "@andrstudios",
+ "legenda": "Seu vídeo de fala arrasta e o povo sai nos primeiros segundos? O vilão costuma ser a pausa: a respiração e o silêncio entre as frases.\n\nTira o silêncio e cola a fala que o ritmo aperta. Premiere tem Reduzir pausas na fala, CapCut tem Remover silêncios e o Descript corta cada pausa num clique (acima de uns 0,3s). Só não corta 100%: deixa uns respiros pra não ficar robótico.\n\nVocê corta o silêncio no automático ou na mão?\n\nSalva pra apertar teu próximo corte.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: edição baseada em texto do Premiere Pro (Adobe) e Descript.",
+ "fontes": [
+  {
+   "titulo": "Adobe — Edição baseada em texto no Premiere Pro",
+   "url": "https://helpx.adobe.com/premiere-pro/using/text-based-editing.html"
+  },
+  {
+   "titulo": "Descript — remover pausas e silêncios",
+   "url": "https://www.descript.com/"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina, nas cores do site (fundo escuro #0B0C0E, grade de pontos verdes, brilho verde nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro). Sem rosto de pessoa real porque o assunto é a própria técnica (regra 27/11: o protagonista é o tema, nunca rosto desconhecido); glifos esquemáticos. ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. Capa com o título escrito na arte (texto da lâmina 1 vazio). CTA do Kit sem preço (após 23/11). Ferramentas e atalhos reais de detecção de silêncio citados na lâmina 4.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corta-o-silencio-pro-video-nao-arrastar/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Seu vídeo de fala **arrasta** e o povo sai nos primeiros segundos?\n\nNa maioria das vezes o vilão são as **pausas**: a respiração e o silêncio entre uma frase e outra.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corta-o-silencio-pro-video-nao-arrastar/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A ideia é simples: **tira o silêncio e cola a fala**.\n\nO vídeo encurta, o ritmo aperta e a conversa não trava. É o que dá aquela sensação de não conseguir parar.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corta-o-silencio-pro-video-nao-arrastar/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Quase todo editor faz automático:\n\n• Premiere → **Reduzir pausas na fala**\n• CapCut → **Remover silêncios**\n• Descript → corta cada pausa num clique\n\nCorta o que passa de **~0,3s** de silêncio.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corta-o-silencio-pro-video-nao-arrastar/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Na mão também dá: olha a onda do áudio e **corta nos trechos retos** (onde não tem fala).\n\nÉ ali que mora o tempo morto.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corta-o-silencio-pro-video-nao-arrastar/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Só **não exagera**: deixa uns respiros curtos entre as ideias.\n\nCortar 100% do silêncio deixa a voz robótica e cansativa. Ritmo bom é apertado, mas ainda humano.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corta-o-silencio-pro-video-nao-arrastar/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Resultado: vídeo **enxuto** que segura até o fim e sobe a retenção.\n\nVocê corta o silêncio no automático ou na mão?\n\nSalva pra apertar teu próximo corte.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corta-o-silencio-pro-video-nao-arrastar/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

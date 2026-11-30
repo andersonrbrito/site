@@ -1,0 +1,81 @@
+{
+ "slug": "negative-prompt-tira-o-defeito",
+ "dia": "2026-11-30",
+ "tipo": "educativo",
+ "titulo": "A IA botou 6 dedos? Diz o que ela NÃO pode fazer",
+ "perfil": "@andrstudios",
+ "legenda": "A IA te entrega uma mão com 6 dedos e você fica gerando de novo sem fim? O problema quase sempre é o negative prompt vazio.\n\nVocê diz o que NÃO quer na imagem (deformed hands, extra fingers, warped text, logo, watermark) e a maioria dos vacilos some. Serve pra mão, texto torto, logo fantasma e desfoque.\n\nQual erro de IA mais te irrita: mão, texto ou rosto?\n\nSalva pra colar no teu próximo prompt.\nComenta KIT que eu te mando o link do Kit Editar com Claude.\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: guias de negative prompt (Picsart e CapCut Dreamina).",
+ "fontes": [
+  {
+   "titulo": "Picsart — How to master negative prompts for AI image generation",
+   "url": "https://picsart.com/tutorials/how-to-master-negative-prompts-for-ai-image-generation/"
+  },
+  {
+   "titulo": "CapCut — AI image negative prompts",
+   "url": "https://www.capcut.com/create/ai-image-negative-prompts"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow, 1400x787), UMA por lâmina feita para a etapa daquela lâmina, nas cores do site (fundo escuro #0B0C0E, grade de pontos verdes, brilho verde nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro). Sem rosto de pessoa real porque o assunto é a própria técnica (regra 27/11: o protagonista é o tema, nunca rosto desconhecido); glifos esquemáticos. ChatGPT pelo Chrome segue bloqueado para extrair a imagem gerada e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. Capa com o título escrito na arte (texto da lâmina 1 vazio). CTA do Kit sem preço (após 23/11). Prompt copiável em inglês na lâmina 4 (negative prompt).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/negative-prompt-tira-o-defeito/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "A IA te deu uma mão com **6 dedos**, texto embolado, aquele logo fantasma no canto.\n\nNão é só sorte ruim: é o que você **não disse** pra ela.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/negative-prompt-tira-o-defeito/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Todo gerador aceita duas listas:\n\n• o **prompt** (o que você quer)\n• o **negative prompt** (o que ele deve evitar)\n\nA maioria esquece a segunda.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/negative-prompt-tira-o-defeito/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O negativo que resolve 90% dos vacilos de mão e detalhe:\n\n**\"deformed hands, extra fingers, fused fingers, warped text, logo, watermark, blurry, lowres\"**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/negative-prompt-tira-o-defeito/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Termo teimoso? **repete** ele com variações pra pesar mais:\n\n\"extra fingers, too many fingers, deformed fingers\".\n\nEm Stable Diffusion dá pra forçar o peso: **(deformed fingers:1.5)**.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/negative-prompt-tira-o-defeito/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Não é só mão. O mesmo truque tira:\n\n• **texto torto** na placa ou tela\n• **logo e marca d'água** fantasma\n• **desfoque** e baixa qualidade",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/negative-prompt-tira-o-defeito/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Resultado: menos geração jogada fora e mão com **5 dedos** de primeira.\n\nQual erro de IA mais te irrita: mão, texto ou rosto?\n\nSalva pra colar no teu próximo prompt.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/negative-prompt-tira-o-defeito/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
