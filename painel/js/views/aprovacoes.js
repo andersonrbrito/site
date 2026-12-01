@@ -291,6 +291,15 @@ export default async function aprovacoes({ sb, query, go }) {
           h("button", { class: "btn", type: "button", onclick: async () => {
             const t = new Date(inp.value); if (isNaN(t)) return toast("Escolha data e hora.", { kind: "err" });
             dlg.close();
+            if (LOCAL) { // a função do Instagram busca a mídia no Supabase: sobe só agora, e ela apaga depois de publicar
+              toast("Subindo a mídia para o agendamento...");
+              for (const p of midia(a)) {
+                const r = await fetch("/_local/" + p).catch(() => null);
+                if (!r?.ok) continue;
+                const { error } = await sb.storage.from(BUCKET).upload(p, await r.blob(), { upsert: true });
+                if (error) return toast("Não subiu a mídia: " + error.message, { kind: "err" });
+              }
+            }
             await salvar(a, { status: "agendado", agendar_em: t.toISOString(), ig_erro: null, ig_container: null, decidido_em: agora(), comentario: null }, `Agendado em ${c.name} para ${fmtDateTime(t.toISOString())}.`);
           } }, "Agendar")));
       dlg.addEventListener("close", () => dlg.remove()); document.body.append(dlg); dlg.showModal();

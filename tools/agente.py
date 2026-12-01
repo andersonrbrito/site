@@ -14,7 +14,7 @@ Exemplos:
       (só muda a sugestão de uma peça já enviada, sem mexer no status)
   agente.py update aprovacoes '{"id":"...","version":N,"rows":{"arquivar":true}}'
       (tira da fila uma peça SUA que ainda está pendente, ex.: versão B que virou --extra do card A; peça já decidida não arquiva)
-      (envia para AprovaçõeS_ no painel: sobe o arquivo no Storage e cria/atualiza a linha; reenviar o mesmo arquivo volta para "pendente")
+      (envia para AprovaçõeS_ no painel: copia o arquivo para o espelho no ANDY (sem Storage; APROV_NUVEM=1 força o Storage) e cria/atualiza a linha; reenviar o mesmo arquivo volta para "pendente")
 Saída: JSON no stdout."""
 import json, os, sys, urllib.request
 
@@ -29,6 +29,20 @@ def call(fn, body):
                         "--data-binary", "@-", "-m", "300"], input=json.dumps(body), capture_output=True, text=True)
     try: return json.loads(r.stdout)
     except ValueError: return {"error": r.stdout[:300] or r.stderr[:300]}
+
+ESPELHO = "/Volumes/ANDY 1TB/BANCO DE MIDIA"
+
+def guardar(local, perfil):
+    """AprovaçõeS_ local: copia para o espelho no ANDY (o painel local em localhost:8090 serve daí) e não usa o Storage.
+    Sem o ANDY montado, cai no Storage como antes."""
+    import re, shutil
+    if os.environ.get("APROV_NUVEM") == "1" or not os.path.isdir(ESPELHO): return subir(local, perfil)
+    nome = re.sub(r"[^\w.-]+", "_", os.path.basename(local))[:160]
+    path = f"aprovacoes/{perfil}/{nome}"
+    dest = os.path.join(ESPELHO, path)
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    if os.path.abspath(local) != os.path.abspath(dest): shutil.copyfile(local, dest)
+    return path
 
 def subir(local, perfil):
     """Sobe um arquivo para aprovacoes/<perfil>/<nome> no Storage privado e devolve o caminho."""
@@ -58,10 +72,10 @@ if __name__ == "__main__":
             if rest[i] == "--capa": capa = rest[i + 1]; i += 2
             elif rest[i] == "--extra": extras.append(rest[i + 1]); i += 2
             else: i += 1
-        row = {"arquivo": subir(arquivo, perfil), "perfil": perfil, "tipo": meta.get("tipo", "reel"), "titulo": meta["titulo"],
+        row = {"arquivo": guardar(arquivo, perfil), "perfil": perfil, "tipo": meta.get("tipo", "reel"), "titulo": meta["titulo"],
                "legenda": meta.get("legenda"), "local_path": meta.get("local_path", os.path.abspath(arquivo)),
                "ferramentas": meta.get("ferramentas"), "creditos": int(meta.get("creditos", 0)),
-               "capa": subir(capa, perfil) if capa else None, "extras": [subir(x, perfil) for x in extras]}
+               "capa": guardar(capa, perfil) if capa else None, "extras": [guardar(x, perfil) for x in extras]}
         for k in ("sugestao_em", "sugestao_nota"):  # só manda quando vier (funciona antes e depois da migration 0035)
             if meta.get(k): row[k] = meta[k]
         print(json.dumps(call("agente", {"op": "upsert", "table": "aprovacoes", "rows": [row]}), ensure_ascii=True))

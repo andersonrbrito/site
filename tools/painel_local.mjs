@@ -41,6 +41,11 @@ http.createServer((req, res) => {
     if (req.method === "OPTIONS") { res.writeHead(204, { "Access-Control-Allow-Methods": "GET, HEAD", "Access-Control-Allow-Headers": "Range" }); return res.end(); }
     if (!["GET", "HEAD"].includes(req.method) || !p.startsWith("/_local/aprovacoes/")) { res.writeHead(403); return res.end(); }
   }
+  if (p === "/_local/lista/miner") { // nomes dos vídeos do MineR_ no espelho (só no Mac)
+    const dir = path.join(MIRROR, "aprovacoes/miner");
+    res.writeHead(200, { "Content-Type": "application/json" });
+    return res.end(JSON.stringify(fs.existsSync(dir) ? fs.readdirSync(dir) : []));
+  }
   if (p.startsWith("/_local/")) {
     const rel = p.slice(8);
     if (!OK_PATH.test(rel)) { res.writeHead(400); return res.end("path inválido"); }
@@ -54,6 +59,7 @@ http.createServer((req, res) => {
       out.on("error", (e) => { res.writeHead(500); res.end(String(e)); });
       return;
     }
+    if (req.method === "DELETE") { fs.rmSync(file, { force: true }); res.writeHead(204); return res.end(); }
     if (!fs.existsSync(file)) { res.writeHead(404); return res.end(); }
     return enviarArquivo(req, res, file);
   }

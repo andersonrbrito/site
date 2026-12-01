@@ -159,21 +159,25 @@ async function reelMode({ sb, all, collections, nav, refresh, perfis = [] }) {
     return hd && ["instagram", "x", "tiktok", "youtube"].includes(pl) ? `https://unavatar.io/${pl}/${hd}` : null;
   };
   const passa = (d) => feed.scrollBy({ top: d * feed.clientHeight, behavior: "smooth" });
-  // quais links já têm vídeo no Storage
-  const { data: arqs } = await sb.storage.from(BUCKET).list(PASTA, { limit: 1000 });
-  const tem = new Set((arqs || []).map((f) => f.name));
+  // os vídeos ficam no espelho do ANDY e só abrem no painel local do Mac (localhost:8090); o Storage não guarda mais
+  const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === "8090";
+  const loc = (n) => `/_local/${PASTA}/${n}`;
+  const nomes = LOCAL ? await fetch("/_local/lista/miner").then((r) => r.json()).catch(() => [])
+    : ((await sb.storage.from(BUCKET).list(PASTA, { limit: 1000 })).data || []).map((f) => f.name);
+  const tem = new Set(nomes);
   const itens = all.filter((l) => tem.has(l.id + ".mp4"));
   const paths = itens.map((l) => `${PASTA}/${l.id}.mp4`);
   const urls = new Map();
-  for (let i = 0; i < paths.length; i += 100) {
+  if (LOCAL) paths.forEach((p) => urls.set(p, "/_local/" + p));
+  else for (let i = 0; i < paths.length; i += 100) {
     const { data } = await sb.storage.from(BUCKET).createSignedUrls(paths.slice(i, i + 100), 3600);
     (data || []).forEach((d) => d.signedUrl && urls.set(d.path, d.signedUrl));
   }
   const copias = new Map();
   const pegaCopia = async (l) => {
     if (copias.has(l.id)) return copias.get(l.id);
-    const { data } = await sb.storage.from(BUCKET).download(`${PASTA}/${l.id}.txt`);
-    const t = data ? (await data.text()).trim() : "";
+    const t = LOCAL ? await fetch(loc(l.id + ".txt")).then((r) => (r.ok ? r.text() : "")).then((x) => x.trim()).catch(() => "")
+      : await sb.storage.from(BUCKET).download(`${PASTA}/${l.id}.txt`).then(({ data }) => (data ? data.text() : "")).then((x) => x.trim());
     copias.set(l.id, t); return t;
   };
   const tirar = (slide) => { const prox = slide.nextElementSibling || slide.previousElementSibling; slide.remove(); prox?.scrollIntoView({ behavior: "smooth" }); if (!feed.querySelector(".rslide")) refresh(); };
@@ -201,13 +205,19 @@ async function reelMode({ sb, all, collections, nav, refresh, perfis = [] }) {
           try { await navigator.clipboard.writeText(t || l.url); toast(t ? "Copy copiada." : "Sem copy, copiei o link."); } catch { toast("Não deu pra copiar.", { kind: "err" }); }
         }),
         botao("↓", "Baixar", async () => {
-          const { data } = await sb.storage.from(BUCKET).createSignedUrl(`${PASTA}/${l.id}.mp4`, 600, { download: `${(l.author || "garimpo").replace("@", "")}_${l.id.slice(0, 6)}.mp4` });
-          if (!data) return toast("Não foi possível baixar.", { kind: "err" });
-          const a = h("a", { href: data.signedUrl }); document.body.append(a); a.click(); a.remove();
+          const nome = `${(l.author || "garimpo").replace("@", "")}_${l.id.slice(0, 6)}.mp4`;
+          let href = loc(l.id + ".mp4");
+          if (!LOCAL) {
+            const { data } = await sb.storage.from(BUCKET).createSignedUrl(`${PASTA}/${l.id}.mp4`, 600, { download: nome });
+            if (!data) return toast("Não foi possível baixar.", { kind: "err" });
+            href = data.signedUrl;
+          }
+          const a = h("a", { href, download: nome }); document.body.append(a); a.click(); a.remove();
         }),
         botao("↗", "Abrir", () => window.open(l.url, "_blank", "noopener")),
         botao("✕", "Excluir", async () => {
           if (!(await update(l, { archived_at: new Date().toISOString() }))) return;
+          if (LOCAL) [".mp4", ".txt"].forEach((x) => fetch(loc(l.id + x), { method: "DELETE" }).catch(() => {}));
           sb.storage.from(BUCKET).remove([`${PASTA}/${l.id}.mp4`, `${PASTA}/${l.id}.txt`]);
           toast("Excluído do garimpo."); tirar(s);
         }, "del")),
