@@ -1,0 +1,81 @@
+{
+ "slug": "separar-voz-da-musica-com-ia",
+ "dia": "2026-12-01",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Precisa só da voz (ou só da música)? A IA separa",
+ "legenda": "A música atropela a voz no teu clipe? Ou você quer só a instrumental pra pôr embaixo da narração? A IA separa isso em segundos.\n\nChama separação de stems: divide o áudio em faixas (voz, bateria, baixo, instrumental). Dá pra fazer no Moises, LALAL.ai ou no UVR5 (grátis, roda no PC); o CapCut tem um Separar áudio básico no celular. Só não é mágica: em áudio muito sujo sobra um chiado, então pra fala importante grava limpo.\n\nTeu caso é tirar a música ou pegar a instrumental?\n\nSalva pra quando precisar e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Moises e LALAL.ai (separação de stems por IA).",
+ "fontes": [
+  {
+   "titulo": "Moises — separação de faixas por IA",
+   "url": "https://moises.ai/"
+  },
+  {
+   "titulo": "LALAL.ai — vocal e instrumental",
+   "url": "https://www.lalal.ai/"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow) feitas UMA por lâmina para a etapa daquela lâmina, nas cores do site: fundo #0B0C0E com grade de pontos verdes e brilho nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro. Capa 1080x1350 (4:5) com o título na arte (texto da lâmina 1 vazio); internas 1400x787 (16:9). Sem rosto de pessoa real porque o assunto é a própria técnica (regra 27/11: o protagonista é o tema, nunca rosto desconhecido). ChatGPT pelo Chrome segue bloqueado para extrair a imagem e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. CTA do Kit sem preço (após 23/11). Ferramentas reais de separação de stems citadas (Moises, LALAL.ai, UVR5, CapCut).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/separar-voz-da-musica-com-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Tem um áudio bom mas a **música atropela a voz**?\n\nOu quer a instrumental limpa pra pôr embaixo da tua narração? A IA separa os dois em segundos.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/separar-voz-da-musica-com-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Isso chama separação de **stems**: a IA divide o áudio em faixas (voz, bateria, baixo, instrumental) que você mexe uma por uma.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/separar-voz-da-musica-com-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Onde fazer:\n\n• **Moises** e **LALAL.ai** (online, rápido)\n• **UVR5** (grátis, roda no PC)\n• CapCut tem Separar áudio no celular\n\nSobe o arquivo e baixa as faixas.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/separar-voz-da-musica-com-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Usos que salvam o vídeo:\n\n• tirar a música pra **isolar a fala**\n• pegar só a instrumental de uma faixa\n• limpar um áudio pra legendar/transcrever melhor",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/separar-voz-da-musica-com-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Aviso honesto: separação **não é mágica**.\n\nEm áudio muito sujo sobra um chiadinho ou eco. Pra fala importante, grava limpo; a IA é pro que você não tem como regravar.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/separar-voz-da-musica-com-ia/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Qual é o teu caso: tirar a música ou pegar a instrumental?\n\nSalva pra quando precisar.\nManda pra quem edita contigo.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/separar-voz-da-musica-com-ia/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "movimento-de-camera-no-prompt-da-ia",
+ "dia": "2026-12-01",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Sua IA faz plano parado? Manda a câmera andar",
+ "legenda": "Gerou um vídeo de IA e a câmera ficou parada feito foto? Quase sempre falta dizer como ela se move.\n\nNomeia o movimento igual set de cinema no fim do prompt: slow push-in, dolly out, orbit, crane up. Um por plano, e controla a intensidade com slow/subtle (cinema) ou fast/whip (caos). Quando o movimento tem motivo (\"orbit around the car as the door opens\"), o plano para de parecer IA.\n\nQual movimento de câmera você mais usa nos seus prompts?\n\nSalva pra colar no próximo prompt e manda pra quem cria vídeo contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: guias de prompt de movimento de câmera (Runway e Kling AI).",
+ "fontes": [
+  {
+   "titulo": "Runway — ajuda e guias de prompt",
+   "url": "https://help.runwayml.com/"
+  },
+  {
+   "titulo": "Kling AI",
+   "url": "https://klingai.com/"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow) feitas UMA por lâmina para a etapa daquela lâmina, nas cores do site: fundo #0B0C0E com grade de pontos verdes e brilho nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro. Capa 1080x1350 (4:5) com o título na arte (texto da lâmina 1 vazio); internas 1400x787 (16:9). Sem rosto de pessoa real porque o assunto é a própria técnica (regra 27/11: o protagonista é o tema, nunca rosto desconhecido). ChatGPT pelo Chrome segue bloqueado para extrair a imagem e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. CTA do Kit sem preço (após 23/11). Movimentos de câmera citados (push-in, dolly, orbit, crane) são termos padrão de linguagem cinematográfica.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/movimento-de-camera-no-prompt-da-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Gerou um vídeo de IA e a câmera ficou **parada feito foto**?\n\nFalta dizer pra ela como a câmera se mexe. Sem isso, a maioria dos modelos entrega plano fixo e sem vida.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/movimento-de-camera-no-prompt-da-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O segredo é nomear o movimento igual set de cinema. Os que mais funcionam:\n\n• **push in** (entra devagar)\n• **dolly out** (afasta)\n• **orbit** (gira em volta)\n• **crane up** (sobe)",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/movimento-de-camera-no-prompt-da-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Monta no fim do prompt, em inglês:\n\n\"...cinematic shot, **slow push-in**, 35mm, shallow depth of field\"\n\nUm movimento por plano. Dois ao mesmo tempo viram bagunça.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/movimento-de-camera-no-prompt-da-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Controla a intensidade com a palavra:\n\n**slow / subtle / gentle** = cinema\nfast / whip / aggressive = caos\n\nNa dúvida, começa no slow e vai subindo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/movimento-de-camera-no-prompt-da-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "E junta com a ação da cena:\n\n\"orbit around the car as the door opens\"\n\nQuando o movimento tem **motivo**, o plano para de parecer IA e começa a parecer dirigido.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/movimento-de-camera-no-prompt-da-ia/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Testa num prompt teu agora: escolhe UM movimento e descreve devagar.\n\nQual movimento você mais usa?\n\nSalva pra colar no próximo prompt.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/movimento-de-camera-no-prompt-da-ia/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

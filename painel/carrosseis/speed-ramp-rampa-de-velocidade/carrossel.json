@@ -1,0 +1,81 @@
+{
+ "slug": "speed-ramp-rampa-de-velocidade",
+ "dia": "2026-12-01",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "O corte 'profissional' é rampa de velocidade",
+ "legenda": "Aquele corte que acelera e freia sozinho e fica satisfatório? É speed ramp: a velocidade muda no meio do clipe.\n\nEntra rápido, chega no ponto forte e desacelera. No Premiere é Remapeamento de tempo (botão direito → Mostrar quadros-chave → Velocidade); no CapCut é a curva de velocidade. A transição suave vem de afastar os quadros-chave e arrastar a alcinha do meio. Combina com um whoosh no pico.\n\nVocê já usava speed ramp ou é novidade?\n\nSalva pra testar no próximo corte e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe (Remapeamento de tempo no Premiere Pro) e CapCut.",
+ "fontes": [
+  {
+   "titulo": "Adobe — duração e velocidade (Remapeamento de tempo)",
+   "url": "https://helpx.adobe.com/premiere-pro/using/duration-speed.html"
+  },
+  {
+   "titulo": "CapCut",
+   "url": "https://www.capcut.com/"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow) feitas UMA por lâmina para a etapa daquela lâmina, nas cores do site: fundo #0B0C0E com grade de pontos verdes e brilho nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro. Capa 1080x1350 (4:5) com o título na arte (texto da lâmina 1 vazio); internas 1400x787 (16:9). Sem rosto de pessoa real porque o assunto é a própria técnica (regra 27/11: o protagonista é o tema, nunca rosto desconhecido). ChatGPT pelo Chrome segue bloqueado para extrair a imagem e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. CTA do Kit sem preço (após 23/11). Caminhos de menu reais citados na lâmina 4 (Premiere Time Remapping; CapCut curva de velocidade).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/speed-ramp-rampa-de-velocidade/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Sabe aquele corte que **acelera e freia** sozinho e fica satisfatório de ver?\n\nIsso é speed ramp: a velocidade muda no meio do clipe, não de uma vez.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/speed-ramp-rampa-de-velocidade/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A ideia é simples: entra **rápido**, chega no ponto-chave e desacelera.\n\nO olho adora. Dá ritmo sem precisar de mil cortes.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/speed-ramp-rampa-de-velocidade/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "No Premiere é **Remapeamento de tempo**: botão direito no clipe → Mostrar quadros-chave → Velocidade.\n\nNo CapCut é a curva de velocidade.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/speed-ramp-rampa-de-velocidade/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "A manha tá nos quadros-chave:\n\nafasta os dois pontos de velocidade e arrasta a **alcinha do meio**. Isso cria a transição suave entre rápido e lento, sem solavanco.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/speed-ramp-rampa-de-velocidade/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Onde usa:\n\n• passagem de um lugar pro outro\n• impacto (soco, chute, drop da música)\n• revelar algo no fim do movimento\n\nCombina com um **whoosh** no pico.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/speed-ramp-rampa-de-velocidade/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Pega um clipe teu e faz 1 rampa: rápido → lento no ponto forte.\n\nVocê já usava speed ramp ou é novidade?\n\nSalva pra testar hoje.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/speed-ramp-rampa-de-velocidade/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "exportar-reels-sem-perder-qualidade",
+ "dia": "2026-12-01",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Seu vídeo fica borrado no Reels? O erro é na exportação",
+ "legenda": "Editou tudo nítido e no Reels fica borrado e cheio de bloco? Quase sempre não é o Instagram: é a exportação.\n\nExporta em 1080×1920 (9:16), codec H.264/H.265, 30 fps (ou 60 se gravou em 60) e bitrate alto (~12–16 Mbps) — bitrate baixo é o que vira bloco em cena com movimento. Manda na maior qualidade e deixa o Instagram comprimir uma vez só; não poste arquivo já comprimido.\n\nSeu último export tava em 1080×1920 e bitrate alto?\n\nSalva esse checklist e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe (exportação H.264 no Premiere Pro) e central de ajuda do Instagram.",
+ "fontes": [
+  {
+   "titulo": "Adobe — exportar com o Media Encoder (H.264)",
+   "url": "https://helpx.adobe.com/premiere-pro/using/exporting-sequences-media-encoder.html"
+  },
+  {
+   "titulo": "Instagram — central de ajuda",
+   "url": "https://help.instagram.com/"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow) feitas UMA por lâmina para a etapa daquela lâmina, nas cores do site: fundo #0B0C0E com grade de pontos verdes e brilho nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro. Capa 1080x1350 (4:5) com o título na arte (texto da lâmina 1 vazio); internas 1400x787 (16:9). Sem rosto de pessoa real porque o assunto é a própria técnica (regra 27/11: o protagonista é o tema, nunca rosto desconhecido). ChatGPT pelo Chrome segue bloqueado para extrair a imagem e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. CTA do Kit sem preço (após 23/11). Ajustes de exportação citados (1080×1920, H.264/H.265, 30/60 fps, ~12–16 Mbps) são recomendações padrão para vídeo vertical.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/exportar-reels-sem-perder-qualidade/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Editou tudo nítido e no **Reels fica borrado e cheio de bloco**?\n\nQuase sempre o problema não é o Instagram: é como você exportou.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/exportar-reels-sem-perder-qualidade/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Comece pelo tamanho certo:\n\n**1080 × 1920**, vertical, 9:16.\n\nExportar menor que isso e deixar o app esticar já é meio caminho pro borrão.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/exportar-reels-sem-perder-qualidade/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Os ajustes que importam:\n\n• codec **H.264** (ou H.265)\n• 30 fps (ou 60 se gravou em 60)\n• bitrate alvo **~12 a 16 Mbps**\n\nBitrate baixo é o que vira bloco na cena com movimento.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/exportar-reels-sem-perder-qualidade/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Exporta na **maior qualidade** e deixa o Instagram comprimir uma vez só.\n\nNão poste um arquivo já comprimido: comprimir em cima de comprimido estraga.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/exportar-reels-sem-perder-qualidade/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "No CapCut, sobe **resolução pra 1080p** e o bitrate pra alto (fica num canto fácil de esquecer).\n\nNo Premiere, preset **H.264 → Match Source High Bitrate**.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/exportar-reels-sem-perder-qualidade/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Confere o teu último export: tava em 1080×1920 e bitrate alto?\n\nSalva esse pra não errar no próximo.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/exportar-reels-sem-perder-qualidade/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
