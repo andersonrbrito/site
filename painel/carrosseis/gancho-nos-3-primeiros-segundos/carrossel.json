@@ -1,0 +1,81 @@
+{
+ "slug": "gancho-nos-3-primeiros-segundos",
+ "dia": "2026-12-02",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Os 3 primeiros segundos decidem seu vídeo",
+ "legenda": "Seu vídeo pode ser ótimo e morrer nos 3 primeiros segundos. É ali que a pessoa decide ficar ou rolar pro próximo.\n\nAbre pelo ápice, não pela introdução. Pergunta que coça, promessa clara ou a cena mais forte logo no frame 1. E corta os 2 segundos de enrolação do começo.\n\nQual seu tipo de gancho favorito?\n\nSalva pra usar na próxima edição e manda pra quem cria vídeo contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: boas práticas de retenção em vídeo curto (Instagram Reels e TikTok).",
+ "fontes": [
+  {
+   "titulo": "Instagram — recursos para criadores",
+   "url": "https://creators.instagram.com/"
+  },
+  {
+   "titulo": "TikTok — Creator Academy",
+   "url": "https://www.tiktok.com/creators/creator-portal/"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a etapa daquela lâmina, nas cores do site: fundo #0B0C0E, grade de pontos verdes e brilho nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro. Capa 1080x1350 (4:5) com o título na arte (texto da lâmina 1 vazio); internas 1400x787 (16:9). Sem rosto de pessoa real: o assunto é a própria técnica de retenção (regra 27/11, o protagonista é o tema). ChatGPT pelo Chrome seguiu bloqueado e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. WebSearch não trouxe notícia confirmável nas últimas 24-48h, então o dia saiu com 4 técnicas evergreen. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/gancho-nos-3-primeiros-segundos/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "O feed não perdoa.\n\nNos **3 primeiros segundos** a pessoa decide se fica ou rola pro próximo. Começo morno nenhum corte depois salva.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/gancho-nos-3-primeiros-segundos/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Erro clássico: abrir com introdução.\n\n\"Fala galera, hoje eu vou...\" já perdeu.\n**Começa pelo ápice**: a cena mais forte, o resultado, o absurdo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/gancho-nos-3-primeiros-segundos/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "3 ganchos que funcionam:\n\n• **pergunta** que coça\n• **promessa** clara do que vem\n• **choque visual** logo no frame 1",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/gancho-nos-3-primeiros-segundos/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Técnica do loop: a **primeira frase responde o fim**.\n\nAbre com a consequência e depois explica como chegou nela. A curiosidade segura até o final.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/gancho-nos-3-primeiros-segundos/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "No visual: movimento ou corte **antes de 1 segundo**.\n\nZoom, um corte seco, um texto entrando batendo. Nada de 2s de tela parada no começo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/gancho-nos-3-primeiros-segundos/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Testa agora: corta os 2 primeiros segundos e vê se ainda faz sentido. Quase sempre o vídeo melhora.\n\nQual seu tipo de gancho favorito?\n\nSalva pra usar na próxima edição.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/gancho-nos-3-primeiros-segundos/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

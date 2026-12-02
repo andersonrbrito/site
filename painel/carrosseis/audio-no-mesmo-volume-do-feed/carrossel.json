@@ -1,0 +1,81 @@
+{
+ "slug": "audio-no-mesmo-volume-do-feed",
+ "dia": "2026-12-02",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Seu vídeo tá mais baixo que os outros? É o loudness",
+ "legenda": "Rola o feed e o seu vídeo entra mais baixo que o anterior? A pessoa some antes de aumentar o volume.\n\nNão é o fone: é o loudness (volume médio) fora do padrão. Pra vídeo curto, mira em -14 LUFS de volume médio e pico máximo em -1 dB. No CapCut, Premiere ou DaVinci tem \"normalizar áudio\" por loudness: põe o alvo e ele ajusta o ganho sozinho. E a música sempre abaixo da voz.\n\nVocê normaliza o áudio antes de postar?\n\nSalva esse padrão de volume e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: recomendação de loudness EBU R128 e ajuste de áudio no Adobe Premiere Pro.",
+ "fontes": [
+  {
+   "titulo": "EBU R128 — Loudness normalisation",
+   "url": "https://tech.ebu.ch/publications/r128"
+  },
+  {
+   "titulo": "Adobe — áudio no Premiere Pro",
+   "url": "https://helpx.adobe.com/premiere-pro/using/audio-effects-transitions.html"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow), uma por lâmina, cores do site (azul educativo #3D8BFF, verde Matrix, vermelho pro erro). Capa 1080x1350; internas 1400x787. Sem rosto de pessoa real (o assunto é a técnica de áudio). Números: -14 LUFS e pico -1 dB são alvos usuais de loudness para vídeo curto; EBU R128 é a referência do padrão. ChatGPT pelo Chrome bloqueado e Magnific proibido para imagem, ilustração própria. CTA do Kit sem preço.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/audio-no-mesmo-volume-do-feed/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Você rola o feed e o seu vídeo entra **mais baixo** que o anterior? A pessoa some antes de aumentar.\n\nNão é o fone. É o **loudness** (volume médio) fora do padrão.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/audio-no-mesmo-volume-do-feed/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Cada plataforma tem um alvo. Pra vídeo curto, mira em:\n\n• **-14 LUFS** de volume médio\n• pico máximo em **-1 dB** (pra não estourar)",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/audio-no-mesmo-volume-do-feed/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "No CapCut/Premiere/DaVinci tem **normalizar áudio** (loudness).\n\nPõe o alvo em -14 LUFS e ele ajusta o ganho sozinho, sem você ir no olho.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/audio-no-mesmo-volume-do-feed/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Música sempre **abaixo da voz** (uns -18 a -20 LUFS só ela).\n\nA fala vem na frente. Loudness alto não é voz gritando com música estourada.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/audio-no-mesmo-volume-do-feed/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Exporta, joga no feed junto de outro vídeo e compara o volume. Se bateu, tá no ponto.\n\nTeste de ouvido, sempre.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/audio-no-mesmo-volume-do-feed/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Você normaliza o áudio antes de postar?\n\nSalva esse padrão de volume pra não esquecer.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/audio-no-mesmo-volume-do-feed/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

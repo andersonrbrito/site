@@ -1,0 +1,81 @@
+{
+ "slug": "ritmo-de-corte-no-comeco-do-video",
+ "dia": "2026-12-02",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Corte rápido no começo prende, longo no fim respira",
+ "legenda": "Edição sem ritmo cansa. O segredo não é cortar rápido o tempo todo: é variar a duração dos planos.\n\nNo começo, planos curtos (0,5 a 1,5s) seguram a atenção. No meio e no fim, planos mais longos (2 a 4s) deixam a cena respirar e a fala fechar o raciocínio. E casa o corte com o áudio: na batida da música ou no fim da frase.\n\nVocê corta rápido ou deixa respirar?\n\nSalva pra lembrar na próxima edição e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: boas práticas de ritmo de edição (Adobe Premiere Pro).",
+ "fontes": [
+  {
+   "titulo": "Adobe — Premiere Pro",
+   "url": "https://helpx.adobe.com/premiere-pro.html"
+  },
+  {
+   "titulo": "Instagram — recursos para criadores",
+   "url": "https://creators.instagram.com/"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow), uma por lâmina, cores do site (azul educativo #3D8BFF, verde Matrix). Capa 1080x1350; internas 1400x787. Sem rosto de pessoa real (o assunto é a técnica de ritmo/pacing). Durações citadas (0,5-1,5s no começo, 2-4s no fim) são referência prática de edição, não regra fixa. ChatGPT pelo Chrome bloqueado e Magnific proibido para imagem, ilustração própria. CTA do Kit sem preço.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ritmo-de-corte-no-comeco-do-video/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Edição sem ritmo cansa. O segredo não é cortar rápido o tempo todo — é **variar** a duração dos planos ao longo do vídeo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ritmo-de-corte-no-comeco-do-video/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "No começo, **planos curtos** (0,5 a 1,5s).\n\nMuita informação rápida segura a atenção enquanto a pessoa decide se fica.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ritmo-de-corte-no-comeco-do-video/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "No meio e no fim, **planos mais longos** (2 a 4s).\n\nQuando a pessoa já tá dentro, deixa a cena respirar e a fala fechar o raciocínio.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ritmo-de-corte-no-comeco-do-video/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Casa o corte com o **áudio**: na batida da música ou no fim da frase.\n\nQuando o corte cai no tempo certo, o vídeo parece \"redondo\".",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ritmo-de-corte-no-comeco-do-video/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Teste rápido: se você **não sentiu** o corte, tá bom. Se o corte te tirou da cena, veio cedo ou tarde demais.\n\nEdita pelo ouvido e pelo olho, não só pela régua.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ritmo-de-corte-no-comeco-do-video/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Pega teu último vídeo e marca a duração de cada plano. Se for tudo igual, varia o começo e o fim.\n\nVocê corta rápido ou deixa respirar?\n\nSalva pra lembrar.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/ritmo-de-corte-no-comeco-do-video/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

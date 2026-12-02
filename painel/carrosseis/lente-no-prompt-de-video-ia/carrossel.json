@@ -1,0 +1,81 @@
+{
+ "slug": "lente-no-prompt-de-video-ia",
+ "dia": "2026-12-02",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Diga a lente no prompt e a IA vira cinema",
+ "legenda": "Pede \"um close\" e a IA entrega plano de celular? Falta dizer a lente.\n\nÉ a lente que dá o olhar de cinema: 24mm abre e exagera a profundidade, 50mm é o olho humano, 85mm faz retrato com fundo desfocado. Pra cara de filme, anamorphic + shallow depth of field. Pra detalhe, macro. Uma lente por plano, em inglês no fim do prompt.\n\nQual lente você mais usa nos prompts?\n\nSalva essa lista de lentes e manda pra quem cria vídeo com IA contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: guias de prompt de câmera (Runway e Kling AI).",
+ "fontes": [
+  {
+   "titulo": "Runway — ajuda e guias de prompt",
+   "url": "https://help.runwayml.com/"
+  },
+  {
+   "titulo": "Kling AI",
+   "url": "https://klingai.com/"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow), uma por lâmina, cores do site (fundo #0B0C0E, grade de pontos verdes, azul educativo #3D8BFF, verde Matrix). Capa 1080x1350; internas 1400x787. Sem rosto de pessoa real (o assunto é a técnica de lente, regra 27/11). Termos de lente (24mm, 50mm, 85mm, anamorphic, macro, shallow depth of field) são padrão de linguagem cinematográfica. ChatGPT pelo Chrome bloqueado e Magnific proibido para imagem, então ilustração própria. CTA do Kit sem preço.",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lente-no-prompt-de-video-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Você pede \"um close\" e a IA entrega plano de celular.\n\nFalta dizer a **lente**. É ela que define o olhar: compressão, distorção e desfoque do fundo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lente-no-prompt-de-video-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "As que mais usam, em inglês no prompt:\n\n• **24mm** wide: cabe tudo, exagera a profundidade\n• **50mm**: parecido com o olho humano\n• **85mm**: retrato, fundo bem desfocado",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lente-no-prompt-de-video-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Pra dar cara de filme:\n\n**anamorphic lens** (flares horizontais, bordas esticadas) + **shallow depth of field**.\n\nÉ o visual de cinema que todo mundo reconhece.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lente-no-prompt-de-video-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Detalhe fecha de perto? Usa **macro lens**.\n\nGota, olho, textura da pele, produto. A IA entende que é pra chegar perto e focar no mínimo detalhe.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lente-no-prompt-de-video-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Monta assim no fim do prompt:\n\n\"...portrait, **85mm lens**, shallow depth of field, anamorphic\"\n\nUma lente por plano. Não empilha 3 que briga.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lente-no-prompt-de-video-ia/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Escolhe UMA lente e refaz teu último prompt só mudando isso. A diferença assusta.\n\nQual lente você mais usa?\n\nSalva essa lista de lentes.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lente-no-prompt-de-video-ia/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
