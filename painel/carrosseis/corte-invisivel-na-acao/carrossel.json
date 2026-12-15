@@ -1,0 +1,81 @@
+{
+ "slug": "corte-invisivel-na-acao",
+ "dia": "2026-12-15",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "O corte invisível: edite cortando na ação",
+ "legenda": "O corte invisível é o que separa edição amadora de profissional, e o truque é simples: cortar no meio de um movimento, não quando ele para.\n\nComeça o gesto num plano, corta no pico, termina no outro ângulo. O cérebro completa sozinho e nem percebe o corte. Serve pra vlog, entrevista, reels, qualquer coisa com gente se mexendo.\n\nQual edição tua ia ficar mais fluida com isso?\n\nSalva pra aplicar no próximo corte e manda pra quem cria vídeo contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: boas práticas de montagem por continuidade (corte na ação).",
+ "fontes": [
+  {
+   "titulo": "StudioBinder — montagem por continuidade",
+   "url": "https://www.studiobinder.com/blog/what-is-continuity-editing/"
+  },
+  {
+   "titulo": "Adobe Premiere Pro",
+   "url": "https://www.adobe.com/products/premiere.html"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a etapa daquela lâmina, nas cores do site: fundo #0B0C0E, grade de pontos verdes e brilho nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro. Capa 1080x1350 (4:5) com o título na arte (texto da lâmina 1 vazio); internas 1400x787 (16:9). Sem rosto de pessoa real: o assunto é a própria técnica (regra 27/11, o protagonista é o tema). ChatGPT pelo Chrome seguiu bloqueado e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. WebSearch não trouxe notícia confirmável nas últimas 24-48h, então o dia saiu com 4 técnicas evergreen. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corte-invisivel-na-acao/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Todo corte tem um ponto certo.\n\nCortar no meio de uma pausa **pula na cara**. Cortar durante um movimento o olho nem percebe.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corte-invisivel-na-acao/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A regra das 3 partes:\n\nComeça o movimento num plano, **corta no meio** e termina ele no outro. O cérebro junta os dois sozinho.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corte-invisivel-na-acao/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Por que isso some da percepção?\n\nO movimento **puxa a atenção** pra ação, não pro corte. Vira continuidade, não interrupção.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corte-invisivel-na-acao/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Onde usar hoje mesmo:\n\nTodo vlog, entrevista ou reels tem gesto. **Vira a cabeça, pega o copo, levanta** e você já tem um corte limpo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corte-invisivel-na-acao/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Grava já pensando no corte.\n\nDeixa a ação **invadir** o fim de um plano e o começo do outro. Sobra material pra casar os dois.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corte-invisivel-na-acao/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Testa no próximo corte: casa dois planos no meio de um gesto e vê como some.\n\nQual edição tua ia ficar mais fluida com isso?\n\nSalva pra usar na próxima edição e manda pra quem cria contigo.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/corte-invisivel-na-acao/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

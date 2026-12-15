@@ -1,0 +1,81 @@
+{
+ "slug": "teal-and-orange-cor-de-cinema",
+ "dia": "2026-12-15",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Teal & orange: por que todo filme usa",
+ "legenda": "Teal e orange é a combinação de cor mais usada no cinema, e tem um motivo técnico: laranja é a cor da pele, teal é o oposto dela na roda de cores. Opostos se realçam.\n\nNa prática: aquece a pele, esfria as sombras e o fundo, e a pessoa salta da tela. O segredo é proteger o tom de pele com máscara pra não virar caricatura. Sutileza separa cinema de novela.\n\nQual filme te vem na cabeça com esse visual?\n\nSalva pra usar na próxima cor e manda pra quem cria vídeo contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: por que Hollywood usa orange & teal (PetaPixel, Adobe).",
+ "fontes": [
+  {
+   "titulo": "PetaPixel — the orange and teal look",
+   "url": "https://petapixel.com/2017/02/23/orange-teal-look-popular-hollywood/"
+  },
+  {
+   "titulo": "Adobe — color grading no vídeo",
+   "url": "https://www.adobe.com/creativecloud/video/discover/color-grading.html"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a etapa daquela lâmina, nas cores do site: fundo #0B0C0E, grade de pontos verdes e brilho nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro. Capa 1080x1350 (4:5) com o título na arte (texto da lâmina 1 vazio); internas 1400x787 (16:9). Sem rosto de pessoa real: o assunto é a própria técnica (regra 27/11, o protagonista é o tema). ChatGPT pelo Chrome seguiu bloqueado e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. WebSearch não trouxe notícia confirmável nas últimas 24-48h, então o dia saiu com 4 técnicas evergreen. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/teal-and-orange-cor-de-cinema/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Por que essa dupla?\n\nLaranja é a cor da **pele**. Teal (azul esverdeado) é o oposto dela na roda. E opostos **se realçam**.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/teal-and-orange-cor-de-cinema/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Cores opostas dão contraste máximo.\n\nPele quente contra fundo frio e a pessoa **salta da tela**. É separação sem esforço nenhum.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/teal-and-orange-cor-de-cinema/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Como fazer no seu editor:\n\nAquece a pele, esfria o resto e **protege o tom de pele** com máscara. O segredo tá no passo 3.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/teal-and-orange-cor-de-cinema/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Onde mexer:\n\nTemperatura, curvas e uma **máscara na pele**. Em qualquer programa (Premiere, DaVinci, CapCut) tem esses três.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/teal-and-orange-cor-de-cinema/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O erro é a mão pesada.\n\nTeal e orange no talo vira **caricatura** e some o tom natural da pele. Sutileza separa do amador.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/teal-and-orange-cor-de-cinema/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Testa num clipe teu: aquece a pele, esfria o fundo.\n\nQual filme te vem na cabeça com esse visual?\n\nSalva pra usar na próxima edição e manda pra quem cria contigo.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/teal-and-orange-cor-de-cinema/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

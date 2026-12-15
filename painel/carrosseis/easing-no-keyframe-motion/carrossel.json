@@ -1,0 +1,81 @@
+{
+ "slug": "easing-no-keyframe-motion",
+ "dia": "2026-12-15",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Easing: por que seu motion parece robótico",
+ "legenda": "Se seu motion parece robótico, o problema quase sempre é um só: falta easing.\n\nAnimação linear tem velocidade constante, e isso não existe no mundo real. Easing é a curva que faz a coisa começar devagar, acelerar e parar suave. No After Effects é só selecionar os keyframes e apertar F9. Pra um charme a mais, usa overshoot: passa do ponto e volta.\n\nQue animação tua ainda tá no linear?\n\nSalva pra usar no próximo motion e manda pra quem cria vídeo contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: princípios de easing em animação (Adobe, web.dev).",
+ "fontes": [
+  {
+   "titulo": "web.dev — The basics of easing",
+   "url": "https://web.dev/articles/the-basics-of-easing"
+  },
+  {
+   "titulo": "Adobe After Effects",
+   "url": "https://www.adobe.com/products/aftereffects.html"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a etapa daquela lâmina, nas cores do site: fundo #0B0C0E, grade de pontos verdes e brilho nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro. Capa 1080x1350 (4:5) com o título na arte (texto da lâmina 1 vazio); internas 1400x787 (16:9). Sem rosto de pessoa real: o assunto é a própria técnica (regra 27/11, o protagonista é o tema). ChatGPT pelo Chrome seguiu bloqueado e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. WebSearch não trouxe notícia confirmável nas últimas 24-48h, então o dia saiu com 4 técnicas evergreen. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/easing-no-keyframe-motion/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Animação linear denuncia o amador.\n\nNo mundo real nada **começa e para seco**. Easing é o que dá peso e naturalidade pro movimento.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/easing-no-keyframe-motion/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O que é easing?\n\nÉ a curva de velocidade entre dois keyframes. **Começa devagar, acelera, chega suave.** Essa curva é tudo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/easing-no-keyframe-motion/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Como aplicar em 10 segundos:\n\nSeleciona os keyframes e **aperta F9** no After Effects. Pronto, saiu do robótico.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/easing-no-keyframe-motion/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Onde o easing muda tudo:\n\nTexto, zoom, logo, qualquer coisa que **se move na tela**. Sem easing parece template, com easing parece estúdio.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/easing-no-keyframe-motion/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Quer dar um charme?\n\nUsa **overshoot**: a animação passa um pouquinho do ponto e volta. Dá aquele toque elástico e gostoso.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/easing-no-keyframe-motion/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Testa agora: aperta F9 num keyframe e sente a diferença.\n\nQue animação tua ainda tá no linear?\n\nSalva pra usar na próxima edição e manda pra quem cria contigo.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/easing-no-keyframe-motion/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

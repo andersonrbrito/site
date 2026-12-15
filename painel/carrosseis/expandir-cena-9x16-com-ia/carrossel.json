@@ -1,0 +1,81 @@
+{
+ "slug": "expandir-cena-9x16-com-ia",
+ "dia": "2026-12-15",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Imagem horizontal no reels: expanda com IA",
+ "legenda": "Imagem horizontal no reels vertical sempre cai em dois becos: cortar e perder a cena, ou pôr tarja preta e ficar amador. A IA resolve isso.\n\nCom outpainting (expansão generativa) ela estende a cena pra cima e pra baixo, inventando o resto no mesmo clima. O prompt tá na lâmina pra copiar. Só um cuidado: deixa margem, não cola o sujeito na borda.\n\nQuantas cenas boas você já cortou fora por causa do formato?\n\nSalva pra usar na próxima edição e manda pra quem cria vídeo contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Preenchimento/Expansão generativa (Adobe Photoshop, Firefly).",
+ "fontes": [
+  {
+   "titulo": "Adobe Photoshop — Preenchimento generativo",
+   "url": "https://www.adobe.com/products/photoshop/generative-fill.html"
+  },
+  {
+   "titulo": "Adobe Firefly",
+   "url": "https://www.adobe.com/products/firefly.html"
+  }
+ ],
+ "notas": "Educativo. Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a etapa daquela lâmina, nas cores do site: fundo #0B0C0E, grade de pontos verdes e brilho nos cantos, azul educativo #3D8BFF, verde Matrix #41FF8A, vermelho #FF3B47 pro erro. Capa 1080x1350 (4:5) com o título na arte (texto da lâmina 1 vazio); internas 1400x787 (16:9). Sem rosto de pessoa real: o assunto é a própria técnica (regra 27/11, o protagonista é o tema). ChatGPT pelo Chrome seguiu bloqueado e Magnific é proibido para imagem, então ilustração própria no lugar de foto crua. WebSearch não trouxe notícia confirmável nas últimas 24-48h, então o dia saiu com 4 técnicas evergreen. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/expandir-cena-9x16-com-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Imagem horizontal no reels vertical: dois becos.\n\nOu você **corta** e perde a cena, ou põe **tarja preta** e fica amador.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/expandir-cena-9x16-com-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A saída é deixar a IA completar o quadro.\n\nEla **estende a cena** pra cima e pra baixo, inventando céu, chão e parede no clima certo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/expandir-cena-9x16-com-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O prompt que funciona (em inglês):\n\nMantém o sujeito **intocado** e manda continuar cena, luz e grão. Copia e cola.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/expandir-cena-9x16-com-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Onde fazer isso:\n\nPhotoshop, Nano Banana, qualquer editor com **expansão generativa**. O nome muda, a ideia é a mesma.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/expandir-cena-9x16-com-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Um detalhe que salva o resultado:\n\nSe o sujeito encosta na borda, a IA **borra ou duplica**. Deixa espaço pra ela trabalhar.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/expandir-cena-9x16-com-ia/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Testa com uma imagem horizontal tua e expande pro 9:16.\n\nQuantas cenas boas você já cortou fora?\n\nSalva pra usar na próxima edição e manda pra quem cria contigo.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/expandir-cena-9x16-com-ia/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
