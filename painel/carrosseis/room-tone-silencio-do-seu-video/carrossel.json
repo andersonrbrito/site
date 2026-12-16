@@ -1,0 +1,47 @@
+{
+ "slug": "room-tone-silencio-do-seu-video",
+ "dia": "2026-12-16",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Room tone: o silêncio que falta",
+ "legenda": "Sabe quando o áudio do vídeo \"pula\" a cada corte? Quase sempre é falta de room tone.\n\nRoom tone é o som do ambiente com ninguém falando. Grava 30 segundos parado em toda gravação, joga numa camada embaixo da narração e preenche os buracos entre as falas. O corte some.\n\nVocê já grava room tone ou vai começar hoje?\n\nSalva pra lembrar na próxima gravação e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFontes: room tone e sound design (Wikipedia).",
+ "fontes": [
+  { "titulo": "Room tone (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Room_tone" },
+  { "titulo": "Sound design (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sound_design" }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a ideia daquela lâmina: waveforms, mic, camadas de áudio, nas cores do site (fundo #0B0C0E, pontos verdes, brilho azul, verde Matrix pro certo, vermelho pro erro). Capa 1080x1350, internas 1400x787. O assunto é a própria técnica, sem pessoa real (regra 27/11). ChatGPT pelo Chrome bloqueado e Magnific proibido pra imagem, então ilustração própria. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "o silêncio que **falta**",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/room-tone-silencio-do-seu-video/01.jpg", "foco": 0.5 },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Room tone é o **som do ambiente** com ninguém falando.\n\nNão é silêncio zero: é o chiado baixinho que todo lugar tem.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/room-tone-silencio-do-seu-video/02.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "Quando você corta e deixa silêncio **digital** (zero absoluto), o ouvido percebe o buraco e sente o corte.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/room-tone-silencio-do-seu-video/03.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "Como gravar:\n\n**30 segundos parado**, sem falar, no mesmo lugar e com o mesmo microfone.\n\nFaz isso no fim de toda gravação.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/room-tone-silencio-do-seu-video/04.jpg", "foco": 0.5 },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Como usar:\n\nJoga o room tone numa camada **embaixo da narração** e preenche os buracos entre as falas. O corte some.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/room-tone-silencio-do-seu-video/05.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "Não gravou?\n\nExtrai o ambiente de uma **pausa** da própria gravação, ou gera por IA/plugin. Sempre o mesmo em todo o vídeo.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/room-tone-silencio-do-seu-video/06.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "O erro é juntar clipes com ambientes **diferentes**: o áudio pula a cada corte.\n\nMesmo lugar, mesmo tom.\n\nVocê já grava room tone ou vai começar hoje?\n\nSalva e **comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/room-tone-silencio-do-seu-video/07.jpg", "foco": 0.5 },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

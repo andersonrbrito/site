@@ -1,0 +1,47 @@
+{
+ "slug": "24-ou-60-fps-qual-usar",
+ "dia": "2026-12-16",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "24 ou 60 fps: qual usar",
+ "legenda": "Essa escolha muda a cara do seu vídeo antes de qualquer edição.\n\n24 fps tem o blur natural que o cinema usa há 100 anos. 60 fps é fluido demais pra drama, mas perfeito pra esporte, game e slow-mo (grava 60, usa em 24). O segredo é não misturar fps na timeline sem conformar, senão dá judder.\n\nVocê edita em 24 ou 60?\n\nSalva pra decidir antes de gravar e manda pra quem filma contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: frame rate (Wikipedia).",
+ "fontes": [
+  { "titulo": "Frame rate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Frame_rate" },
+  { "titulo": "Shutter angle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shutter_angle" }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a ideia daquela lâmina: comparação 24x60, tiras de quadros, cartões de decisão, nas cores do site (fundo #0B0C0E, pontos verdes, brilho azul/verde, vermelho pro erro). Capa 1080x1350 (24 verde / 60 azul, CINEMA x FLUIDO) com o título entrando por cima pelo painel; internas 1400x787. O assunto é a própria técnica, sem pessoa real (regra 27/11). ChatGPT pelo Chrome bloqueado e Magnific proibido pra imagem, então ilustração própria. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "24 ou 60 **fps**?",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/24-ou-60-fps-qual-usar/01.jpg", "foco": 0.5 },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "FPS é quantos **quadros** cabem em 1 segundo.\n\nMais quadros = movimento mais fluido. Menos = mais cara de cinema.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/24-ou-60-fps-qual-usar/02.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "24 fps tem o **blur natural** que o cinema usa há 100 anos.\n\nÉ a cadência que o olho já aprendeu a ler como filme.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/24-ou-60-fps-qual-usar/03.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "60 fps é **fluido** demais pra drama, mas perfeito pra esporte, game e slow-mo.\n\nGrava em 60 e usa em 24 = câmera lenta suave.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/24-ou-60-fps-qual-usar/04.jpg", "foco": 0.5 },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Regra prática:\n\n• entrega normal → grava e entrega em **24**\n• quer slow-mo → grava em 60\n• esporte/game → 60 do início ao fim",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/24-ou-60-fps-qual-usar/05.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "Misturou fps na timeline? **Conforma** o clipe (interpreta a 24).\n\nSenão o editor ou a IA duplica quadro e o movimento trava.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/24-ou-60-fps-qual-usar/06.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "O erro é jogar 30 e 60 juntos **sem conformar**: dá judder, aquele tranco no movimento.\n\nDefine o fps antes de gravar.\n\nVocê edita em 24 ou 60?\n\nSalva e **comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/24-ou-60-fps-qual-usar/07.jpg", "foco": 0.5 },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

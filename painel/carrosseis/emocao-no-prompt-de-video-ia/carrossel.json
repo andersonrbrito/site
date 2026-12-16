@@ -1,0 +1,47 @@
+{
+ "slug": "emocao-no-prompt-de-video-ia",
+ "dia": "2026-12-16",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Emoção no prompt: faça a IA atuar",
+ "legenda": "Vídeo de IA com cara de morto quase sempre é prompt preguiçoso: descreve o rosto e esquece de dirigir a emoção.\n\nO truque é nomear a micro-expressão (sobrancelha, canto da boca, direção do olhar) e o timing do olhar. Sutileza no lugar de só pedir \"feliz\".\n\nQual emoção é a mais difícil de tirar da IA?\n\nSalva pra usar no próximo vídeo e manda pra quem cria contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFontes: microexpressão e expressão facial (Wikipedia).",
+ "fontes": [
+  { "titulo": "Microexpression (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Microexpression" },
+  { "titulo": "Facial expression (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Facial_expression" }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a ideia daquela lâmina, nas cores do site: fundo #0B0C0E, grade de pontos verdes, brilho azul nos cantos, verde Matrix #41FF8A pro certo, vermelho #FF3B47 pro erro, toque de código verde. Rostos ESTILIZADOS (ícone), sem pessoa real: o assunto é a própria técnica (regra 27/11). Capa 1080x1350 (4:5), internas 1400x787 (16:9). ChatGPT pelo Chrome segue bloqueado e Magnific é proibido pra imagem, então ilustração própria no lugar de foto crua. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "faça a **IA** atuar de verdade",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/emocao-no-prompt-de-video-ia/01.jpg", "foco": 0.5 },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Vídeo de IA sai com cara **sem vida** quando o prompt só descreve o rosto.\n\nRosto parado não é atuação. Falta você dirigir a emoção.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/emocao-no-prompt-de-video-ia/02.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "A chave é **dirigir a emoção**, não só pedir \"feliz\".\n\nNomeia o sentimento E a intenção: o que a pessoa quer naquele instante.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/emocao-no-prompt-de-video-ia/03.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "Fala as **micro-expressões**:\n\n• a sobrancelha que sobe\n• o canto da boca que puxa\n• a direção do olhar\n\nÉ isso que o olho lê como vida.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/emocao-no-prompt-de-video-ia/04.jpg", "foco": 0.5 },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Direção do olhar com timing engana qualquer um:\n\n\"olha pra baixo e **ergue os olhos pra câmera**\" cria um micro-momento de tensão.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/emocao-no-prompt-de-video-ia/05.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "Prompt pronto (troca o personagem):\n\n**\"she looks down, then slowly raises her eyes to the camera, a subtle smile forming, eyebrows lifting\"**\n\nCopia e adapta.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/emocao-no-prompt-de-video-ia/06.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "O erro é pedir só \"happy\": a IA **sobreatua** e vira careta.\n\nSutileza vende. Dirige um sentimento por vez.\n\nQual emoção é a mais difícil de tirar da IA?\n\nSalva pra usar no próximo vídeo e **comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/emocao-no-prompt-de-video-ia/07.jpg", "foco": 0.5 },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

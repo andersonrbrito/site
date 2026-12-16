@@ -1,0 +1,47 @@
+{
+ "slug": "motion-blur-no-motion-graphics",
+ "dia": "2026-12-16",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Motion blur: por que seu motion trava",
+ "legenda": "Motion que anda aos pulinhos entrega o amador na hora. Quase sempre falta uma coisa só: motion blur.\n\nÉ o rastro que todo movimento real deixa. Liga no After Effects (ou CapCut/Premiere), pensa em shutter 180°, e aplica só na camada que se move, nunca no fundo. Blur demais vira borrão: menos é mais.\n\nVocê liga motion blur em tudo ou escolhe?\n\nSalva pra usar no próximo motion e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFontes: motion blur e shutter angle (Wikipedia).",
+ "fontes": [
+  { "titulo": "Motion blur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Motion_blur" },
+  { "titulo": "Shutter angle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shutter_angle" }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a ideia daquela lâmina, nas cores do site: fundo #0B0C0E, grade de pontos verdes, brilho azul, verde Matrix pro certo, vermelho pro erro, rastros borrados pra mostrar o motion blur. Capa 1080x1350, internas 1400x787. O assunto é a própria técnica, sem pessoa real (regra 27/11). ChatGPT pelo Chrome bloqueado e Magnific proibido pra imagem, então ilustração própria. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "seu motion tá **travado**",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/motion-blur-no-motion-graphics/01.jpg", "foco": 0.5 },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Motion blur é o **rastro** que todo movimento real deixa.\n\nSeu olho espera esse borrão. Sem ele, o movimento parece errado.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/motion-blur-no-motion-graphics/02.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "Sem motion blur o movimento anda aos pulinhos e entrega o **amador**.\n\nCom ele, tudo fica fluido e com cara de caro.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/motion-blur-no-motion-graphics/03.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "Onde ligar:\n\nNo After Effects tem o botão **Motion Blur** na camada. CapCut e Premiere também têm.\n\nLiga só no que se move.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/motion-blur-no-motion-graphics/04.jpg", "foco": 0.5 },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Quanto aplicar? Pensa em **shutter 180°**.\n\nÉ o padrão do cinema: borrão na medida, sem virar sujeira na tela.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/motion-blur-no-motion-graphics/05.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "Dica de ouro:\n\nMotion blur **só na camada que se move**, nunca no fundo. E combina com easing: acelera e desacelera junto.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/motion-blur-no-motion-graphics/06.jpg", "foco": 0.5 }
+  },
+  {
+   "texto": "O erro é blur demais: vira **borrão ilegível** e some a informação.\n\nMenos é mais.\n\nVocê liga motion blur em tudo ou escolhe?\n\nSalva esse e **comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": { "tipo": "imagem", "src": "/painel/carrosseis/motion-blur-no-motion-graphics/07.jpg", "foco": 0.5 },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
