@@ -1,0 +1,81 @@
+{
+ "slug": "upscale-salva-o-video-de-ia-mole",
+ "dia": "2026-12-17",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Seu vídeo de IA saiu mole? Upscale",
+ "legenda": "A IA entrega em 480p ou 720p de propósito: assim é mais rápida e barata. Mas dá pra recuperar a nitidez depois, no final.\n\nO upscale de IA não só estica — ele reconstrói o detalhe que faltava. O pulo do gato é a ordem: edita tudo em baixa e faz o upscale só no master, uma vez. Esticar na timeline só amplia o borrão.\n\nVocê já usa upscale nos seus cortes?\n\nSalva pra não esquecer e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Video super-resolution e Image scaling (Wikipedia).",
+ "fontes": [
+  {
+   "titulo": "Video super-resolution — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Video_super-resolution"
+  },
+  {
+   "titulo": "Image scaling — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Image_scaling"
+  }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina (split mole x nítido em 'pixels', reconstrução, borda, ordem do fluxo, card de ferramentas). Cores do site, capa 1080x1350, internas 1400x787. Sem pessoa real (regra 27/11). ChatGPT via Chrome bloqueado e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "Seu vídeo de IA saiu **mole**?",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/upscale-salva-o-video-de-ia-mole/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "A IA entrega em 480p ou 720p de propósito: assim é mais rápida e barata.\n\nMas dá pra **recuperar** a nitidez depois, no final.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/upscale-salva-o-video-de-ia-mole/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O **upscale** de IA não só estica: ele reconstrói o detalhe que faltava.\n\n2x, 4x, e a borda que era um borrão vira linha definida.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/upscale-salva-o-video-de-ia-mole/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O pulo do gato é a ordem: edita TUDO em baixa e faz o upscale **só no master**, no finalzinho.\n\nUma vez só, no arquivo final.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/upscale-salva-o-video-de-ia-mole/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Não confunde com esticar no editor.\n\nAumentar o tamanho na timeline só **amplia o borrão**. O upscale de IA cria pixel novo com detalhe.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/upscale-salva-o-video-de-ia-mole/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Na prática:\n\n• passa o render num **upscaler de IA** (tipo Topaz)\n• 720p → 1080p/4K reconstruído\n• exporta e entrega nítido",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/upscale-salva-o-video-de-ia-mole/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Vídeo de IA não precisa sair mole. Upscale no final salva o material.\n\nVocê já usa upscale?\n\nSalva pra não esquecer.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/upscale-salva-o-video-de-ia-mole/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "legenda-por-palavra-com-whisper",
+ "dia": "2026-12-17",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Legenda que gruda: uma palavra por vez",
+ "legenda": "Legenda boa não aparece em bloco. Ela entra uma palavra por vez, no ritmo exato da fala — é isso que prende o olho no vídeo.\n\nO atalho é o Whisper: a IA transcreve o seu áudio e marca o tempo de cada palavra, então a legenda já nasce sincronizada. Destaca a palavra-chave na cor do seu perfil e deixa o resto branco.\n\nVocê já legenda assim, palavra por palavra?\n\nSalva pra usar no próximo corte e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Whisper e Closed captioning (Wikipedia).",
+ "fontes": [
+  {
+   "titulo": "Whisper (speech recognition system) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system)"
+  },
+  {
+   "titulo": "Closed captioning — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Closed_captioning"
+  }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina para a ideia daquela lâmina, nas cores do site (fundo #0B0C0E, pontos verdes, brilho azul/verde, vermelho pro erro). Capa 1080x1350, internas 1400x787. O assunto é a própria técnica, sem pessoa real (regra 27/11). ChatGPT via Chrome bloqueado e Magnific proibido pra imagem, então ilustração própria. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "Legenda que **gruda** no vídeo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/legenda-por-palavra-com-whisper/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Legenda boa não aparece em bloco.\n\nEla entra **uma palavra por vez**, no ritmo exato da fala. É isso que prende o olho no vídeo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/legenda-por-palavra-com-whisper/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O segredo é o **Whisper**: a IA transcreve o seu áudio e marca o tempo de CADA palavra.\n\nA legenda já nasce sincronizada, sem você digitar na mão.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/legenda-por-palavra-com-whisper/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Em vez da frase inteira travada na tela, cada palavra aparece na hora que é dita.\n\nParece bobo, mas é o que segura a retenção.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/legenda-por-palavra-com-whisper/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Destaca a **palavra-chave** na cor do seu perfil e deixa o resto branco.\n\nO olho vai direto no que importa.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/legenda-por-palavra-com-whisper/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O fluxo é simples:\n\n1. extrai o áudio do vídeo\n2. roda o **whisper** (tempo por palavra)\n3. importa o .srt ou usa a legenda automática do CapCut e confere",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/legenda-por-palavra-com-whisper/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Legenda em bloco ninguém lê. Palavra por vez, no tempo certo, segura o vídeo.\n\nVocê já legenda assim?\n\nSalva pra usar no próximo corte.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/legenda-por-palavra-com-whisper/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

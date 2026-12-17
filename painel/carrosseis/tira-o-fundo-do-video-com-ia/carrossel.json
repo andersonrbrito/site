@@ -1,0 +1,81 @@
+{
+ "slug": "tira-o-fundo-do-video-com-ia",
+ "dia": "2026-12-17",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Troca o fundo do vídeo sem fundo verde",
+ "legenda": "A IA separa a pessoa do fundo quadro a quadro: é chroma key sem precisar de parede verde nem estúdio.\n\nCom o recorte na mão dá pra trocar o cenário, pôr a pessoa sobre um B-roll ou limpar um fundo bagunçado. O teste de um recorte bom é o cabelo — se os fios soltos ficaram, a máscara tá limpa. Luz boa e contraste com o fundo ajudam demais.\n\nVocê troca fundo nos seus vídeos?\n\nSalva pra testar e marca quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Chroma key e Image segmentation (Wikipedia).",
+ "fontes": [
+  {
+   "titulo": "Chroma key — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chroma_key"
+  },
+  {
+   "titulo": "Image segmentation — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Image_segmentation"
+  }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina (recorte sobre cenário novo, tiras quadro a quadro, usos, máscara no cabelo, luz+contraste, card de passos, erro do halo verde). Cores do site, capa 1080x1350, internas 1400x787. Sem pessoa real (regra 27/11): silhuetas estilizadas. ChatGPT via Chrome bloqueado e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "Fundo novo, **sem pano verde**.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/tira-o-fundo-do-video-com-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "A IA separa a pessoa do fundo **quadro a quadro**.\n\nÉ chroma key sem precisar de parede verde, sem estúdio.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/tira-o-fundo-do-video-com-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Com o recorte na mão dá pra:\n\n• trocar o cenário\n• pôr a pessoa sobre um B-roll\n• limpar um fundo bagunçado atrás de você",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/tira-o-fundo-do-video-com-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O teste do recorte bom é o **cabelo**.\n\nSe a IA respeitou os fios soltos, a máscara tá limpa. Se comeu o cabelo, refaz.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/tira-o-fundo-do-video-com-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "A cena ajuda muito:\n\n**luz boa** na pessoa e **contraste** com o fundo. Quanto mais a pessoa se destaca, mais limpo sai o recorte.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/tira-o-fundo-do-video-com-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Passo a passo:\n\n1. 'Remover fundo' do CapCut ou um remove background por IA\n2. confere a borda e o cabelo\n3. exporta com **alfa** (PNG / ProRes 4444)",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/tira-o-fundo-do-video-com-ia/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Halo verde na borda entrega o recorte porco. Capricha na luz e na máscara.\n\nVocê troca fundo nos seus vídeos?\n\nSalva pra testar.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/tira-o-fundo-do-video-com-ia/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

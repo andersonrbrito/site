@@ -1,0 +1,81 @@
+{
+ "slug": "iluminacao-no-prompt-de-ia",
+ "dia": "2026-12-17",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "A luz que faz a IA virar cinema",
+ "legenda": "A IA já sabe desenhar luz — você só precisa pedir pelo nome. Trocar \"bem iluminado\" pelo nome certo da luz muda a cara do vídeo inteiro.\n\nGolden hour pra aquele sol quente de fim de tarde, luz Rembrandt pra dar volume no rosto, contraluz pra separar a pessoa do fundo. Luz chapada e frontal é o que entrega a cara de IA genérica.\n\nQual dessas você testa primeiro?\n\nSalva o prompt pro próximo vídeo e manda pra quem cria contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Three-point lighting e Rembrandt lighting (Wikipedia).",
+ "fontes": [
+  {
+   "titulo": "Three-point lighting — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Three-point_lighting"
+  },
+  {
+   "titulo": "Rembrandt lighting — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting"
+  }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina (cone de luz, golden hour, triângulo Rembrandt, rim light, card de prompt). Cores do site, capa 1080x1350, internas 1400x787. Sem pessoa real (regra 27/11): silhuetas/rosto estilizado. Prompt do card em inglês (pilar de prompt cru em inglês pronto pra copiar). ChatGPT via Chrome bloqueado e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "A **luz** que vira cinema.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/iluminacao-no-prompt-de-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "A IA já sabe desenhar luz. Você só precisa **pedir pelo nome**.\n\nTrocar \"bem iluminado\" pelo nome certo da luz muda tudo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/iluminacao-no-prompt-de-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "**Golden hour**: o sol baixo e quente do fim de tarde.\n\nSombra longa, pele dourada, clima de filme. É o pedido mais fácil de acertar.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/iluminacao-no-prompt-de-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "**Luz Rembrandt**: um triângulo de luz numa bochecha e o resto na sombra.\n\nDá volume ao rosto e tira a cara de foto 3x4.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/iluminacao-no-prompt-de-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "**Contraluz** (rim light): a luz vem de trás e desenha uma borda brilhante na pessoa.\n\nÉ o que separa o personagem do fundo escuro.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/iluminacao-no-prompt-de-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Cola no seu prompt (e adapta pro assunto):\n\n\"soft key light from the left, warm golden hour backlight, rim light, deep shadows, cinematic\"",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/iluminacao-no-prompt-de-ia/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Luz chapada e frontal deixa tudo com cara de IA genérica. Nome da luz = cara de cinema.\n\nQual você testa primeiro?\n\nSalva esse prompt.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/iluminacao-no-prompt-de-ia/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
