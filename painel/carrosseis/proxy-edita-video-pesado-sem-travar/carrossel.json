@@ -1,0 +1,77 @@
+{
+ "slug": "proxy-edita-video-pesado-sem-travar",
+ "dia": "2026-12-18",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Proxy: edite vídeo 4K sem travar o PC",
+ "legenda": "Seu PC trava, pula e demora pra tocar o vídeo na edição? O arquivo tá pesado demais pra ele aguentar em tempo real.\n\nO truque é o proxy: o programa cria uma cópia leve e de baixa resolução, você edita nela fluida e, na hora de exportar, ele volta sozinho pro original em 4K. Tem no Premiere, DaVinci, Final Cut e CapCut. Proxy é só pra editar, a entrega sempre sai do arquivo original.\n\nSeu PC trava editando?\n\nSalva pra não esquecer e manda pra quem sofre com PC fraco.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe — Premiere Pro proxy workflow.",
+ "fontes": [
+  {
+   "titulo": "Adobe — Premiere Pro proxy workflow",
+   "url": "https://helpx.adobe.com/premiere-pro/using/proxy-workflow.html"
+  }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: 4K pesado↔proxy leve (capa), timeline travando com spinner, arquivo grande→cópia leve, toggle proxy/original, janela com menu de contexto, laptop com barra ok, export do original em 4K. Cores do site, capa 1080x1350, internas 1400x787. ChatGPT via Chrome bloqueado e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "**Proxy**: 4K sem travar.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/proxy-edita-video-pesado-sem-travar/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Seu vídeo trava, pula e demora pra tocar na edição?\n\nQuase sempre é o arquivo **pesado demais** pro seu PC aguentar em tempo real.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/proxy-edita-video-pesado-sem-travar/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O truque é o **proxy**: o programa cria uma cópia leve e de baixa resolução do seu vídeo.\n\nVocê edita nela, fluida.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/proxy-edita-video-pesado-sem-travar/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Na hora de exportar, ele **volta sozinho** pro arquivo original em alta.\n\nVocê edita leve e entrega em 4K. Um clique troca os dois.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/proxy-edita-video-pesado-sem-travar/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Tem no Premiere, DaVinci, Final Cut e CapCut.\n\nNo Premiere: botão direito nos clipes, Proxy, Create Proxies. Ele gera em segundo plano.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/proxy-edita-video-pesado-sem-travar/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Serve pra qualquer máquina mais fraca: notebook, PC antigo.\n\nQuanto mais pesado o vídeo (4K, muitos clipes), mais o proxy salva.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/proxy-edita-video-pesado-sem-travar/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Proxy é só pra editar: a entrega final sempre sai do arquivo original.\n\nSeu PC trava editando? Testa isso.\n\nSalva pra não esquecer.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/proxy-edita-video-pesado-sem-travar/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

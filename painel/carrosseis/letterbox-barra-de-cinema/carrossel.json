@@ -1,0 +1,81 @@
+{
+ "slug": "letterbox-barra-de-cinema",
+ "dia": "2026-12-18",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "A barra preta que dá cara de cinema",
+ "legenda": "Aquela barra preta em cima e embaixo do filme não é defeito, é escolha: chama letterbox.\n\nCinema é mais largo que a TV (proporção 2.39:1, a famosa 2.35), e a barra traz esse clima de filme na hora, além de esconder as pontas que você não quer mostrar. No Reels, use fina, pra não comer o vídeo.\n\nVocê usaria no seu próximo Reels?\n\nSalva a ideia e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Widescreen e aspect ratios (Wikipedia e ASC).",
+ "fontes": [
+  {
+   "titulo": "Wikipedia — Widescreen",
+   "url": "https://en.wikipedia.org/wiki/Widescreen"
+  },
+  {
+   "titulo": "ASC — Aspect ratios",
+   "url": "https://theasc.com/articles/aspect-ratios"
+  }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: frame com barras de cinema (capa), barras + check, comparação 16:9 vs 2.39:1, barras escondendo as pontas, como fazer no 9:16, barra fina ok vs grossa errada, frame polido. Cores do site, capa 1080x1350, internas 1400x787. ChatGPT via Chrome bloqueado e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "A **barra** que vira cinema.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/letterbox-barra-de-cinema/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Sabe aquela **barra preta** em cima e embaixo do filme?\n\nNão é defeito. É escolha. Chama letterbox.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/letterbox-barra-de-cinema/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Filme de cinema é mais largo que a TV: a proporção **2.39:1** (também chamada de 2.35).\n\nMais largo = mais épico.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/letterbox-barra-de-cinema/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "No seu vídeo, a barra faz duas coisas: dá **clima de filme** na hora e esconde o que você não quer mostrar nas pontas.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/letterbox-barra-de-cinema/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Como fazer: é uma faixa preta em cima e embaixo, por cima do vídeo.\n\nMuito editor usa pra marcar \"agora é cena séria\".",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/letterbox-barra-de-cinema/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Cuidado no Reels/Shorts: a tela já é alta (9:16).\n\nUse a barra **fina**, só pra dar o toque. Barra grossa come o vídeo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/letterbox-barra-de-cinema/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Um detalhe de 2 segundos que muda a percepção do seu conteúdo.\n\nVocê usaria no seu Reels?\n\nSalva a ideia.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/letterbox-barra-de-cinema/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

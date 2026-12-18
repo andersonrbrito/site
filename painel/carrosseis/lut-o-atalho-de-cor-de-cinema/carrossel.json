@@ -1,0 +1,81 @@
+{
+ "slug": "lut-o-atalho-de-cor-de-cinema",
+ "dia": "2026-12-18",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "LUT: o atalho de cor que o cinema usa",
+ "legenda": "LUT é o atalho de cor que o cinema usa: um arquivo que troca as cores do seu vídeo de uma vez, tipo um preset.\n\nA ordem importa: corrige a cor primeiro (deixa neutra), depois aplica a LUT de look por cima e baixa a intensidade pra uns 60-70%. Se gravou em Log, use a LUT da câmera antes. LUT é atalho, não conserta imagem ruim.\n\nVocê usa LUT ou faz tudo na mão?\n\nSalva esse passo a passo e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: MasterClass e Epidemic Sound (o que é LUT).",
+ "fontes": [
+  {
+   "titulo": "MasterClass — How to Color Grade Films With LUTs",
+   "url": "https://www.masterclass.com/articles/how-to-color-grade-films-with-luts"
+  },
+  {
+   "titulo": "Epidemic Sound — What is a LUT?",
+   "url": "https://www.epidemicsound.com/blog/what-is-a-lut/"
+  }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: frame dull→graded + cubo LUT (capa), arquivo de cor, muitos sliders vs 1 LUT, ordem corrige→look, slider de intensidade ~66%, Log→normal, antes/depois com check. Cores do site, capa 1080x1350, internas 1400x787. ChatGPT via Chrome bloqueado e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "**LUT**: cor de cinema num clique.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lut-o-atalho-de-cor-de-cinema/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "LUT é um **arquivo de cor**. Ele diz pro programa como trocar as cores do seu vídeo.\n\nTipo um preset de cor, pronto pra aplicar.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lut-o-atalho-de-cor-de-cinema/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Por que usar: em vez de mexer em dez controles, você aplica **um look** inteiro de uma vez.\n\nFunciona no Premiere, DaVinci, CapCut e Final Cut.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lut-o-atalho-de-cor-de-cinema/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A ordem certa: primeiro **corrige** a cor (deixa neutra), depois aplica a LUT de look por cima.\n\nLUT não conserta cor errada.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lut-o-atalho-de-cor-de-cinema/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Aplicou e ficou exagerado? Baixa a **intensidade** pra uns 60-70%.\n\nQuase toda LUT fica melhor com a força reduzida.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lut-o-atalho-de-cor-de-cinema/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Gravou em Log (imagem lavada)? Aí você precisa da **LUT da câmera** antes, pra imagem voltar ao normal. Só então o look.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lut-o-atalho-de-cor-de-cinema/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "LUT é atalho, não mágica: imagem ruim continua ruim.\n\nVocê usa LUT ou faz tudo na mão?\n\nSalva esse passo a passo.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/lut-o-atalho-de-cor-de-cinema/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

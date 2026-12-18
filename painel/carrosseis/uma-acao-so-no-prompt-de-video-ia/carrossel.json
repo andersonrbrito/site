@@ -1,0 +1,77 @@
+{
+ "slug": "uma-acao-so-no-prompt-de-video-ia",
+ "dia": "2026-12-18",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Seu vídeo de IA faz coisa demais? Peça uma ação só",
+ "legenda": "Seu vídeo de IA sai bagunçado? Quase sempre é prompt pedindo ação demais de uma vez.\n\nA regra que mais mudou meus resultados: uma ação clara por geração. Precisou de mais? Gera vários clipes curtos e junta na edição. E em image-to-video, não repita o que já está na imagem, descreva só o que se move.\n\nQual você vai refazer primeiro?\n\nSalva pra usar no próximo prompt e manda pra quem cria contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Runway — AI video prompting guide.",
+ "fontes": [
+  {
+   "titulo": "Runway — AI video prompting guide",
+   "url": "https://runwayml.com/resources/ai-video-prompting-guide"
+  }
+ ],
+ "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: arco de ação única (capa), setas caóticas, ação limpa, card de prompt, fila de clipes, image-to-video, loop de iteração. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem pessoa real. ChatGPT via Chrome bloqueado e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+ "slides": [
+  {
+   "texto": "**Uma ação** só.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/uma-acao-so-no-prompt-de-video-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Seu vídeo de IA vira bagunça quando você pede muita coisa de uma vez.\n\nO modelo tenta fazer tudo e **não faz nada direito**.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/uma-acao-so-no-prompt-de-video-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A regra que mudou meus vídeos: **uma ação clara** por geração.\n\nAndar OU sentar OU virar. Não os três no mesmo clipe.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/uma-acao-so-no-prompt-de-video-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Começa pelo tipo de plano, depois a ação única:\n\n\"tracking shot, a woman walks toward the camera, slow\"\n\nUma frase, um movimento.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/uma-acao-so-no-prompt-de-video-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+  },
+  {
+   "texto": "Precisa de várias ações? **Gera vários clipes** curtos (uns 5 a 10 s cada) e junta na edição.\n\nÉ assim que sai limpo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/uma-acao-so-no-prompt-de-video-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Image-to-video: não descreva o que já tá na imagem.\n\nA IA já vê a foto. **Fale só o que se move** e como.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/uma-acao-so-no-prompt-de-video-ia/06.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Draft curto, vê o maior erro, conserta só aquilo. Repete.\n\nQual vídeo você vai refazer com uma ação só?\n\nSalva pra usar no próximo prompt.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/uma-acao-so-no-prompt-de-video-ia/07.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
