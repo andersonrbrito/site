@@ -1,0 +1,77 @@
+{
+  "slug": "vinheta-guia-o-olhar-no-video",
+  "dia": "2026-12-19",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "O truque invisível que guia o olho no vídeo",
+  "legenda": "Seu vídeo tá 'chapado' e o olho se perde na tela? Falta direcionar pra onde olhar.\n\nA vinheta escurece de leve os cantos e deixa o centro mais claro, então o olho vai direto pro assunto. O segredo é a sutileza: se dá pra ver a borda preta, exagerou. Combina com o close no clímax e com o foco raso, tudo empurrando o olho pro centro.\n\nSeu vídeo guia o olho ou deixa solto?\n\nSalva pra testar no próximo corte e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Wikipedia — Vignetting.",
+  "fontes": [
+    {
+      "titulo": "Wikipedia — Vignetting",
+      "url": "https://en.wikipedia.org/wiki/Vignetting"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: quadro com cantos escuros e centro aceso (capa), quadro chapado, vinheta focando o assunto, sutil x exagerado (check/X), camada preta com furo radial (máscara), centro em foco com bokeh, quadro acabado + check. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem pessoa real. ChatGPT via Chrome indisponível e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+  "slides": [
+    {
+      "texto": "**Escurece as bordas.**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/vinheta-guia-o-olhar-no-video/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Seu vídeo tá 'chapado' e o olho se perde na tela.\n\nFalta **direcionar** pra onde olhar.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/vinheta-guia-o-olhar-no-video/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A **vinheta** escurece de leve os cantos e deixa o centro mais claro.\n\nO olho vai direto pro assunto.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/vinheta-guia-o-olhar-no-video/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O segredo é a **sutileza**: se dá pra ver a borda preta, exagerou.\n\nAbaixa a opacidade até quase sumir.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/vinheta-guia-o-olhar-no-video/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Dá pra fazer com o ajuste \"vignette\" do editor, ou uma camada preta com o meio apagado (**máscara radial**).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/vinheta-guia-o-olhar-no-video/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Combina com o **close no clímax** e com o foco raso: tudo empurra o olho pro centro.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/vinheta-guia-o-olhar-no-video/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Usa pouco e em quase todo plano principal. Vira acabamento invisível.\n\nSeu vídeo guia o olho ou deixa solto?\n\nSalva pra testar no corte.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/vinheta-guia-o-olhar-no-video/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

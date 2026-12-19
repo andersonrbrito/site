@@ -1,0 +1,77 @@
+{
+  "slug": "regra-dos-tercos-no-enquadramento",
+  "dia": "2026-12-19",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Pare de centralizar o assunto (regra dos terços)",
+  "legenda": "Seu vídeo fica parado quando você joga tudo no centro do quadro.\n\nA regra dos terços é o atalho mais simples pra dar vida ao enquadramento: divide a tela em 3 por 3 e põe o que importa nas linhas e nos cruzamentos, não no meio. Vale pra sua câmera e pro enquadramento da IA (\"rule of thirds composition\").\n\nQual enquadramento você vai refazer primeiro?\n\nSalva pra lembrar na próxima gravação e manda pra quem filma contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe — Rule of thirds.",
+  "fontes": [
+    {
+      "titulo": "Adobe — How to use the rule of thirds",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/rule-of-thirds.html"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: grade de terços com ponto no cruzamento (capa), assunto centralizado/parado, grade destacada, os 4 cruzamentos, lead room, grade no visor da IA, visor com check. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem pessoa real (técnica abstrata). ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço (após 23/11).",
+  "slides": [
+    {
+      "texto": "**Tira do centro.**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/regra-dos-tercos-no-enquadramento/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Você centraliza tudo e o quadro fica parado, sem respiro.\n\nO olho não sabe pra onde ir.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/regra-dos-tercos-no-enquadramento/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A **regra dos terços**: divide a tela em 3 por 3 e põe o que importa nas linhas, não no meio.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/regra-dos-tercos-no-enquadramento/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Os pontos fortes são onde as linhas **se cruzam**.\n\nRosto, olhos ou o produto ficam ali.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/regra-dos-tercos-no-enquadramento/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Deixa espaço pra onde a pessoa **olha ou anda**.\n\nSe ela olha pra direita, sobra espaço na direita.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/regra-dos-tercos-no-enquadramento/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Vale pro seu vídeo e pro **enquadramento da IA**: é só pedir \"rule of thirds composition\" no prompt.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/regra-dos-tercos-no-enquadramento/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Quase toda câmera tem a grade: liga nas configurações e treina o olho.\n\nQual enquadramento você vai refazer?\n\nSalva pra lembrar na gravação.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/regra-dos-tercos-no-enquadramento/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "crossfade-de-audio-sem-estalo",
+  "dia": "2026-12-19",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Seu corte de som dá um 'tec'? Falta crossfade",
+  "legenda": "Você corta o áudio e dá aquele 'tec' no ponto do corte. É o clique que entrega vídeo amador.\n\nAcontece porque o som foi cortado no meio da onda. A solução é o crossfade de áudio: uma transiçãozinha onde um som some e o outro entra (uns 2 a 5 quadros já resolvem). Use também um fade out de 1 segundo no fim pra não cortar seco no silêncio.\n\nQual som seu vive estalando no corte?\n\nSalva pra não esquecer no próximo corte e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Wikipedia — Fade (audio engineering).",
+  "fontes": [
+    {
+      "titulo": "Wikipedia — Fade (audio engineering)",
+      "url": "https://en.wikipedia.org/wiki/Fade_(audio_engineering)"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: duas ondas com faísca vermelha (capa), corte seco com zigue-zague, onda cortada no meio, ondas em crossfade (X), timeline com clipes sobrepostos, fade out descendente, onda limpa + check. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem pessoa real. ChatGPT via Chrome indisponível e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+  "slides": [
+    {
+      "texto": "**O estalo no corte.**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/crossfade-de-audio-sem-estalo/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Você corta o áudio e dá aquele **'tec'** no ponto do corte.\n\nÉ o clique que entrega vídeo amador.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/crossfade-de-audio-sem-estalo/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Isso acontece porque o som foi cortado **no meio da onda**.\n\nO salto brusco vira um estalo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/crossfade-de-audio-sem-estalo/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A solução é o **crossfade de áudio**: um som some enquanto o outro entra.\n\nUns 2 a 5 quadros já resolvem.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/crossfade-de-audio-sem-estalo/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Quase todo editor tem: arrasta um clipe de áudio **em cima do outro** ou aplica \"constant power\".\n\nO ouvido não percebe o corte.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/crossfade-de-audio-sem-estalo/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Use também no **fim** do vídeo: um fade out de 1 segundo evita o corte seco no silêncio.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/crossfade-de-audio-sem-estalo/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Regra: todo corte de áudio ganha um micro-crossfade. Vira automático.\n\nQual som seu vive estalando?\n\nSalva pro próximo corte.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/crossfade-de-audio-sem-estalo/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

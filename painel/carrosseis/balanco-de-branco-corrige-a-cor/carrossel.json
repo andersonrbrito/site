@@ -1,0 +1,77 @@
+{
+  "slug": "balanco-de-branco-corrige-a-cor",
+  "dia": "2026-12-19",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Sua pele sai amarelada? É o balanço de branco",
+  "legenda": "Seu vídeo sai amarelado ou azulado e você não sabe por quê.\n\nQuase sempre é o balanço de branco: é dizer pra câmera (ou pro editor) qual é o branco da cena. Pega um ponto que deveria ser branco ou cinza, usa o conta-gotas e a cor neutraliza sozinha. Faça isso antes de dar o look (teal & orange, LUT), senão o look só piora a cor errada.\n\nQual cor você vive corrigindo nos seus vídeos?\n\nSalva pra usar na próxima edição e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe — White balance.",
+  "fontes": [
+    {
+      "titulo": "Adobe — White balance",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/white-balance.html"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: split quente/neutro (capa), quadro amarelado, conta-gotas no cartão cinza, antes/depois, régua de temperatura, ordem corrige-branco→look, quadro neutro + check. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem pessoa real. ChatGPT via Chrome indisponível e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+  "slides": [
+    {
+      "texto": "**O branco errado.**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/balanco-de-branco-corrige-a-cor/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Seu vídeo sai amarelado ou azulado e você não sabe por quê.\n\nQuase sempre é o **balanço de branco**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/balanco-de-branco-corrige-a-cor/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Balanço de branco é dizer pra câmera (ou pro editor) **qual é o branco** da cena.\n\nAcertou o branco, acertou o resto.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/balanco-de-branco-corrige-a-cor/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O jeito rápido: pega um ponto que **deveria ser branco ou cinza** e usa o conta-gotas.\n\nA cor neutraliza sozinha.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/balanco-de-branco-corrige-a-cor/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Luz quente (lâmpada amarela) puxa pro laranja.\n\nLuz fria (LED, sombra) puxa pro azul. Você **corrige os dois**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/balanco-de-branco-corrige-a-cor/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Faça isso **antes** de dar o look (teal & orange, LUT).\n\nLook em cima de cor errada só piora.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/balanco-de-branco-corrige-a-cor/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Na IA, diga a temperatura: \"neutral white balance\" ou \"warm tungsten light\".\n\nQual cor você vive corrigindo?\n\nSalva pra próxima edição.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/balanco-de-branco-corrige-a-cor/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
