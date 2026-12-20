@@ -1,0 +1,81 @@
+{
+  "slug": "iluminacao-3-pontos-cara-de-estudio",
+  "dia": "2026-12-20",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Luz de 3 pontos: cara de estúdio sem kit caro",
+  "legenda": "Luz boa resolve mais que câmera cara.\n\nA regra das 3 luzes é o atalho: principal (key) forte num ângulo, preenchimento (fill) fraco do outro lado pra abrir a sombra e contraluz (back) atrás pra te descolar do fundo. Dá pra fazer com luminária, abajur e a janela de casa.\n\nQual das 3 falta no seu setup?\n\nSalva pra montar na próxima gravação e manda pra quem grava contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Vimeo e MasterClass sobre iluminação de 3 pontos.",
+  "fontes": [
+    {
+      "titulo": "Vimeo — An introduction to three-point lighting",
+      "url": "https://vimeo.com/blog/post/an-introduction-to-three-point-lighting"
+    },
+    {
+      "titulo": "MasterClass — What is three-point lighting",
+      "url": "https://www.masterclass.com/articles/what-is-three-point-lighting-learn-about-the-lighting-technique-and-tips-for-the-best-three-point-lighting-setups"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: silhueta com 3 cones de luz (capa), luz chapada/achatada, key a 45° com sombra, fill suave do lado oposto, contraluz verde de contorno, diagrama top-down com câmera, retrato bem iluminado. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem pessoa real (técnica abstrata). ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço (após 23/11).",
+  "slides": [
+    {
+      "texto": "**3 luzes** pra parecer estúdio",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/iluminacao-3-pontos-cara-de-estudio/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Luz chapada deixa o vídeo **sem profundidade**.\n\nUma lâmpada só na frente achata o rosto e some com o fundo. Fica com cara de câmera de segurança.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/iluminacao-3-pontos-cara-de-estudio/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A **luz principal (key)** é a mais forte.\n\nPõe ela a uns 45° do rosto, um pouco acima. Ela decide de que lado cai a sombra.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/iluminacao-3-pontos-cara-de-estudio/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A **luz de preenchimento (fill)** fica do lado oposto, mais fraca.\n\nEla abre a sombra sem apagar. Um rebatedor branco ou a janela já resolvem.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/iluminacao-3-pontos-cara-de-estudio/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "A **contraluz (back)** fica atrás, apontada pra nuca.\n\nÉ ela que te descola do fundo e dá o contorno de cinema.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/iluminacao-3-pontos-cara-de-estudio/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Montando: key num ângulo, fill do outro lado, back atrás.\n\nAjusta a **key primeiro** e depois equilibra o resto.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/iluminacao-3-pontos-cara-de-estudio/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Sem kit caro vale luminária, abajur e a janela de casa.\n\nQual dessas 3 falta no seu setup hoje?\n\nSalva pra montar antes da próxima gravação.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/iluminacao-3-pontos-cara-de-estudio/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

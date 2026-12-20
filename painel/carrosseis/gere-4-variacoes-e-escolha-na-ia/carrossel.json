@@ -1,0 +1,81 @@
+{
+  "slug": "gere-4-variacoes-e-escolha-na-ia",
+  "dia": "2026-12-20",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Gere 4 variações e escolha, não refaça do zero",
+  "legenda": "Refazer imagem de IA do zero é perda de tempo.\n\nO fluxo que economiza: gere 4 variações do mesmo prompt, escolha a melhor e salve ela com o prompt, depois mude uma coisa só por rodada (luz, ângulo). Travou a seed e botou uma referência, as próximas mantêm a mesma cara. Dá pra chegar no resultado sem recomeçar toda hora.\n\nQuantas vezes você refez do zero sem precisar?\n\nSalva esse fluxo pra próxima geração e manda pra quem cria contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: CapCut e Ideogram sobre variações e refino de prompt.",
+  "fontes": [
+    {
+      "titulo": "CapCut — AI image variations",
+      "url": "https://www.capcut.com/create/ai-image-variations-guide"
+    },
+    {
+      "titulo": "Ideogram — Prompt iteration and refinement",
+      "url": "https://docs.ideogram.ai/using-ideogram/getting-started/prompting-guide/6-prompt-iteration-and-refinement"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: grade 2x2 de variações com uma destacada em verde (capa), 1 imagem com X e seta de refazer, prompt gerando 4, grade com a melhor marcada, a escolhida virando variante com 1 ajuste, cadeado de seed + dígitos, funil 4->1. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto. ChatGPT via Chrome indisponível e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+  "slides": [
+    {
+      "texto": "Para de **refazer do zero**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/gere-4-variacoes-e-escolha-na-ia/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Imagem de IA saiu meia-boca e você **joga tudo fora**?\n\nApaga o prompt, começa de novo e perde o que já estava bom. Dá raiva e gasta tempo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/gere-4-variacoes-e-escolha-na-ia/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Faz o contrário: do mesmo prompt, **gere 4 de uma vez**.\n\nA IA sempre varia um pouco. Em vez de 1 tentativa, você olha 4 caminhos.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/gere-4-variacoes-e-escolha-na-ia/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "**Escolhe a melhor** das 4 e guarda ela com o prompt que gerou.\n\nAntes de mexer em qualquer coisa, salva a boa pra não perder.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/gere-4-variacoes-e-escolha-na-ia/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Agora **muda uma coisa só** por rodada.\n\nSó a luz, ou só o ângulo. Trocando tudo de uma vez você nunca sabe o que melhorou.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/gere-4-variacoes-e-escolha-na-ia/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Gostou da base? **Trava a semente (seed)** e usa uma imagem de referência.\n\nAssim as próximas mantêm a mesma cara e só muda o que você pediu.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/gere-4-variacoes-e-escolha-na-ia/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Gera em lote, filtra, ajusta um detalhe. É mais rápido que recomeçar.\n\nQuantas vezes você já refez do zero sem precisar?\n\nSalva esse fluxo pra próxima geração.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/gere-4-variacoes-e-escolha-na-ia/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

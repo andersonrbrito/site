@@ -1,0 +1,81 @@
+{
+  "slug": "plano-e-contraplano-no-dialogo",
+  "dia": "2026-12-20",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Plano e contraplano: filme um diálogo que prende",
+  "legenda": "Conversa bem filmada não é num quadro só.\n\nÉ o plano e contraplano: você grava a pessoa A falando, depois reposiciona e grava a B, cada uma no seu terço olhando pra outra. Mantém as câmeras do mesmo lado da linha (regra dos 180°) pra cena não virar e, na edição, alterna os dois no ritmo da fala.\n\nQual diálogo seu pede isso?\n\nSalva pra usar na próxima gravação e manda pra quem grava contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: StudioBinder e Adobe sobre shot/reverse shot.",
+  "fontes": [
+    {
+      "titulo": "StudioBinder — Shot reverse shot",
+      "url": "https://www.studiobinder.com/blog/shot-reverse-shot"
+    },
+    {
+      "titulo": "Adobe — Reverse shot",
+      "url": "https://www.adobe.com/creativecloud/video/production/cinematography/camera-shots-and-angles/reverse-shot.html"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: dois frames de TV olhando um pro outro com seta verde (capa), plano aberto parado, plano A no terço olhando pro lado, contraplano B no terço oposto, diagrama top-down da linha dos 180° com 2 câmeras do mesmo lado, plano over the shoulder, tira A/B/A/B na linha do tempo. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem pessoa real (técnica abstrata). ChatGPT via Chrome indisponível e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+  "slides": [
+    {
+      "texto": "Diálogo que **não cansa**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/plano-e-contraplano-no-dialogo/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Diálogo num **plano aberto parado** cansa rápido.\n\nOs dois no mesmo quadro, câmera fixa, e o olho não tem pra onde ir.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/plano-e-contraplano-no-dialogo/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Filma **um de cada vez**.\n\nPrimeiro só a pessoa A falando, enquadrada num terço, olhando pro lado de quem ouve.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/plano-e-contraplano-no-dialogo/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Depois o **contraplano**: só a pessoa B, no terço oposto, olhando de volta.\n\nÉ a mesma cena filmada em dois tempos.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/plano-e-contraplano-no-dialogo/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Mantém as duas câmeras **do mesmo lado** da linha entre eles (regra dos 180°).\n\nAssim um sempre olha pra direita e o outro pra esquerda, e a cena não vira.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/plano-e-contraplano-no-dialogo/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O **plano por cima do ombro** (over the shoulder) junta os dois.\n\nPõe o ombro de quem ouve na frente e dá profundidade pra conversa.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/plano-e-contraplano-no-dialogo/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Na edição, alterna A e B no ritmo da fala e corta nas reações.\n\nQual cena de diálogo você vai refazer assim?\n\nSalva pra lembrar na próxima gravação.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/plano-e-contraplano-no-dialogo/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

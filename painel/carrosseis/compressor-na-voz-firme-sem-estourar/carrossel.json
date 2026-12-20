@@ -1,0 +1,81 @@
+{
+  "slug": "compressor-na-voz-firme-sem-estourar",
+  "dia": "2026-12-20",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Compressor: a voz que não some e não estoura",
+  "legenda": "Voz boa não é voz alta, é voz parelha.\n\nO compressor faz isso: abaixa só os picos (o que passa do threshold) na intensidade que você escolhe no ratio e depois sobe tudo junto no makeup. O resultado é uma voz firme, que não some nem estoura e não faz ninguém mexer no volume.\n\nQue parte da sua locução mais sobe e desce?\n\nSalva pra usar na próxima gravação e manda pra quem narra contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe (audio compressor) e Adobe Audition.",
+  "fontes": [
+    {
+      "titulo": "Adobe — What is an audio compressor",
+      "url": "https://www.adobe.com/creativecloud/video/discover/audio-compressor.html"
+    },
+    {
+      "titulo": "Adobe Audition — Amplitude and compression effects",
+      "url": "https://helpx.adobe.com/audition/using/amplitude-compression-effects.html"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: onda azul com linha de threshold verde (capa), onda com picos e vales (clip), threshold marcado, picos empurrados pra baixo (ratio), tudo subindo parelho (makeup), curva de envelope attack/release, onda parelha com check verde. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto. ChatGPT via Chrome indisponível e Magnific proibido pra imagem. CTA do Kit sem preço (após 23/11).",
+  "slides": [
+    {
+      "texto": "**Voz firme** sem estourar",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/compressor-na-voz-firme-sem-estourar/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Sua voz **some e estoura** no mesmo vídeo.\n\nUma hora grita, na outra você não escuta. O ouvinte fica mexendo no volume o tempo todo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/compressor-na-voz-firme-sem-estourar/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O compressor começa a agir num ponto: o **threshold**.\n\nTudo que passa dessa linha ele entende como alto demais.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/compressor-na-voz-firme-sem-estourar/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A **razão (ratio)** diz quanto ele abaixa o que passou da linha.\n\n3:1 já segura bem a voz: os picos descem e o resto fica igual.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/compressor-na-voz-firme-sem-estourar/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Depois você sobe tudo junto no **ganho de saída (makeup)**.\n\nComo o teto baixou, a voz inteira sobe parelha e firme.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/compressor-na-voz-firme-sem-estourar/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "**Attack e release** são a velocidade dele.\n\nPra voz: ataque médio pra não comer o começo da palavra e saída rápida pra soltar natural.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/compressor-na-voz-firme-sem-estourar/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "No fim a voz fica no mesmo volume do começo ao fim.\n\nQue trecho seu mais sobe e desce de volume?\n\nSalva pra aplicar na próxima locução.\n**Comenta KIT** que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/compressor-na-voz-firme-sem-estourar/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
