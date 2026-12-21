@@ -1,0 +1,81 @@
+{
+  "slug": "montagem-passagem-de-tempo",
+  "dia": "2026-12-21",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Montagem: a passagem de tempo em poucos segundos",
+  "legenda": "Mostrar um processo inteiro em tempo real mata o vídeo.\n\nA montagem resolve: você junta cortes curtos dos momentos-chave (começo, virada, resultado), põe uma música por baixo pra dar ritmo e marca a passagem de tempo com pistas (dia pra noite, relógio, estação). Semanas cabem em poucos segundos sem cansar.\n\nQue processo seu daria uma boa montagem?\n\nSalva pra usar na próxima edição e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: StudioBinder e MasterClass sobre montage.",
+  "fontes": [
+    {
+      "titulo": "StudioBinder — What is a montage",
+      "url": "https://www.studiobinder.com/blog/what-is-a-montage-definition/"
+    },
+    {
+      "titulo": "MasterClass — What is montage in filmmaking",
+      "url": "https://www.masterclass.com/articles/what-is-montage-in-filmmaking-how-to-create-a-memorable-montage"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: filmstrip + seta de tempo + relógio (capa), um plano longo com timeline chata, clipes curtos comprimidos, 3 momentos-chave marcados em verde, clipes sobre waveform (música), clipes com dia→noite e relógio, timeline longa colapsando em curta. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem pessoa real (técnica abstrata). ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço.",
+  "slides": [
+    {
+      "texto": "**Semanas** em 5 segundos",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/montagem-passagem-de-tempo/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Mostrar um processo em **tempo real** cansa.\n\nUma tarefa inteira num plano só, sem corte, e o vídeo arrasta antes de chegar no ponto.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/montagem-passagem-de-tempo/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A montagem é uma **sequência de cortes curtos** que comprime o tempo.\n\nVários clipinhos em ordem passam dias ou meses em segundos, sem narrar cada passo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/montagem-passagem-de-tempo/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Escolhe só os **momentos-chave**: o começo, uma virada no meio e o resultado.\n\nO cérebro preenche o resto sozinho.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/montagem-passagem-de-tempo/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Uma **faixa de música** por baixo amarra tudo.\n\nA batida dá o ritmo dos cortes e faz os clipes soltos virarem uma coisa só.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/montagem-passagem-de-tempo/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Marca a **passagem de tempo** com pistas: dia virando noite, um relógio, a estação ou o lugar mudando.\n\nAssim ninguém se perde no salto.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/montagem-passagem-de-tempo/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Dias de trabalho viram 5 segundos que prendem.\n\nQue processo seu daria uma boa montagem?",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/montagem-passagem-de-tempo/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

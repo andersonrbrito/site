@@ -1,0 +1,81 @@
+{
+  "slug": "eq-da-voz-abafada-ou-fininha",
+  "dia": "2026-12-21",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "EQ da voz: tira o abafado e o fininho",
+  "legenda": "Voz boa não é só microfone caro, é EQ.\n\nA ordem que resolve: corta os graves com um passa-alta perto de 80 Hz, tira a lama entre 200 e 500 Hz (a tal da voz 'abafada') e dá uma leve subida na presença entre 1 e 4 kHz pra clarear. Mão leve, sempre comparando ligado e desligado.\n\nA sua voz sai mais abafada ou mais fininha?\n\nSalva pra usar na próxima narração e manda pra quem grava contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Avid e iZotope sobre EQ de voz.",
+  "fontes": [
+    {
+      "titulo": "Avid — How to EQ vocals",
+      "url": "https://www.avid.com/resource-center/how-to-eq-vocals"
+    },
+    {
+      "titulo": "iZotope — How to EQ vocals",
+      "url": "https://www.izotope.com/en/learn/how-to-eq-vocals"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: curva de EQ sobre espectro (capa), espectro com lombada grave marcada (problema), passa-alta cortando o grave, notch na lama dos médios-graves, bump na presença destacado em verde, duas curvas comparadas + sliders (mão leve), espectro limpo e equilibrado. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem pessoa real. ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço.",
+  "slides": [
+    {
+      "texto": "Voz de **rádio** com EQ",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/eq-da-voz-abafada-ou-fininha/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Sua voz sai **abafada** ou **fininha**?\n\nQuase nunca é o microfone: é o equilíbrio das frequências que tá torto.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/eq-da-voz-abafada-ou-fininha/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Primeiro, um **corte dos graves** (filtro passa-alta) perto de 80 Hz.\n\nTira o ronco, o vento e a vibração da mesa sem mexer na voz.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/eq-da-voz-abafada-ou-fininha/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Depois, **corta a lama** entre 200 e 500 Hz.\n\nUma redução suave de 3 a 6 dB aí já tira o som de voz presa dentro de uma caixa.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/eq-da-voz-abafada-ou-fininha/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Pra clareza, uma **leve subida na presença**, entre 1 e 4 kHz.\n\n2 a 4 dB fazem a voz saltar pra frente e ficar fácil de ouvir no celular.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/eq-da-voz-abafada-ou-fininha/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Mão leve: se exagerar na presença, o **'sss' estoura**.\n\nMexe pouco, compara ligado e desligado e confia mais no ouvido do que no desenho da curva.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/eq-da-voz-abafada-ou-fininha/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A mesma voz fica limpa, cheia e fácil de entender.\n\nA sua sai mais abafada ou mais fininha?",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/eq-da-voz-abafada-ou-fininha/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

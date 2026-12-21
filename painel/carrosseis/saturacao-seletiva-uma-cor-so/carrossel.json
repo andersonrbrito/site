@@ -1,0 +1,81 @@
+{
+  "slug": "saturacao-seletiva-uma-cor-so",
+  "dia": "2026-12-21",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Saturação seletiva: deixe só uma cor na cena",
+  "legenda": "Cor demais na tela espalha a atenção.\n\nA saturação seletiva concentra: você dessatura a cena toda, escolhe uma cor com o conta-gotas e mantém só ela viva (mexendo na curva de matiz x saturação). Uma máscara no objeto deixa tudo limpo, sem cor vazando no resto. O olho vai direto pro que importa.\n\nEm que vídeo seu isso ia funcionar?\n\nSalva pra usar na próxima cor e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe Premiere Pro e Pinnacle sobre selective color.",
+  "fontes": [
+    {
+      "titulo": "Adobe — Isolate a color in Premiere Pro",
+      "url": "https://www.adobe.com/learn/premiere-pro/web/isolate-color"
+    },
+    {
+      "titulo": "Pinnacle — Selective Color",
+      "url": "https://pinnaclesys.com/en/tips/pinnacle/selective-color"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: cena cinza com um elemento verde vivo (capa), cena cheia de cores competindo (problema), split cor→cinza, roda de matiz com conta-gotas escolhendo o verde, curva matiz x saturação com uma banda em pé, objeto com máscara + pontos de tracking, cena final cinza com uma cor pop. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem pessoa real. ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço.",
+  "slides": [
+    {
+      "texto": "Uma **cor** no meio do cinza",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/saturacao-seletiva-uma-cor-so/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Cena com **cor demais** confunde.\n\nQuando tudo grita, o olho não sabe pra onde ir e nada se destaca.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/saturacao-seletiva-uma-cor-so/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O truque: **dessatura a cena toda** e deixa em preto e branco.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/saturacao-seletiva-uma-cor-so/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Com o conta-gotas, **escolhe uma cor** pra manter viva: o vermelho de um carro, o verde de uma placa.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/saturacao-seletiva-uma-cor-so/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Na prática, mexe na **curva de matiz x saturação**: zera tudo e levanta só a faixa daquela cor.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/saturacao-seletiva-uma-cor-so/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Pra ficar limpo, usa uma **máscara** no objeto e deixa a IA seguir ele pela cena, sem cor vazando no resto.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/saturacao-seletiva-uma-cor-so/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O olhar vai direto pro que importa e a cena ganha peso.\n\nEm que vídeo seu isso ia funcionar?",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/saturacao-seletiva-uma-cor-so/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "relight-ia-refaz-a-luz",
+  "dia": "2026-12-21",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Relight: a IA refaz a luz da sua imagem",
+  "legenda": "Luz errada não é mais o fim da imagem.\n\nO relight com IA entende o volume da cena em 3D e deixa você reposicionar a luz depois de pronto: de lado pra dar relevo, por trás pra contraluz, mais quente ou mais fria, mais forte ou mais suave. Dá até pra usar uma imagem de referência e copiar a luz dela.\n\nQual foto sua pedia uma luz melhor?\n\nSalva pra testar na próxima imagem e manda pra quem cria contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: PetaPixel e DIYPhotography sobre relight com IA.",
+  "fontes": [
+    {
+      "titulo": "PetaPixel — This AI App Lets You Relight Your Photos",
+      "url": "https://petapixel.com/2026/01/09/this-ai-app-lets-you-relight-your-photos/"
+    },
+    {
+      "titulo": "DIYPhotography — Can AI Adjust Your Photo Lighting?",
+      "url": "https://www.diyphotography.net/ai-adjust-photo-lighting-relight/"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: retrato com contraluz + luz sendo arrastada (capa), retrato com luz chapada (problema), imagem entrando num painel de IA, esfera 3D com handle de luz, barra de temperatura quente-frio + slider de intensidade, imagem de referência transferindo a luz, retrato final com luz de cinema (key lateral + rim). Cores do site, capa 1080x1350, internas 1400x787 16:9, sem texto e sem rosto real (silhueta abstrata). ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço.",
+  "slides": [
+    {
+      "texto": "Mude a **luz** depois de pronto",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/relight-ia-refaz-a-luz/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "A foto ou o frame saiu com **luz chapada**?\n\nAntes era refazer tudo. A luz errada estragava a imagem inteira.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/relight-ia-refaz-a-luz/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Agora é **relight**: você joga a imagem numa IA e ela entende o volume do rosto e da cena em 3D.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/relight-ia-refaz-a-luz/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Aí você **posiciona a luz** onde quiser: de lado pra dar relevo, de cima, ou por trás pra uma contraluz.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/relight-ia-refaz-a-luz/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Dá pra ajustar **temperatura e intensidade**: luz mais quente ou mais fria, mais forte ou mais suave, sem estourar.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/relight-ia-refaz-a-luz/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Pra casar com uma cena, usa uma **imagem de referência**: a IA copia a luz dela e aplica no seu sujeito.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/relight-ia-refaz-a-luz/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A mesma imagem ganha luz de cinema, com direção e clima.\n\nQual foto sua pedia uma luz melhor?",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/relight-ia-refaz-a-luz/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
