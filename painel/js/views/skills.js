@@ -1,32 +1,8 @@
+// AcervO_ (rota /skills, no lugar da antiga SkillS_): Acervo (tudo o que temos), Skills ligadas (escolha) e Prompts.
 import { h } from "../util.js";
+import acervo from "./acervo.js?v=20261222a";
 import promptsArea from "./prompts.js?v=20261117b";
-import { pageHead, alertBox, toast, copiarTexto } from "../ui.js?v=20261117a";
-import { CATS, SKILLS } from "../skills-data.js?v=20261108b";
-
-const NEC = { essencial: "Essencial", util: "Útil", opcional: "Opcional" };
-// Catálogo de skills, plugins e repositórios (dados em js/skills-data.js), com filtro local.
-function catalogo() {
-  let fil = "todos";
-  const out = h("div", { class: "stack-lg" });
-  const draw = () => {
-    const vis = SKILLS.filter((s) => fil === "todos" || (fil === "uso" ? s.uso : fil === "rec" ? !s.uso : s.nec === fil));
-    const chips = [["todos", "Todas", SKILLS.length], ["uso", "Eu uso", SKILLS.filter((s) => s.uso).length], ["rec", "Recomendadas", SKILLS.filter((s) => !s.uso).length],
-      ["essencial", "Essenciais"], ["util", "Úteis"], ["opcional", "Opcionais"]].map(([id, l, n]) =>
-      h("button", { type: "button", class: "chip" + (fil === id ? " on" : ""), onclick: () => { fil = id; draw(); } }, l, n != null ? h("sup", null, n) : null));
-    out.replaceChildren(h("div", { class: "mfilters" }, ...chips), ...CATS.map((c) => {
-      const items = vis.filter((s) => s.cat === c.id).sort((a, b) => Object.keys(NEC).indexOf(a.nec) - Object.keys(NEC).indexOf(b.nec));
-      return items.length ? h("section", { class: "stack" }, h("div", { class: "mono sectitle" }, c.nome.toUpperCase()),
-        h("div", { class: "prgrid" }, ...items.map((s) => h("article", { class: "prcard sk" + (s.uso ? " sk-uso" : "") },
-          h("header", { class: "flex" }, s.url ? h("a", { class: "grow truncate", href: s.url, target: "_blank", rel: "noopener" }, h("b", null, s.nome), " ↗") : h("b", { class: "grow truncate" }, s.nome),
-            h("span", { class: "chip" + (s.uso ? " accent" : "") }, s.uso ? "uso" : "recomendo")),
-          h("p", { class: "prbody" }, s.desc),
-          h("footer", { class: "flex" }, h("span", { class: "mono muted small grow" }, s.tipo), h("span", { class: "mono small sk-" + s.nec }, NEC[s.nec])))))) : null;
-    }).filter(Boolean));
-  };
-  draw();
-  return out;
-}
-
+import { alertBox, toast } from "../ui.js?v=20261117a";
 
 // Painel: catálogo vivo (tabela skills_catalogo), sincronizado do Mac por tools/skills_sync.py.
 // O Anderson escolhe ativa / avaliar / desligada; o sincronizador aplica no Mac (move a pasta).
@@ -35,7 +11,7 @@ const CATN = { video: "Edição de vídeo", motion: "Motion", legenda: "Legenda"
 const kb = (n) => n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`;
 async function painelVivo(sb) {
   const { data, error } = await sb.from("skills_catalogo").select("*").is("archived_at", null).order("nome");
-  if (error) return h("div", { class: "stack" }, alertBox("A tabela das skills ainda não existe no banco (migration 0044). Enquanto isso, veja a aba Catálogo.", "warn"));
+  if (error) return h("div", { class: "stack" }, alertBox("A tabela das skills ainda não existe no banco (migration 0044). Enquanto isso, veja a categoria Skills no Acervo.", "warn"));
   const rows = data || [];
   const semanaIni = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
   let fil = rows.some((r) => r.escolha === "avaliar") ? "avaliar" : "todas", cat = "", busca = "";
@@ -85,15 +61,11 @@ async function painelVivo(sb) {
   return out;
 }
 
-// SkillS_ tem três áreas: Painel (escolha), Catálogo (referência) e Prompts.
-// SkillS_ tem duas áreas: Skills (catálogo) e Prompts (salvos no banco).
 export default async function skills(ctx) {
-  const aba = ["prompts", "catalogo"].includes(ctx.query.aba) ? ctx.query.aba : "skills";
-  const tab = (id, l) => h("button", { type: "button", class: "chip" + (aba === id ? " on" : ""), onclick: () => ctx.go(id === "skills" ? "/skills" : `/skills?aba=${id}`) }, l);
+  const aba = ["prompts", "skills"].includes(ctx.query.aba) ? ctx.query.aba : "acervo";
+  const tab = (id, l) => h("button", { type: "button", class: "chip" + (aba === id ? " on" : ""), "aria-pressed": aba === id, onclick: () => ctx.go(id === "acervo" ? "/skills" : `/skills?aba=${id}`) }, l);
   return h("div", { class: "page" },
-    h("div", { class: "page-head" }, h("div", null, h("div", { class: "mono eyebrow" }, "// biblioteca"), h("h1", null, "SkillS_"))),
-    h("div", { class: "mfilters" }, tab("skills", "Painel"), tab("catalogo", "Catálogo"), tab("prompts", "Prompts")),
-    aba === "prompts" ? await promptsArea(ctx)
-      : aba === "skills" ? await painelVivo(ctx.sb)
-      : h("div", { class: "stack-lg" }, h("p", { class: "muted hide-sm" }, "Skills do Claude, plugins e repositórios do GitHub. \"Uso\" = instalado no anderson_Os; \"Recomendo\" = vale instalar."), catalogo()));
+    h("div", { class: "page-head" }, h("div", null, h("div", { class: "mono eyebrow" }, "// tudo o que temos para criar"), h("h1", null, "AcervO_"))),
+    h("div", { class: "mfilters" }, tab("acervo", "Acervo"), tab("skills", "Skills ligadas"), tab("prompts", "Prompts")),
+    aba === "prompts" ? await promptsArea(ctx) : aba === "skills" ? await painelVivo(ctx.sb) : await acervo(ctx));
 }

@@ -44,7 +44,7 @@ beforeAll(async () => {
   db = new PGlite();
   await db.exec(STUB);
   const dir = join(__dirname, "../../../supabase/migrations");
-  for (const f of readdirSync(dir).filter((x) => x.endsWith(".sql")).sort()) {
+  for (const f of readdirSync(dir).filter((x) => x.endsWith(".sql") && !x.startsWith("._")).sort()) {
     await db.exec(readFileSync(join(dir, f), "utf8"));
   }
   await db.exec(`
@@ -318,6 +318,7 @@ describe("AprovaçõeS_ (migration 0033)", () => {
     expect(r.rows[0].status).toBe("pendente");
     await asUser(ownerId, () => db.query(`update aprovacoes set status = 'ajustar', comentario = 'texto maior' where id = $1`, [r.rows[0].id]));
     await asUser(ownerId, () => db.query(`select mark_module_seen('aprovacoes')`));
+    await new Promise((ok) => setTimeout(ok, 5)); // o relógio do banco de teste é em ms: evita empate entre o visto e o reenvio
     await asService(() => db.query(`select agent_write($1, 'upsert', 'aprovacoes', '[{"arquivo":"aprovacoes/kairos/v1.mp4","perfil":"kairos","titulo":"Versículo 1 (ajustado)"}]')`, [integrationId]));
     r = await asUser(ownerId, () => db.query(`select status, titulo from aprovacoes where arquivo = 'aprovacoes/kairos/v1.mp4'`));
     expect(r.rows[0].status).toBe("pendente");
@@ -356,5 +357,21 @@ describe("Arquivar pendente (migration 0036)", () => {
     const r = (await asUser(ownerId, () => db.query<{ perfil: string; dados: { semana_delta: number } }>(`select perfil, dados from reports where kind = 'perfil'`))).rows;
     expect(r[0].perfil).toBe("kairos");
     expect(r[0].dados.semana_delta).toBe(40);
+  });
+});
+
+describe("acervo_itens (0045)", () => {
+  it("dono adiciona, edita com versão e arquiva; estranho não vê nem grava", async () => {
+    const r = (await asUser(ownerId, () => db.query<{ id: string; version: number }>(`insert into acervo_itens (nome, descricao, categoria) values ('Zoom jornal', 'Recorte que rasga', 'transicoes') returning id, version`))).rows[0];
+    await asUser(ownerId, () => db.query(`update acervo_itens set grupo = 'Meus' where id = $1 and version = $2`, [r.id, r.version]));
+    const d = (await asUser(ownerId, () => db.query<{ version: number; grupo: string }>(`select version, grupo from acervo_itens where id = $1`, [r.id]))).rows[0];
+    expect(d.grupo).toBe("Meus"); expect(d.version).toBe(r.version + 1);
+    expect((await asUser(strangerId, () => db.query(`select * from acervo_itens`))).rows.length).toBe(0);
+    await expect(asUser(strangerId, () => db.query(`insert into acervo_itens (nome, descricao, categoria) values ('x', 'y', 'sons')`))).rejects.toThrow(/row-level security/);
+    await expect(asUser(ownerId, () => db.query(`delete from acervo_itens`))).rejects.toThrow(/permission denied/);
+  });
+  it("recusa link que não é http e imagem que não é miniatura", async () => {
+    await expect(asUser(ownerId, () => db.query(`insert into acervo_itens (nome, descricao, categoria, link) values ('x', 'y', 'sons', 'javascript:alert(1)')`))).rejects.toThrow(/check constraint/);
+    await expect(asUser(ownerId, () => db.query(`insert into acervo_itens (nome, descricao, categoria, imagem) values ('x', 'y', 'sons', 'https://a.com/a.png')`))).rejects.toThrow(/check constraint/);
   });
 });

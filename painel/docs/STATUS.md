@@ -92,3 +92,9 @@
 - Primeira geração real pelo Magnific Unlimited (Nano Banana 2, 1K) salva no banco de mídia. O Chrome do contato é escolhido pelo deviceId (o nome Browser 1/2 troca entre sessões).
 - Link direto do Magnific dá 403: o ajudante usa o arquivo baixado pelo Chrome quando o link falha. Esse caminho ainda não foi repetido do começo ao fim.
 - Kinovi: chave no Keychain, saldo 0; geração paga só com OK.
+
+## AcervO_ (2026-12-22)
+- Testado no harness local (banco de mentira), desktop e celular: busca, detalhe, som, seleção, pedido, favoritos, adicionar, editar e arquivar.
+- NÃO testado com login real nem pelo túnel do Mac fora de casa.
+- Publicado em 2026-12-22. Pendente: aplicar a migration 0045 no Supabase (até lá o botão Adicionar avisa e não salva).
+- Atualizar o catálogo: `python3 tools/acervo_sync.py` (com o PEN e o ANDY conectados).
