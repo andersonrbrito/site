@@ -96,5 +96,5 @@
 ## AcervO_ (2026-12-22)
 - Testado no harness local (banco de mentira), desktop e celular: busca, detalhe, som, seleção, pedido, favoritos, adicionar, editar e arquivar.
 - NÃO testado com login real nem pelo túnel do Mac fora de casa.
-- Publicado em 2026-12-22. Pendente: aplicar a migration 0045 no Supabase (até lá o botão Adicionar avisa e não salva).
+- Publicado em 2026-12-22. Migration 0045 aplicada no banco real em 2026-12-22; Adicionar e Arquivar testados no painel publicado.
 - Atualizar o catálogo: `python3 tools/acervo_sync.py` (com o PEN e o ANDY conectados).
