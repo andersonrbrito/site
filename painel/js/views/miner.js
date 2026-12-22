@@ -32,7 +32,7 @@ export default async function miner({ sb, query, go, refresh }) {
   const today = todayISO();
   const collections = [...new Set(all.map((l) => l.collection))].sort();
   const shown = all.filter((l) => (status === "todos" || l.status === status) && (!col || l.collection === col) && (!q || `${l.url} ${l.note} ${l.author || ""}`.toLowerCase().includes(q)));
-  const nav = (patch) => { const p = new URLSearchParams({ ...(query.grade && { grade: "1" }), ...(status !== "todos" && { status }), ...(col && { col }), ...(q && { q }), ...patch }); [...p].forEach(([k, v]) => !v && p.delete(k)); go("/miner" + (p.toString() ? "?" + p : "")); };
+  const nav = (patch) => { const p = new URLSearchParams({ ...(query.reel && { reel: "1" }), ...(status !== "todos" && { status }), ...(col && { col }), ...(q && { q }), ...patch }); [...p].forEach(([k, v]) => !v && p.delete(k)); go("/miner" + (p.toString() ? "?" + p : "")); };
 
   // ---- formulário: colar novo link ----
   const urlIn = h("input", { class: "input", name: "url", type: "url", placeholder: "Cole o link do post, reel ou vídeo", required: true, autocomplete: "off" });
@@ -112,7 +112,7 @@ export default async function miner({ sb, query, go, refresh }) {
     h("div", { class: "grow", style: { minWidth: 0 } }, h("div", { class: "truncate" }, p.display_name || p.handle), h("div", { class: "muted small truncate" }, p.handle, p.followers != null ? ` · ${p.followers >= 1e6 ? (p.followers / 1e6).toFixed(1).replace(".", ",") + " mi" : p.followers >= 1e3 ? Math.round(p.followers / 1e3) + " mil" : p.followers} seguidores` : "")));
 
   // ---- modo reel (padrão): vídeos baixados por tools/miner_baixar.py em aprovacoes/miner/<id>.mp4 ----
-  if (!query.grade) return reelMode({ sb, all: shown, collections, nav, refresh, perfis: profiles.data || [] });
+  if (query.reel) return reelMode({ sb, all: shown, collections, nav, refresh, perfis: profiles.data || [] });
 
   const savedToday = all.filter((l) => dayOf(l.saved_at) === today).length;
   const last7 = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - 6 + i); const k = todayISO(d); return all.filter((l) => dayOf(l.saved_at) === k).length; });
@@ -134,7 +134,7 @@ export default async function miner({ sb, query, go, refresh }) {
       h("section", null,
         h("div", { class: "page-head" },
           h("div", null, h("div", { class: "mono eyebrow" }, "// biblioteca de referências"), h("h1", null, "Garimpo criativo.")),
-          h("button", { class: "btn btn-ghost", type: "button", onclick: () => nav({ grade: "" }) }, "▶ Modo reel"),
+          h("button", { class: "btn btn-ghost", type: "button", onclick: () => nav({ reel: "1" }) }, "▶ Modo reel"),
           h("button", { class: "btn", type: "button", onclick: () => { addForm.hidden = !addForm.hidden; if (!addForm.hidden) urlIn.focus(); } }, "Colar novo link ↗")),
         addForm,
         (() => { const ideas = all.filter((l) => l.idea && l.status !== "usado").slice(0, 6); return ideas.length ? hideable("miner_replicar", h("section", { class: "panel", style: { marginBottom: "16px" } },
@@ -266,6 +266,6 @@ async function reelMode({ sb, all, collections, nav, refresh, perfis = [] }) {
 
   return h("div", { class: "page miner-reel" },
     h("div", { class: "rtop" }, h("span", { class: "mono" }, `MineR_ · ${itens.length} vídeos`), h("div", { class: "grow" }),
-      h("button", { class: "btn btn-ghost btn-sm", type: "button", onclick: () => nav({ grade: "1" }) }, "▦ Grade e links")),
+      h("button", { class: "btn btn-ghost btn-sm", type: "button", onclick: () => nav({ reel: "" }) }, "▦ Grade e links")),
     itens.length ? h("div", { class: "rwrap" }, feed, h("div", { class: "rnav" }, botao("▲", "Anterior", () => passa(-1)), botao("▼", "Próximo", () => passa(1)))) : h("p", { class: "empty" }, "Nenhum vídeo baixado ainda. Rode tools/miner_baixar.py no Mac pra baixar os garimpados."));
 }
