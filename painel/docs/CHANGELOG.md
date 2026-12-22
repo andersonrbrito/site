@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-22 (tarde) · AcervO_: kit, aula e posts
+- Total de 817 itens em 18 categorias (eram 622 em 16). Nenhum item saiu: conferido id por id.
+- Categorias novas: Prompts (103 do kit, 5 da página grátis e 2 do tutorial do CapCut) e Kit e aula (aula, e-book, manual, modelos de arquivo, packs de som).
+- Somadas as 9 skills do kit que faltavam, 3 do catálogo, 7 peças do pacote gráfico, 28 ferramentas e 3 novidades.
+- Material pago do kit fica só no `privado.json` (Mac e espelho). O site recebe apenas nome, descrição e o que já é aberto.
+- Detalhe do item mostra também "O que você recebe" e "Se não ficar bom, responda" nos prompts.
+
 ## 2026-12-22 · AcervO_ no lugar da SkillS_
 - Rota `/skills` virou AcervO_, com três abas: Acervo, Skills ligadas (a escolha que já existia) e Prompts. A aba Catálogo saiu; o conteúdo dela está nas categorias Skills, Plugins e Ferramentas.
 - 622 itens em 16 categorias, cada um com nome, descrição e exemplo. Busca, grupos, favoritos, seleção e "Montar pedido", que gera o texto para colar em uma sessão.

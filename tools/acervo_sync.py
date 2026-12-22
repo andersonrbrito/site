@@ -11,7 +11,7 @@ sons, referências de terceiros e fichas de personagem. O painel lê por /_local
 Os textos ficam em tools/acervo_textos.py. Para regerar um exemplo, apague a miniatura e rode de novo.
 """
 from urllib.parse import unquote
-import json, os, re, subprocess, sys, glob, unicodedata, datetime
+import csv, html, json, os, re, subprocess, sys, glob, unicodedata, datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from PIL import Image
@@ -22,6 +22,7 @@ SITE = Path(__file__).resolve().parent.parent
 PUB = SITE / "painel/acervo"; MAC = Path("/Volumes/ANDY 1TB/BANCO DE MIDIA/aprovacoes/acervo")
 KIT = Path("/Volumes/ANDY 1TB/1. RENDERIZADOS/_editar-com-claude/kit/pacote-de-edicao")
 PEN = Path("/Volumes/PEN 128GB"); MAT = Path("/Volumes/ANDY 1TB/MATERIAL"); REF = Path("/Volumes/ANDY 1TB/BANCO DE MIDIA/REFERENCIAS")
+KITR = KIT.parent; ECC = KITR.parent  # kit completo e pasta da aula e dos packs de som
 GAR = Path("/Volumes/ANDY 1TB/BANCO DE MIDIA/garimpo"); PERS = Path("/Volumes/ANDY 1TB/anderson_Os/02_personagens"); LEMO = Path.home() / "lemo-opuscar/styles"
 FUNDO = (22, 25, 26); falhas = []; tarefas = []
 VID = (".mp4", ".mov", ".webm", ".gif"); AUD = (".mp3", ".wav", ".m4a", ".aac", ".ogg", ".aif", ".aiff")
@@ -39,7 +40,7 @@ def dur(p):
 def alfa(p): return ["-c:v", "libvpx-vp9"] if Path(p).suffix == ".webm" else []
 def agenda(saida, fn):
     """Enfileira a geração do exemplo; devolve o nome do arquivo. Já existe: não refaz."""
-    if not saida.exists(): tarefas.append((saida, fn))
+    if not saida.exists() and all(saida != t[0] for t in tarefas): tarefas.append((saida, fn))
     return saida.name
 
 def img(orig, dest, w=480, recorte=None, fundo=FUNDO):
@@ -99,6 +100,10 @@ def som(orig, dest, ini=0, seg=5):
 def item(c, sl, n, d, g="", q="", u="", p="", l="", i="", v="", st="", ex="", **k):
     o = dict(id=f"{c}-{sl}", c=c, n=n, d=d, g=g, q=q, u=u, p=curto(p) if p else "", l=l, i=i, v=v, st=st, ex=ex, **k)
     return {a: b for a, b in o.items() if b not in ("", None, [])}
+
+def dados_kit():
+    """Prompts e tipos da área do comprador (acesso/dados.js)."""
+    return json.loads(subprocess.run(["node", "-e", f"console.log(JSON.stringify(require({json.dumps(str(SITE / 'acesso/dados.js'))})))"], capture_output=True, text=True, check=True).stdout)
 
 def publico():
     PUB.mkdir(parents=True, exist_ok=True); L = []
@@ -169,6 +174,21 @@ def publico():
         s, g, d, ex = ln.split("|"); L.append(item("skills", s, s, d, g, u=f"Use a skill {s}.", p=f"~/.claude/skills/{s}", i=capa.get(s, ""), ex=ex, st="em uso" if (Path.home() / f".claude/skills/{s}").exists() else "desligada"))
     for ln in T.SKILLS_PLUGIN.strip().splitlines():
         n, g, d, ex, st = ln.split("|"); pl, sk = n.split(":"); L.append(item("skills", slug(sk), sk, d, g, u=f"Use a skill {n}.", ex=ex, st=st, k="Plugin " + pl))
+    for ln in T.SKILLS_KIT.strip().splitlines():
+        s, g, d, ex = ln.split("|"); L.append(item("skills", s, s, d, g, u=f"Use a skill {s} do kit. Leia o SKILL.md da pasta indicada.", p=KITR / f"skills/{s}", ex=ex, st="no kit", k="Kit Editar com Claude"))
+    for ln in T.SKILLS_CATALOGO.strip().splitlines():
+        s, g, d, ex, st, p = ln.split("|"); L.append(item("skills", s, s, d, g, u=f"Use a skill {s}.", p=p, ex=ex, st=st))
+    for s, n, d, q in T.PECAS:
+        L.append(item("graficos", s, n, d, "Pacote gráfico do kit", q, f"Use a peça {s}.png do pacote gráfico do kit.", KITR / f"pacote-grafico/{s}.png", i=img(KITR / f"pacote-grafico/{s}.png", PUB / f"pec-{s}.webp")))
+    # prompts das páginas abertas do site
+    pg = (SITE / "gratis.html").read_text(); limpa = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
+    for a in re.findall(r'<article class="pr[^"]*">(.*?)</article>', pg, re.S):
+        n = limpa(re.search(r"<h3>(.*?)</h3>", a, re.S)[1]); L.append(item("prompts", "gratis-" + slug(n), n, "Prompt aberto da página grátis do site.", "Página grátis", u=limpa(re.search(r"<pre[^>]*>(.*?)</pre>", a, re.S)[1]), l="https://andersonbrito.com/gratis.html"))
+    pg = (SITE / "chatgpt-capcut.html").read_text()
+    for k, (n, d) in enumerate((("ChatGPT edita no CapCut", "O Codex escreve o projeto do CapCut com narração, imagens e tempos."), ("Versão vertical no CapCut", "Segundo pedido, na mesma conversa, para sair em 9:16.")), 1):
+        L.append(item("prompts", f"capcut-{k}", n, d, "ChatGPT + CapCut", u=limpa(re.search(rf'<pre id="p{k}">(.*?)</pre>', pg, re.S)[1]), l="https://andersonbrito.com/chatgpt-capcut.html", i=img(SITE / "assets/tutorial-capcut/capa.jpg", PUB / "tut-capcut.webp")))
+    L.append(item("kit", "tutorial-capcut", "Tutorial ChatGPT + CapCut", "Passo a passo aberto no site: pasta, projeto modelo, pedido no Codex e revisão no CapCut.", "Páginas do site", "editar no CapCut com ajuda de IA", "Siga o tutorial do site para montar este vídeo no CapCut.", SITE / "chatgpt-capcut.html", "https://andersonbrito.com/chatgpt-capcut.html", PUB.joinpath("tut-capcut.webp").name, clipe(SITE / "assets/tutorial-capcut/exemplo.mp4", PUB / "tut-capcut.mp4", 1, 6)))
+    L.append(item("kit", "pagina-gratis", "Página grátis", "Amostra aberta do kit: 10 estilos de animação, 5 prompts e 10 ferramentas.", "Páginas do site", "mandar como isca", "Use a página grátis como material de apoio.", SITE / "gratis.html", "https://andersonbrito.com/gratis.html", img(SITE / "assets/kit-claude/poster2.jpg", PUB / "kit-gratis.webp")))
     for ln in T.PLUGINS.strip().splitlines():
         n, g, d, ex, st = ln.split("|"); L.append(item("plugins", slug(n.replace(" (plugin)", "")), n, d, g, u=f"Use {n}.", ex=ex, st=st))
     for r, n, g, d, ex, st in T.REPOS:
@@ -177,6 +197,7 @@ def publico():
             tmp = f.with_suffix(".tmp"); subprocess.run(["curl", "-fsSL", "--retry", "3", "--retry-delay", "4", "-m", "40", "-o", str(tmp), f"https://opengraph.githubassets.com/acervo/{r}"], check=True, capture_output=True)
             im = Image.open(tmp).convert("RGB"); im.thumbnail((480, 300)); im.save(f, "WEBP", quality=78); tmp.unlink()
         L.append(item("ferramentas", s, n, d, g, u=f"Use {n} (github.com/{r}).", l=f"https://github.com/{r}", i=agenda(f, og), st=st, ex=ex))
+    for n, g, d, ex, st, l in T.SITES: L.append(item("ferramentas", slug(n), n, d, g, u=f"Use {n} ({l}).", l=l, st=st, ex=ex))
     return L
 
 def mac():
@@ -220,6 +241,32 @@ def mac():
             s = slug(d_.name); am = espalha(fs, 8 if pre == "sfx" else 5); ss = [dict(n=re.sub(r"[_\s]+", " ", unquote(x.stem)).strip()[:60], f=som(x, MAC / f"{pre}-{s}-{k}.mp3", 0 if pre == "sfx" else 20, 5 if pre == "sfx" else 12)) for k, x in enumerate(am)]
             tx, q = T.SFX.get(d_.name, ("trilhas deste clima", "")) if pre == "sfx" else (f"Trilhas da pasta {d_.name}", "conferir direito de uso antes de anúncio" if s not in ("suno-ia", "magnific-ia") else "feitas por nós com IA")
             L.append(item("sons", f"{pre}-{s}", d_.name, f"{tx[:1].upper() + tx[1:]}. {len(fs)} arquivos.", g, q, f"Use sons da pasta {d_.name}.", d_, s=ss))
+    # kit pago: fica só no Mac
+    D = dados_kit(); tipos = {t["id"]: t for t in D["TIPOS"]}
+    for p in D["PROMPTS"]:
+        t = tipos.get(p["tipo"], {}); e = (p.get("exemplo") or t.get("exemplo") or "").lstrip("/"); f = SITE / e if e else None; i = v = ""
+        if f and f.suffix == ".mp4" and f.exists(): i, v = quadro(f, MAC / f"kit-{f.stem}.webp"), clipe(f, MAC / f"kit-{f.stem}.mp4", 1, 7, w=300)
+        L.append(item("prompts", p["id"], p["titulo"], p["quando_usar"], t.get("nome", p["tipo"]), u=p["prompt"], r=p.get("resultado", ""), cr=p.get("correcao", ""), i=i, v=v))
+    aula = ECC / "editar-com-claude_vsl_v1.mp4"; lk = dict(re.findall(r'^\s*(\w+):\s*"([^"]+)"', (SITE / "acesso/links.js").read_text(), re.M))
+    L.append(item("kit", "aula", "Aula em vídeo", "A aula do site que mostra como editar com o Claude, do bruto ao vídeo pronto.", "Aula e leitura", "relembrar o método ou tirar trecho para post", "Assista a esta aula com a skill watch e siga o mesmo método.", aula, f"https://youtu.be/{lk['aula_youtube']}", quadro(aula, MAC / "kit-aula.webp", 20), clipe(aula, MAC / "kit-aula.mp4", 15, 8)))
+    def pdf(orig, dest):
+        def go():
+            import pymupdf
+            x = pymupdf.open(orig)[0].get_pixmap(dpi=90); im = Image.frombytes("RGB", (x.width, x.height), x.samples); im.thumbnail((480, 640)); im.save(dest, "WEBP", quality=78)
+        return agenda(dest, go)
+    for s, n, d, a, k in (("ebook", "E-book Editar com Claude", "O livro do kit, com as aulas práticas do primeiro vídeo ao motion em código.", "Editar com Claude - e-book.pdf", "ebook"), ("manual-rapido", "Manual rápido", "Resumo para começar hoje: o que instalar, a pasta e o primeiro pedido.", "Manual rapido - Editar com Claude.pdf", "manual_rapido")):
+        L.append(item("kit", s, n, d, "Aula e leitura", "consultar o método", f"Leia {n} e use o método neste vídeo.", KITR / a, lk.get(k, ""), pdf(KITR / a, MAC / f"kit-{s}.webp")))
+    L.append(item("kit", "catalogo-de-skills", "Catálogo de skills", "66 skills por categoria: o que cada uma faz, quando usar e de onde vem.", "Aula e leitura", "escolher a skill certa", "Consulte o catálogo e diga qual skill serve para este vídeo.", KITR / "skills-catalogo/CATALOGO-DE-SKILLS.md", lk.get("catalogo_skills", "")))
+    L.append(item("kit", "pacote-de-edicao", "Pacote de Edição", "Letterings, legendas, ícones, motion, fundos, guias e projetos prontos. Cada peça também aparece na categoria dela.", "Pacotes", "levar o conjunto inteiro para uma sessão", "Use as peças do Pacote de Edição.", KIT, lk.get("pacote_edicao_zip", "")))
+    for a, n, d, u in T.MODELOS: L.append(item("kit", "modelo-" + slug(a), n, d, "Modelos de arquivo", "começar um projeto novo", u, KITR / f"modelos/{a}", lk.get("modelos_zip", "")))
+    for pk, n, k in (("pack-impacto", "Pack Impacto", "pack_impacto_zip"), ("pack-estudio", "Pack Estúdio", "pack_estudio_zip")):
+        base = ECC / "packs" / pk; por = {}
+        for r in csv.DictReader(open(base / "indice.csv", encoding="utf-8-sig")): por.setdefault(r["categoria"], []).append(base / r["arquivo"])
+        tr = {c: x for c, x in por.items() if c.startswith("Trilha")}; ef = {c: x for c, x in por.items() if c not in tr}; ne, nt = sum(map(len, ef.values())), sum(map(len, tr.values()))
+        def toca(fs, pre): return [dict(n=re.sub(r"[_\s]+", " ", x.stem)[:60], f=som(x, MAC / f"{pre}-{j}.mp3", 20 if "trilha" in str(x.relative_to(base)) else 0, 12 if "trilha" in str(x.relative_to(base)) else 5)) for j, x in enumerate(fs)]
+        L.append(item("kit", pk, n, f"{ne} efeitos sonoros em WAV" + (f" e {nt} trilhas sem voz. Já inclui o Pack Impacto." if nt else ", separados por categoria."), "Pacotes", "som em qualquer vídeo", f"Use sons do {n}. Escolha pelo indice.csv da pasta.", base, lk.get(k, ""), s=toca([x[0] for x in por.values()][:8], f"kit-{pk}")))
+        if pk == "pack-estudio":
+            for c, fs in por.items(): L.append(item("sons", "est-" + slug(c), c, f"{len(fs)} {'arquivo' if len(fs) == 1 else 'arquivos'} do Pack Estúdio, em WAV.", "Pack Estúdio", "", f"Use sons de {c} do Pack Estúdio.", fs[0].parent, s=toca(espalha(fs, 6), f"est-{slug(c)}")))
     # referências de terceiros
     for f in sorted(p for p in REF.glob("*.mp4") if not p.name.startswith("._")):
         t = next((v for k, v in T.REFS.items() if f.name.startswith(k)), None)

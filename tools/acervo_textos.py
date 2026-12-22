@@ -350,3 +350,83 @@ REFS = {  # arquivo em REFERENCIAS (prefixo): (nome, o que observar)
  "condzxyz-2113761":("Prints em fundo claro","Tela real, rótulo pequeno em cima e nada sobrando."),"naometzger":("Preto e branco de cinema","Serifa itálica pequena dentro da cena, palavra por palavra."),"theisaacmed":("Partículas azul-noite","Pontos de luz, números finos e serifa dourada."),
  "BolhadeS":("Mural de recortes","Foto em preto e branco com fita, título vermelho e papel ao fundo."),"MafinhaBarba":("Dossiê com boneco","Boneco recortado, carimbo, clipe e texto de máquina."),
 }
+
+# ---------- Kit Editar com Claude, aula e posts (somado em 22/12/2026) ----------
+CATS[1:1] = [("kit", "Kit e aula", "Tudo o que vai no Kit Editar com Claude: aula, e-book, modelos de arquivo e packs de som."),
+             ("prompts", "Prompts", "Pedidos prontos para copiar, separados por tipo de vídeo. Troque o que está entre colchetes.")]
+
+SKILLS_KIT = """
+manual-de-estetica|Edição|Monta o design.md, o manual de estética, a partir de 3 a 5 referências, fontes, cores e prints.|Cria o manual de estética deste perfil com estas referências
+corte-seco|Edição|Transcreve palavra por palavra, propõe em texto os cortes de erro, repetição e silêncio e só corta depois do OK.|Limpa a fala deste vídeo e me mostra os cortes antes
+legenda-safe-zone|Edição|Regras de legenda de 1 a 3 palavras dentro da área segura. No nosso uso, o estilo vem sempre do pack oficial.|Confere se a legenda está dentro da área segura
+motion-em-codigo|Motion|Animação e texto animado em HTML ou Remotion, no tempo exato da transcrição.|Anima os três números que eu falo neste trecho
+som-e-trilha|Áudio|Efeito nas entradas, trilha contínua e baixa sob a voz e volume final em -14 LUFS.|Coloca som e trilha sem cobrir a minha voz
+previa-e-feedback|Revisão|Gera uma prévia curta e leve, pede retorno com o tempo exato e grava cada correção como regra.|Me manda uma prévia de 10 segundos antes do vídeo inteiro
+economia-de-tokens|Sistema|Analisa vídeo gastando pouco: lê a transcrição antes e olha quadros só onde precisa.|Analisa este vídeo gastando pouco limite
+vertical-e-horizontal|Edição|Faz 9:16 e 16:9 do mesmo projeto, reposicionando enquadramento, legenda e texto.|Faz a versão para YouTube deste reel
+conferir-render|Revisão|Confere o próprio render: ficha do arquivo, grade de quadros, volume, picos e lista final.|Confere este render antes de me entregar
+"""
+
+SKILLS_CATALOGO = """
+manim-video|Motion|Animação de matemática e técnica no Manim: gráfico, algoritmo e diagrama. Vem dentro da video-use.|Explica este gráfico em animação|em uso|~/.claude/skills/video-use/skills/manim-video
+setup-cowork|Sistema|Guia de configuração do Cowork, da Anthropic. Está no catálogo do kit.|Me ajuda a configurar o Cowork|no catálogo|
+built-in-browser|Sistema|Uso do navegador interno do aplicativo do Claude. Está no catálogo do kit.|Abre esta página no navegador interno e confere|no catálogo|
+"""
+
+PECAS = [  # pacote-grafico: arquivo, nome, descrição, quando
+ ("pk-card-titulo", "Cartão de título", "Cartão pronto para título ou frase curta por cima do vídeo.", "abertura e troca de assunto"),
+ ("pk-lower-third", "Tarja de nome", "Faixa para nome e função de quem fala.", "entrevista e apresentação"),
+ ("pk-hud", "Moldura de visor", "Interface de visor para pôr por cima da imagem.", "tecnologia e bastidor"),
+ ("pk-fundo-9x16", "Fundo do kit vertical", "Fundo pronto em 9:16 na identidade do kit.", "atrás de texto em reel"),
+ ("pk-fundo-4x5", "Fundo do kit para feed", "Fundo pronto em 4:5 na identidade do kit.", "lâmina de carrossel"),
+ ("pk-fundo-16x9", "Fundo do kit horizontal", "Fundo pronto em 16:9 na identidade do kit.", "YouTube e apresentação"),
+ ("pk-zona-segura-9x16", "Zona segura do kit", "Guia vertical do que o aplicativo cobre na tela.", "antes de posicionar texto"),
+]
+
+MODELOS = [  # arquivo, nome, descrição, pedido
+ ("CLAUDE.md", "CLAUDE.md", "Regras fixas que o Claude lê ao abrir a pasta do projeto.", "Preencha este CLAUDE.md comigo, uma pergunta por vez."),
+ ("design.md", "design.md", "Manual de estética: cores, fontes, legenda e o que é proibido no visual.", "Preencha este design.md com as minhas referências."),
+ ("edicao.md", "edicao.md", "Regras de edição que crescem a cada correção sua.", "Anote no edicao.md as correções deste vídeo."),
+ ("briefing-de-video.md", "Briefing de vídeo", "Ficha com objetivo, público, duração, formato e chamada.", "Monte o briefing deste vídeo neste modelo."),
+ ("checklist-publicacao.md", "Checklist de publicação", "Última conferência antes de postar.", "Passe este vídeo pela checklist de publicação."),
+]
+
+SITES = [  # fora do GitHub: nome, grupo, desc, exemplo, status, link
+ ("hairline", "Claude", "Skill de desenho em linha fina e interativo, a partir de uma ideia ou de um SVG. Veja as condições na página do autor.", "Desenha este objeto em linha fina com a hairline", "testar", "https://hairline.lucasmarkes.com/skills"),
+ ("anatomy", "Claude", "Skill de máquinas e sistemas em vista isométrica, para explicar como algo funciona. Veja as condições na página do autor.", "Mostra como esta máquina funciona com a anatomy", "testar", "https://skills.wheresryan.sh/anatomy"),
+ ("Openverse", "Áudio e fala", "Busca de imagem e áudio com licença aberta. Cada arquivo tem a própria licença: confira uso comercial e crédito.", "Procura no Openverse um som de chuva que permita uso comercial", "testar", "https://openverse.org"),
+]
+
+REPOS += [
+ ("blender/blender","Blender","3D","Programa completo de 3D: modelar, animar, simular e renderizar. Licença GPL; o que você cria é seu.","Monta esta cena no Blender e me mostra um quadro parado antes","testar"),
+ ("godotengine/godot","Godot","3D","Motor de jogos aberto, em 2D e 3D. Serve para cena interativa e visual de jogo. Licença MIT.","Cria uma cena de jogo no Godot para eu gravar a tela","testar"),
+ ("3b1b/manim","Manim do 3Blue1Brown","Motion em código","Versão original do Manim, do autor do canal. A da comunidade é mais estável para o dia a dia. Licença MIT.","Anima esta explicação no estilo 3Blue1Brown","testar"),
+ ("excalidraw/excalidraw","Excalidraw","Imagem e recorte","Quadro branco com traço de desenho à mão, para esquema e rascunho. Licença MIT.","Desenha este fluxo no Excalidraw para eu usar no vídeo","testar"),
+ ("penpot/penpot","Penpot","Imagem e recorte","Ferramenta de design aberta, parecida com o Figma. Licença MPL-2.0.","Monta o layout desta capa no Penpot","testar"),
+ ("google-ai-edge/mediapipe","MediaPipe","Imagem e recorte","Acha rosto, mãos e corpo no vídeo. Bom para enquadrar e prender um gráfico na pessoa. Licença Apache-2.0.","Usa o MediaPipe para manter meu rosto no centro do corte vertical","testar"),
+ ("facebookresearch/audiocraft","AudioCraft","Áudio e fala","Gera música e efeito sonoro no computador. O código é MIT, mas os modelos prontos têm licença própria: conferir antes de anúncio.","Gera um som de passagem no AudioCraft para teste","avaliar"),
+ ("openai/whisper","Whisper","Áudio e fala","Transcrição da fala no próprio computador, em português. Licença MIT.","Transcreve este vídeo com o Whisper","testar"),
+ ("ml-explore/mlx-examples","MLX Whisper","Áudio e fala","Whisper acelerado para Mac com chip da Apple. Licença MIT.","Transcreve com o MLX Whisper, palavra por palavra","testar"),
+ ("librosa/librosa","librosa","Áudio e fala","Acha a batida da música para o corte entrar no tempo. Licença ISC.","Marca as batidas desta trilha e corta em cima delas","testar"),
+ ("Vanilagy/mediabunny","Mediabunny","Edição","Lê, grava e converte vídeo e áudio direto no navegador. Licença MPL-2.0.","Exporta esta animação em MP4 pelo navegador com o Mediabunny","testar"),
+ ("digitalsamba/agent-video-toolkit","Agent Video Toolkit","Claude","Conjunto de skills, comandos e modelos para o Claude Code criar vídeo. Antes se chamava claude-code-video-toolkit. Licença MIT.","Vê o que este kit tem que ainda não temos","avaliar"),
+ ("bradautomates/claude-video","claude-video (watch)","Claude","Origem da skill watch: o Claude assiste a um vídeo por quadros e transcrição. Licença MIT.","Assiste este vídeo e me diz como foi editado","em uso"),
+ ("remotion-dev/skills","Skills do Remotion","Claude","Skills oficiais que ensinam o Claude a usar o Remotion. Sem licença declarada no repositório; o Remotion tem a própria.","Usa as skills do Remotion neste projeto","em uso"),
+ ("VoltAgent/awesome-design-md","Awesome DESIGN.md","Coleções","Coleção de manuais visuais de sites conhecidos em formato que o Claude lê. Licença MIT.","Procura um DESIGN.md com cara de produto de tecnologia","em uso"),
+ ("pkt-lab/svg-diagram","svg-diagram","Claude","Skill de diagrama e fluxograma em SVG para imagem de apoio. Licença MIT.","Faz o diagrama deste processo em SVG","em uso"),
+ ("LottieFiles/motion-design-skill","Motion Design Skill","Claude","Ensina tempo, aceleração e os 12 princípios de animação ao Claude. Licença MIT.","Revisa o movimento desta cena com a motion design skill","testar"),
+ ("motiondivision/ai-kit","Motion AI Kit","Claude","Regras de mola e revisão de movimento para a biblioteca Motion. Sem licença declarada.","Lê o ai-kit e me diz o que vale usar","avaliar"),
+ ("scenario-labs/blender-plugin","Scenario para Blender","3D","Liga o Claude ao Blender para montar cena, material e câmera. Pede conta no Scenario, que tem plano pago. Licença GPL-3.0.","Avalia se vale usar o Scenario no Blender","avaliar"),
+ ("pmndrs/react-three-rapier","React Three Rapier","3D","Física de queda, colisão e peso em cena 3D com React. Licença MIT.","Faz as letras caírem e baterem no chão","testar"),
+ ("pmndrs/react-postprocessing","React Postprocessing","3D","Brilho, desfoque de profundidade e cara de filme por cima da cena 3D. Licença MIT.","Põe acabamento de cinema nesta cena 3D","testar"),
+ ("Alchemist0823/three.quarks","three.quarks","3D","Partículas de fumaça, faísca, rastro e explosão em three.js. Licença MIT.","Coloca faíscas quando o logo bate","testar"),
+ ("cocopon/tweakpane","Tweakpane","Animação web","Painel de controles para mexer na cena ao vivo sem pedir de novo. Licença MIT.","Põe um painel para eu ajustar velocidade e cor","testar"),
+ ("robonuggets/marp-slides","Marp Slides","Claude","Origem da skill marp-slides: apresentação com gráfico, tema e animação. Sem licença declarada no repositório.","Transforma este roteiro em slides","em uso"),
+ ("greensock/GSAP","GSAP","Animação web","Linha do tempo de animação para HTML e SVG. Gratuito, com licença própria.","Anima esta sequência com GSAP","testar"),
+]
+
+NOVIDADES += [
+ ("dez-repositorios","10 repositórios de criação","Fluxo para testar","Lista do noisyb0y1 com ferramentas gratuitas que o Claude consegue operar: Blender, Godot, three.js, Remotion, Manim, FFmpeg, Excalidraw, Penpot, MediaPipe e AudioCraft. Todas estão em Ferramentas e GitHub.","escolher a ferramenta certa para cada cena","Leia o meu roteiro e diga qual destas ferramentas serve para cada cena: Blender, Godot, three.js, Remotion, Manim, FFmpeg, Excalidraw, Penpot, MediaPipe ou AudioCraft. Explique em uma linha cada escolha.","https://x.com/noisyb0y1/status/2135157791618748452"),
+ ("pedido-com-pronto","Pedido com definição de pronto","Fluxo para testar","Ideia do guia de Opus 5.6 do noisyb0y1: dizer no pedido o objetivo, como conferir, as regras e quanto tempo gastar.","todo pedido grande de vídeo","Objetivo: [o que o vídeo precisa causar]. Pronto quando: [o que tem que estar certo]. Confira: [quadros, volume e legenda]. Regras: [o que não pode]. Limite: [tempo ou número de versões].","https://x.com/noisyb0y1/status/2135145396716372018"),
+ ("segunda-revisao","Segunda revisão com limite","Fluxo para testar","Também do guia do noisyb0y1: pedir que o Claude revise o próprio trabalho com olhar novo, no máximo duas rodadas.","antes de entregar o render","Revise este vídeo como se outra pessoa tivesse feito. Liste os erros com o tempo exato, corrija e repita no máximo mais uma vez.","https://x.com/noisyb0y1/status/2135145396716372018"),
+]

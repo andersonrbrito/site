@@ -5,7 +5,7 @@ import { h } from "../util.js";
 import { alertBox, toast, copiarTexto } from "../ui.js?v=20261117a";
 
 const PUB = new URL("../../acervo/", import.meta.url).href;
-const DV = "20261222b", TAB = "acervo_itens", LOTE = 48;
+const DV = "20261222c", TAB = "acervo_itens", LOTE = 48;
 const PERFIS = ["@andersonbrito.mp4", "@ander.sbrito", "@andrstudios", "Fato Indigesto", "Kairos", "Mazzaropi", "Índia Narah", "Transe Visual", "Cliente"];
 const FORMATOS = ["Reel 9:16", "Carrossel 4:5", "Story", "Vídeo 16:9", "Anúncio"];
 const guarda = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
@@ -125,6 +125,7 @@ export default async function acervo(ctx) {
           x.sons?.length ? h("div", { class: "ac-lin" }, h("span", null, "Ouvir"), h("div", { class: "ac-sons" }, ...x.sons.map(botaoSom))) : null,
           x.vr?.length ? linha("Amostras", x.vr.join(", ")) : null,
           h("div", { class: "ac-lin" }, h("span", null, x.ex ? "Exemplo de pedido" : "Como pedir"), h("div", { class: "ac-ped" }, h("p", null, pedidoDe(x)), h("button", { type: "button", class: "btn btn-ghost btn-sm", onclick: () => copiarTexto(pedidoDe(x), "Pedido copiado.") }, "Copiar"))),
+          linha("O que você recebe", x.r), linha("Se não ficar bom, responda", x.cr),
           x.p ? h("div", { class: "ac-lin" }, h("span", null, "Onde está"), h("div", { class: "ac-ped" }, h("p", { class: "mono" }, x.p), h("button", { type: "button", class: "btn btn-ghost btn-sm", onclick: () => copiarTexto(x.p, "Caminho copiado.") }, "Copiar"))) : null,
           h("div", { class: "ac-acts" }, bSel, bFav, x.l ? h("a", { class: "btn btn-ghost", href: x.l, target: "_blank", rel: "noopener" }, "Abrir link ↗") : null,
             x.meu ? h("button", { type: "button", class: "btn btn-ghost", onclick: () => { d.close(); formulario(x.meu); } }, "Editar") : null),
