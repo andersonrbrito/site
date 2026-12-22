@@ -167,6 +167,8 @@ def publico():
     capa = {"legendas-virais": "let-vermelho.webp", "lemo-opuscar": "est-woodcut.webp", "motion-por-referencia": "est-swiss-motion.webp", "remotion-captions": "leg-fantasma.webp", "editar-com-ia": "mod-reel-9x16.webp"}
     for ln in T.SKILLS.strip().splitlines():
         s, g, d, ex = ln.split("|"); L.append(item("skills", s, s, d, g, u=f"Use a skill {s}.", p=f"~/.claude/skills/{s}", i=capa.get(s, ""), ex=ex, st="em uso" if (Path.home() / f".claude/skills/{s}").exists() else "desligada"))
+    for ln in T.SKILLS_PLUGIN.strip().splitlines():
+        n, g, d, ex, st = ln.split("|"); pl, sk = n.split(":"); L.append(item("skills", slug(sk), sk, d, g, u=f"Use a skill {n}.", ex=ex, st=st, k="Plugin " + pl))
     for ln in T.PLUGINS.strip().splitlines():
         n, g, d, ex, st = ln.split("|"); L.append(item("plugins", slug(n.replace(" (plugin)", "")), n, d, g, u=f"Use {n}.", ex=ex, st=st))
     for r, n, g, d, ex, st in T.REPOS:

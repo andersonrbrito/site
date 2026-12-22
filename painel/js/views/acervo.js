@@ -5,7 +5,7 @@ import { h } from "../util.js";
 import { alertBox, toast, copiarTexto } from "../ui.js?v=20261117a";
 
 const PUB = new URL("../../acervo/", import.meta.url).href;
-const DV = "20261222a", TAB = "acervo_itens", LOTE = 48;
+const DV = "20261222b", TAB = "acervo_itens", LOTE = 48;
 const PERFIS = ["@andersonbrito.mp4", "@ander.sbrito", "@andrstudios", "Fato Indigesto", "Kairos", "Mazzaropi", "Índia Narah", "Transe Visual", "Cliente"];
 const FORMATOS = ["Reel 9:16", "Carrossel 4:5", "Story", "Vídeo 16:9", "Anúncio"];
 const guarda = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };

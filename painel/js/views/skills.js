@@ -1,6 +1,6 @@
 // AcervO_ (rota /skills, no lugar da antiga SkillS_): Acervo (tudo o que temos), Skills ligadas (escolha) e Prompts.
 import { h } from "../util.js";
-import acervo from "./acervo.js?v=20261222a";
+import acervo from "./acervo.js?v=20261222b";
 import promptsArea from "./prompts.js?v=20261117b";
 import { alertBox, toast } from "../ui.js?v=20261117a";
 

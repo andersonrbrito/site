@@ -174,6 +174,45 @@ svg-diagram|Design|Diagramas e fluxogramas em SVG com regras prontas.|Desenha o 
 marp-slides|Design|Apresentações com gráficos, temas e animação.|Transforma esse roteiro em slides
 """
 
+# skills que vêm dentro de plugins: chamada|grupo|descrição|exemplo|situação
+SKILLS_PLUGIN = """
+edit-labs-ai:motion-vox|Motion|Põe motion no estilo editorial da Vox e legenda queimada em um corte vertical. Pede Higgsfield, que não usamos.|Ilustra as palavras-chave desse corte|parcial
+design:design-critique|Design|Critica uma arte ou tela: hierarquia, leitura e consistência.|Critica essa capa antes de eu postar|instalado
+design:ux-copy|Design|Escreve e revisa texto de botão, erro, tela vazia e chamada.|Melhora o texto dos botões dessa página|instalado
+design:design-system|Design|Organiza cores, fontes e componentes em um sistema só.|Confere se o site está usando as mesmas cores|instalado
+design:accessibility-review|Design|Confere contraste, tamanho e leitura para todo mundo.|Vê se essa página dá para ler no celular|instalado
+design:design-handoff|Design|Transforma um design em especificação para programar.|Descreve essa tela para virar código|instalado
+design:research-synthesis|Design|Junta entrevistas e respostas em temas e conclusões.|Resume o que os clientes do kit falaram|instalado
+design:user-research|Design|Planeja entrevista e teste com usuários.|Monta perguntas para quem comprou o kit|instalado
+marketing:campaign-plan|Marketing|Monta campanha com público, mensagem, canais, calendário e metas.|Planeja o lançamento do próximo produto|instalado
+marketing:content-creation|Marketing|Escreve conteúdo para post, blog, e-mail e página.|Escreve o texto da página do kit|instalado
+marketing:draft-content|Marketing|Primeira versão de post, e-mail ou página no formato de cada canal.|Faz um rascunho para o LinkedIn|instalado
+marketing:email-sequence|Marketing|Sequência de e-mails com texto, intervalo e condições.|Cria 5 e-mails para quem baixou a amostra|instalado
+marketing:competitive-brief|Marketing|Compara concorrentes, mensagem e espaços livres.|Compara meu kit com três concorrentes|instalado
+marketing:brand-review|Marketing|Confere se um texto segue a voz da marca.|Vê se esse post está no meu tom|instalado
+marketing:performance-report|Marketing|Relatório com números, o que funcionou e o que mudar.|Faz o relatório do mês dos perfis|instalado
+marketing:seo-audit|Marketing|Auditoria de SEO: palavras, páginas e pontos técnicos.|Confere o SEO do meu site|instalado
+anthropic-skills:deep-research|Pesquisa|Pesquisa longa em várias fontes, com comparação.|Pesquisa o que mudou nos Reels este mês|instalado
+anthropic-skills:skill-creator|Sistema|Cria, melhora e testa skills.|Transforma esse método em skill|instalado
+anthropic-skills:consolidate-memory|Sistema|Limpa a memória: junta repetidos e corrige o que ficou velho.|Organiza a memória do projeto|instalado
+anthropic-skills:import-memory|Sistema|Traz a memória de outro assistente.|Importa essa memória do ChatGPT|instalado
+anthropic-skills:explain-usage|Sistema|Mostra onde os tokens da sessão foram gastos.|Onde gastei tokens hoje|instalado
+anthropic-skills:setup-claude|Sistema|Configuração guiada de plugins e ferramentas.|Confere minha configuração|instalado
+anthropic-skills:morning|Sistema|Resumo da manhã em uma página, avulso ou nos dias úteis.|Mostra meu resumo da manhã|instalado
+anthropic-skills:chrome-browser|Navegador e apps|Regras para trabalhar no seu Chrome.|Abre o site no meu Chrome e confere|instalado
+anthropic-skills:computer-use|Navegador e apps|Usa apps do Mac com clique e teclado.|Abre o CapCut e exporta esse projeto|instalado
+anthropic-skills:docs|Documentos|Documento editável para compartilhar e comentar.|Faz a proposta em documento|instalado
+anthropic-skills:docx|Documentos|Cria e edita arquivos do Word.|Passa esse contrato para Word|instalado
+anthropic-skills:pdf|Documentos|Lê, junta, separa e cria PDF.|Junta esses dois PDFs|instalado
+anthropic-skills:pptx|Documentos|Cria e edita apresentações do PowerPoint.|Monta uma apresentação do portfólio|instalado
+anthropic-skills:xlsx|Documentos|Cria e edita planilhas.|Monta a planilha de ganhos|instalado
+anthropic-skills:google-workspace|Documentos|Cria e edita Google Docs, Planilhas e Slides no seu Drive.|Cria a planilha no meu Drive|instalado
+anthropic-skills:iphone-widget-builder|Sistema|Cria widget do Claude para iPhone e iPad.|Faz um widget com minhas metas|instalado
+anthropic-skills:android-widget-builder|Sistema|Cria widget do Claude para Android.|Faz um widget de tarefas|instalado
+cowork-plugin-management:create-cowork-plugin|Sistema|Cria um plugin do zero, com passo a passo.|Junta nossos motores num plugin|instalado
+cowork-plugin-management:cowork-plugin-customizer|Sistema|Adapta um plugin pronto ao seu jeito de trabalhar.|Ajusta o plugin de marketing para os perfis|instalado
+"""
+
 PLUGINS = """
 edit-labs-ai|Edição|Do vídeo longo aos verticais: acha momentos, corta, enquadra e coloca motion. A parte de motion pede Higgsfield, que não usamos.|Use a corte-viral nesse podcast|parcial
 corte-viral|Edição|Parte do edit-labs-ai que encontra e corta os melhores trechos em 9:16, sem legenda.|Acha 5 cortes desse episódio|em uso

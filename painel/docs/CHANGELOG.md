@@ -2,7 +2,7 @@
 
 ## 2026-12-22 · AcervO_ no lugar da SkillS_
 - Rota `/skills` virou AcervO_, com três abas: Acervo, Skills ligadas (a escolha que já existia) e Prompts. A aba Catálogo saiu; o conteúdo dela está nas categorias Skills, Plugins e Ferramentas.
-- 587 itens em 16 categorias, cada um com nome, descrição e exemplo. Busca, grupos, favoritos, seleção e "Montar pedido", que gera o texto para colar em uma sessão.
+- 622 itens em 16 categorias, cada um com nome, descrição e exemplo. Busca, grupos, favoritos, seleção e "Montar pedido", que gera o texto para colar em uma sessão.
 - `tools/acervo_sync.py` gera o catálogo e as prévias; os textos ficam em `tools/acervo_textos.py`.
 - `painel/acervo/` (vai para o site) só tem material próprio ou de licença livre. Packs comprados, sons, referências de terceiros e fichas ficam em `BANCO DE MIDIA/aprovacoes/acervo/` e aparecem pelo espelho do Mac.
 - Migration 0045 (`acervo_itens`): itens adicionados pelo painel. AINDA NÃO aplicada no banco real; até lá o formulário avisa e não salva.
