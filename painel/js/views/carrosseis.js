@@ -99,7 +99,7 @@ function listView({ sb, go, query, data }) {
   };
 
   return h("div", { class: "page wide" },
-    pageHead("CarrosseL_", "2 notícias + 2 educativos por dia · pedidos do PostadoR_ · visual do site · para o @ilmarlabs"),
+    pageHead("CarrosseL_", "4 educativos por dia · pedidos do PostadoR_ · visual do site · só no @andrstudios"),
     !data.dbOn && h("p", { class: "note" }, "A tabela de carrosséis ainda não existe no banco (migration 0028). Dá para ver e baixar, mas edição e pedido de vídeo só funcionam depois de rodar a migration no Supabase."),
     h("div", { class: "flex wrap cz-filtros" }, chip("rascunho", `A aprovar (${nSt("rascunho")})`), chip("aprovado", `Aprovados (${nSt("aprovado")})`), chip("descartado", `Descartados (${nSt("descartado")})`)),
     h("div", { class: "flex wrap cz-filtros" }, chip("", "Todos"), chip("noticia", "Notícias"), chip("educativo", "Educativos"), chip("pessoal", "Pessoais")),
@@ -124,14 +124,14 @@ function guiaPostagem() {
     h("div", { class: "panel-body" },
       h("ul", null,
         item("A rotina gera 4 por dia, mas não precisa postar os 4.", "Escolha os melhores. Os outros ficam de reserva: dá pra postar em outro dia ou descartar."),
-        item("No feed, 2 por dia:", "1 notícia e 1 educativo. Em collab, cada post aparece nos dois perfis, então 4 por dia lotam o grid do @andersonbrito.mp4 e enterram os Reels."),
+        item("No feed, 2 por dia:", "só no @andrstudios. Se entrar uma notícia, ela vai no lugar de um educativo."),
         item("Notícia: 11h às 12h30.", "Notícia esfria rápido. Se esfriou, descarta."),
         item("Educativo: 18h30 às 20h30.", "Hora de ler com calma e salvar. Educativo aguenta a semana toda."),
         item("Pelo menos 5 h entre um post e outro,", "inclusive dos Reels do dia. Fim de semana: 1 só, de preferência educativo à tarde."),
-        item("Collab:", "aceite o convite no @andersonbrito.mp4 logo depois de postar. Sem aceitar, o post sai só no @ilmarlabs."),
+        item("Sem collab:", "os carrosséis são exclusivos do @andrstudios. O @andersonbrito.mp4 não recebe carrossel."),
         item("Música:", "use \"Enviar pro iPhone\" e coloque a música no app do Instagram (por API não dá)."),
-        item("O que olhar:", "salvamentos e compartilhamentos no educativo, comentários na notícia, visitas ao perfil e seguidores novos nos dois. Views sozinhas enganam."),
-        item("Depois de umas 2 semanas,", "veja nos Insights do @ilmarlabs quando os seguidores estão mais ativos e ajuste os horários."))));
+        item("O que olhar:", "salvamentos e compartilhamentos no educativo, comentários na notícia, visitas ao perfil e seguidores novos. Views sozinhas enganam."),
+        item("Depois de umas 2 semanas,", "veja nos Insights do @andrstudios quando os seguidores estão mais ativos e ajuste os horários."))));
   el.addEventListener("toggle", () => { try { localStorage.setItem("cz-guia", el.open ? "1" : "0"); } catch { /* sem storage */ } });
   return el;
 }
