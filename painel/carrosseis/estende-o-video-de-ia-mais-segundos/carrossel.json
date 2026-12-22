@@ -3,8 +3,8 @@
   "dia": "2026-12-22",
   "tipo": "educativo",
   "perfil": "@andrstudios",
-  "titulo": "Estende o vídeo de IA sem gerar de novo",
-  "legenda": "A IA te deu 5 segundos e a cena pedia mais? Dá pra estender sem começar do zero.\n\nA ferramenta pega o último frame do clipe, usa como primeiro frame de um trecho novo e continua a cena com um prompt curto. Dá pra encadear vários blocos. O cuidado é o drift: a cada emenda a imagem vai mudando um pouco, então mantenha uma ação contínua e não estique demais.\n\nQue clipe seu ficou curto e pedia mais uns segundos?\n\nSalva pra usar na próxima geração e manda pra quem cria vídeo com IA.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Descript e HackerNoon sobre estender vídeo de IA e evitar o drift.",
+  "titulo": "O vídeo de IA acabou na melhor parte",
+  "legenda": "O personagem abre a porta, a luz entra e... fim. Cinco segundos.\n\nDá pra continuar: usa o último frame do clipe como primeiro frame da próxima geração e descreve só o que vem agora. Depois de duas ou três emendas, corta pra outro plano, porque o rosto e a cor começam a mudar.\n\nQual cena sua acabou cedo demais?\n\nSalva pra próxima geração e manda pra quem cria vídeo com IA.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Descript e HackerNoon, sobre estender vídeo de IA e evitar o drift.",
   "fontes": [
     {
       "titulo": "Descript - Extend video with AI",
@@ -15,39 +15,67 @@
       "url": "https://hackernoon.com/how-to-extend-an-ai-generated-video-clip-past-its-length-limit-without-the-drift"
     }
   ],
-  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: clipe com bloco +5s e seta (capa), clipe batendo num limite/parede (problema), último frame vira o primeiro frame de um trecho novo, terminal com prompt de continuação em PT-BR, encadeamento +5s +5s +5s, drift com frames mudando de verde a vermelho, clipe final contínuo e costurado. Cores do site, capa 1080x1350, internas 1400x787 16:9, silhueta genérica (sem rosto real). ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço.",
+  "notas": "Refeito em 22/12/2026 a pedido do Anderson: texto novo e 7 imagens geradas no ChatGPT (sheet do Anderson), nenhuma desenhada por código.",
   "slides": [
     {
-      "texto": "Mais **segundos** no clipe de IA",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/01.jpg", "foco": 0.5 },
+      "texto": "Acabou na **melhor parte**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/01.jpg",
+        "foco": 0.5
+      },
       "capa": true,
-      "rodape": "arrasta pro lado \u2192"
+      "rodape": "arrasta pro lado →"
     },
     {
-      "texto": "A IA te deu uns **5 segundos** e travou, bem quando a cena ia ficar boa.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/02.jpg", "foco": 0.5 }
+      "texto": "A cena tava linda.\n\nEle abre a porta, a luz entra e... **fim**. Cinco segundos.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/02.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "Dá pra estender: a ferramenta pega o **último frame** do clipe e usa como primeiro frame de um trecho novo.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/03.jpg", "foco": 0.5 }
+      "texto": "Pega o **último frame** do clipe e usa como primeiro frame da próxima geração.\n\nA cena continua de onde parou.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/03.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "Você escreve um **prompt curto** dizendo o que continua: a pessoa segue andando, a câmera vira, e por aí.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/04.jpg", "foco": 0.5 },
-      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos \u2192"
+      "texto": "No prompt, descreve só o que vem agora:\n\n**\"Continue a cena. Ele atravessa a porta e caminha até a janela. Câmera parada, mesma luz.\"**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
     },
     {
-      "texto": "Dá pra **encadear**: +5s, +5s, +5s, até o clipe ter o tempo que a cena precisa.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/05.jpg", "foco": 0.5 }
+      "texto": "Na emenda, **apaga o frame repetido**.\n\nO fim de um clipe e o começo do outro são iguais. Se ficam os dois, o vídeo dá uma travadinha.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/05.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "O cuidado é o **drift**: a cada emenda a imagem muda um pouco. Mantém uma ação contínua e não estica demais.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/06.jpg", "foco": 0.5 }
+      "texto": "A cada emenda o rosto muda um pouco e a cor foge.\n\nPassou de duas ou três, **corta pra outro plano**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/06.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "Último truque: guarda o **último frame** em PNG. Se a IA fugir, recomeça dali.\n\nQue clipe seu ficou curto e pedia mais?",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/07.jpg", "foco": 0.5 },
-      "rodape": "comenta KIT \u2193"
+      "texto": "Salva o último frame em **PNG**. Se a IA inventar moda, você recomeça dali.\n\nQual cena sua acabou cedo demais?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/estende-o-video-de-ia-mais-segundos/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
     }
   ]
 }

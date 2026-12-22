@@ -3,8 +3,8 @@
   "dia": "2026-12-22",
   "tipo": "educativo",
   "perfil": "@andrstudios",
-  "titulo": "Punch-in: o zoom no corte que dá ênfase",
-  "legenda": "Punch-in é cortar pra uma versão um pouco mais fechada do mesmo plano, bem na palavra que importa.\n\nVale pra dois casos: dar ênfase numa frase forte e disfarçar um jump cut (aquele salto feio quando você tira um pedaço da fala). O segredo é ser corte seco, uns 10 a 15% mais perto, não um zoom lento. E o mais pro: em diálogo, você corta pra quem escuta, não pra quem fala.\n\nEm que trecho seu um punch-in ia cair bem?\n\nSalva pra usar no próximo corte e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe e PremiumBeat sobre cortes e punch-in.",
+  "titulo": "Punch-in: o corte que chega mais perto",
+  "legenda": "Você tira um \"ééé\" do meio da fala e a cabeça da pessoa pula pro lado.\n\nO punch-in disfarça: depois do corte, o mesmo plano volta uns 10 a 15% mais perto. E dá pra usar de propósito, em cima da palavra que importa.\n\nVocê usa punch-in pra esconder corte ou pra dar ênfase?\n\nSalva pro próximo corte e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe e PremiumBeat, sobre jump cut e punch-in.",
   "fontes": [
     {
       "titulo": "Adobe - Jump cut (cuts in film)",
@@ -15,39 +15,67 @@
       "url": "https://www.premiumbeat.com/blog/film-edits-hidden-in-front-of-your-eyes"
     }
   ],
-  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: frame com crop mais fechado e seta de zoom (capa), dois frames com a pessoa saltando de posição = jump cut (problema), antes x +15% punch-in, waveform com a palavra TUDO em destaque e marcador punch-in, frame fechado cobrindo o salto, corte seco (ok) x zoom lento (nao), corta pra quem escuta. Cores do site, capa 1080x1350, internas 1400x787 16:9, silhueta genérica (sem rosto real). ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço.",
+  "notas": "Refeito em 22/12/2026 a pedido do Anderson: texto novo e 7 imagens geradas no ChatGPT (sheet do Anderson), nenhuma desenhada por código.",
   "slides": [
     {
-      "texto": "O **zoom** no corte certo",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/01.jpg", "foco": 0.5 },
+      "texto": "Chega **mais perto**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/01.jpg",
+        "foco": 0.5
+      },
       "capa": true,
-      "rodape": "arrasta pro lado \u2192"
+      "rodape": "arrasta pro lado →"
     },
     {
-      "texto": "Tirou um pedaço da fala e o corte ficou com aquele **salto feio** (jump cut)? A pessoa pula de posição.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/02.jpg", "foco": 0.5 }
+      "texto": "Você corta um \"ééé\" do meio da fala e a cabeça da pessoa **pula pro lado**.\n\nParece que o vídeo engasgou.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/02.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "O punch-in resolve: você corta pra uma versão do mesmo plano **uns 15% mais fechada**.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/03.jpg", "foco": 0.5 }
+      "texto": "Punch-in: depois do corte, o mesmo plano volta uns **10 a 15% mais perto**.\n\nO enquadramento muda e o salto para de chamar atenção.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/03.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "Marca a **palavra-chave** da frase e dá o corte bem nela. A ênfase entra junto com a imagem mais perto.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/04.jpg", "foco": 0.5 },
-      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos \u2192"
+      "texto": "Dá pra usar de propósito também.\n\n\"Eu gastei **TUDO**.\" O corte entra em cima do TUDO.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
     },
     {
-      "texto": "Esse corte mais fechado **cobre o salto**: o olho vê a mudança de enquadramento, não o pedaço que sumiu.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/05.jpg", "foco": 0.5 }
+      "texto": "É **corte seco**.\n\nSe a imagem vai chegando devagarinho, vira cena de novela. Também funciona, mas o clima é outro.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/05.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "Regra de ouro: é **corte seco**, não zoom lento. E segura em 10 a 15%, senão vira close do nada.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/06.jpg", "foco": 0.5 }
+      "texto": "Perto demais a imagem **perde qualidade**.\n\nSe der, grava em 4K e exporta em 1080p. Sobra resolução pra aproximar.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/06.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "Em diálogo, o pulo do gato: corta pra quem **escuta**, não pra quem fala.\n\nEm que trecho seu um punch-in ia cair bem?",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/07.jpg", "foco": 0.5 },
-      "rodape": "comenta KIT \u2193"
+      "texto": "Em conversa, testa em quem **escuta**. A reação às vezes conta mais que a fala.\n\nVocê usa pra esconder corte ou pra dar ênfase?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/punch-in-zoom-no-corte-pra-enfase/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
     }
   ]
 }

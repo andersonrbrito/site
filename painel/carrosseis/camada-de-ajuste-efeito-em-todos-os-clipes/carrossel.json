@@ -3,8 +3,8 @@
   "dia": "2026-12-22",
   "tipo": "educativo",
   "perfil": "@andrstudios",
-  "titulo": "Camada de ajuste: um efeito em todos os clipes",
-  "legenda": "Aplicar a mesma cor clipe por clipe é perda de tempo (e ainda deixa um diferente do outro).\n\nA camada de ajuste resolve: é uma faixa transparente por cima da timeline. Tudo que você joga nela (cor, grão, vinheta) desce pra todos os clipes de baixo de uma vez. Dá pra empilhar várias e aparar pra pegar só um trecho. Só não mexe no áudio.\n\nEm qual projeto seu isso ia economizar mais tempo?\n\nSalva pra usar na próxima edição e manda pra quem corta vídeo contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe sobre adjustment layers no Premiere Pro.",
+  "titulo": "40 clipes, 1 ajuste: a camada que salva a edição",
+  "legenda": "O vídeo tá pronto e chega a mensagem: \"dá pra deixar um pouquinho mais quente?\"\n\nEm vez de abrir clipe por clipe, joga a cor numa camada de ajuste em cima de tudo. Se o cliente mudar de ideia, é só desligar a camada.\n\nQuantas versões teve o seu último vídeo?\n\nSalva pra quando essa mensagem chegar e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe, sobre camadas de ajuste no Premiere Pro.",
   "fontes": [
     {
       "titulo": "Adobe - Apply color and effects to multiple clips (Premiere Pro)",
@@ -15,39 +15,67 @@
       "url": "https://www.capcut.com/create/adjustment-layers-for-multiple-clips"
     }
   ],
-  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: camada azul por cima de 3 clipes com setas (capa), fx repetido em cada clipe = tedioso (problema), a camada de ajuste aparecendo acima dos clipes, roda de cor na camada descendo pra todos, duas camadas empilhadas (cor/grão), camada aparada cobrindo só 2 clipes, trilha de vídeo coberta e áudio intacto. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem pessoa real. ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço.",
+  "notas": "Refeito em 22/12/2026 a pedido do Anderson: texto novo e 7 imagens geradas no ChatGPT (sheet do Anderson), nenhuma desenhada por código.",
   "slides": [
     {
-      "texto": "Um efeito em **todos os clipes**",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/01.jpg", "foco": 0.5 },
+      "texto": "40 clipes.\n**1 ajuste.**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/01.jpg",
+        "foco": 0.5
+      },
       "capa": true,
-      "rodape": "arrasta pro lado \u2192"
+      "rodape": "arrasta pro lado →"
     },
     {
-      "texto": "Precisou corrigir a cor da cena?\n\nSe for **clipe por clipe**, você repete o mesmo ajuste dez vezes e ainda deixa um diferente do outro.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/02.jpg", "foco": 0.5 }
+      "texto": "O vídeo tá pronto, 40 clipes na timeline.\n\nAí chega a mensagem: **\"dá pra deixar um pouquinho mais quente?\"**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/02.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "A saída é a **camada de ajuste**: uma faixa transparente que fica numa trilha acima dos clipes.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/03.jpg", "foco": 0.5 }
+      "texto": "Dá pra abrir um por um e repetir a cor 40 vezes.\n\nNo clipe 23 você **já nem lembra** o que fez no primeiro.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/03.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "Qualquer efeito que você solta nela (cor, contraste, grão) **desce pra todos** os clipes de baixo, de uma vez só.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/04.jpg", "foco": 0.5 },
-      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos \u2192"
+      "texto": "A **camada de ajuste** é transparente e fica numa trilha acima dos clipes.\n\nO que você põe nela vale pra todos os que estão embaixo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
     },
     {
-      "texto": "Dá pra **empilhar várias**: uma camada só pra cor, outra só pro grão. Cada uma faz o seu trabalho.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/05.jpg", "foco": 0.5 }
+      "texto": "No Premiere: Arquivo > Novo > **Camada de ajuste**.\n\nArrasta pra trilha de cima, estica até o último clipe e aplica o Lumetri nela.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/05.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "E dá pra **aparar as pontas** da camada pra ela pegar só um trecho da edição, não o vídeo inteiro.",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/06.jpg", "foco": 0.5 }
+      "texto": "Quer pegar só um trecho? **Corta a camada.**\n\nQuer grão separado da cor? Usa duas. Dá pra desligar uma sem perder a outra.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/06.jpg",
+        "foco": 0.5
+      }
     },
     {
-      "texto": "Um detalhe: a camada mexe no **vídeo, não no áudio**.\n\nEm qual projeto seu isso ia economizar mais tempo?",
-      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/07.jpg", "foco": 0.5 },
-      "rodape": "comenta KIT \u2193"
+      "texto": "Aí o cliente pede pra voltar como era.\n\nVocê **desliga a camada** e pronto.\n\nQuantas versões teve o seu último vídeo?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
     }
   ]
 }
