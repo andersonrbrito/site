@@ -1,0 +1,53 @@
+{
+  "slug": "lower-third-nome-na-tela-no-reel",
+  "dia": "2026-12-22",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Lower third: o nome na tela sem poluir",
+  "legenda": "Aquela tarja com nome e cargo que aparece embaixo quando alguém fala tem nome: lower third.\n\nO truque é posição. Fica no terço de baixo, dentro da área segura (longe dos 10% da borda), nunca em cima do rosto. Entra deslizando com um fade, ganha uma sombra pra ler em fundo cheio e sai em uns 4 segundos.\n\nQue nome ou cargo você ia botar no seu próximo vídeo?\n\nSalva pra usar no próximo corte e manda pra quem edita contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe e TechSmith sobre lower thirds e área segura.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Lower third graphics",
+      "url": "https://www.adobe.com/creativecloud/video/discover/lower-third-graphics"
+    },
+    {
+      "titulo": "TechSmith - The complete guide to lower thirds in videos",
+      "url": "https://www.techsmith.com/blog/edit-videos-lower-thirds/"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: frame com tarja no terço de baixo fora do rosto (capa), texto solto em cima do rosto com X (problema), frame com guia de área segura, tarja posicionada no canto de baixo dentro da área segura, tarja entrando deslizando com setas, tarja com sombra em fundo cheio, timeline com o bloco da tarja de ~4s. Cores do site, capa 1080x1350, internas 1400x787 16:9, silhueta genérica (sem rosto real). ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço.",
+  "slides": [
+    {
+      "texto": "O **nome na tela** sem poluir",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/lower-third-nome-na-tela-no-reel/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado \u2192"
+    },
+    {
+      "texto": "Aquela tarja com **nome e cargo** embaixo da pessoa tem nome: lower third.\n\nErrado, ela fica solta no meio ou em cima do rosto.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/lower-third-nome-na-tela-no-reel/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Primeira regra: **área segura**.\n\nDeixa os 10% da borda livres, porque tela de celular e TV cortam a beirada.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/lower-third-nome-na-tela-no-reel/03.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Posição certa: no **terço de baixo**, encostada num canto e nunca sobre o rosto de quem fala.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/lower-third-nome-na-tela-no-reel/04.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos \u2192"
+    },
+    {
+      "texto": "Não joga de uma vez: faz ela **entrar deslizando** com um fade. Movimento curto chama o olho sem assustar.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/lower-third-nome-na-tela-no-reel/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Em fundo cheio, bota uma **sombra ou um fundo** atrás do texto. Sem isso, o nome some na imagem.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/lower-third-nome-na-tela-no-reel/06.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Fica uns **4 segundos** e sai. Tempo de ler, não de cansar.\n\nQue nome ou cargo você ia botar no próximo vídeo?",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/lower-third-nome-na-tela-no-reel/07.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT \u2193"
+    }
+  ]
+}

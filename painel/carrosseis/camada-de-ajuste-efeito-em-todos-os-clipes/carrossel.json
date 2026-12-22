@@ -1,0 +1,53 @@
+{
+  "slug": "camada-de-ajuste-efeito-em-todos-os-clipes",
+  "dia": "2026-12-22",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Camada de ajuste: um efeito em todos os clipes",
+  "legenda": "Aplicar a mesma cor clipe por clipe é perda de tempo (e ainda deixa um diferente do outro).\n\nA camada de ajuste resolve: é uma faixa transparente por cima da timeline. Tudo que você joga nela (cor, grão, vinheta) desce pra todos os clipes de baixo de uma vez. Dá pra empilhar várias e aparar pra pegar só um trecho. Só não mexe no áudio.\n\nEm qual projeto seu isso ia economizar mais tempo?\n\nSalva pra usar na próxima edição e manda pra quem corta vídeo contigo.\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe sobre adjustment layers no Premiere Pro.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Apply color and effects to multiple clips (Premiere Pro)",
+      "url": "https://www.adobe.com/learn/premiere-pro/web/adjust-apply-color-effects-clips"
+    },
+    {
+      "titulo": "CapCut - How to use adjustment layers for multiple clips",
+      "url": "https://www.capcut.com/create/adjustment-layers-for-multiple-clips"
+    }
+  ],
+  "notas": "Educativo (azul #3D8BFF). Ilustrações próprias on-brand (Python/Pillow), uma por lâmina e todas diferentes: camada azul por cima de 3 clipes com setas (capa), fx repetido em cada clipe = tedioso (problema), a camada de ajuste aparecendo acima dos clipes, roda de cor na camada descendo pra todos, duas camadas empilhadas (cor/grão), camada aparada cobrindo só 2 clipes, trilha de vídeo coberta e áudio intacto. Cores do site, capa 1080x1350, internas 1400x787 16:9, sem pessoa real. ChatGPT via Chrome indisponível e Magnific proibido pra imagem (padrão dos últimos runs). CTA do Kit sem preço.",
+  "slides": [
+    {
+      "texto": "Um efeito em **todos os clipes**",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado \u2192"
+    },
+    {
+      "texto": "Precisou corrigir a cor da cena?\n\nSe for **clipe por clipe**, você repete o mesmo ajuste dez vezes e ainda deixa um diferente do outro.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "A saída é a **camada de ajuste**: uma faixa transparente que fica numa trilha acima dos clipes.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/03.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Qualquer efeito que você solta nela (cor, contraste, grão) **desce pra todos** os clipes de baixo, de uma vez só.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/04.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos \u2192"
+    },
+    {
+      "texto": "Dá pra **empilhar várias**: uma camada só pra cor, outra só pro grão. Cada uma faz o seu trabalho.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "E dá pra **aparar as pontas** da camada pra ela pegar só um trecho da edição, não o vídeo inteiro.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/06.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Um detalhe: a camada mexe no **vídeo, não no áudio**.\n\nEm qual projeto seu isso ia economizar mais tempo?",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/camada-de-ajuste-efeito-em-todos-os-clipes/07.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT \u2193"
+    }
+  ]
+}
