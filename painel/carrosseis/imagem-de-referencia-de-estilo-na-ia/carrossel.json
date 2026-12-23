@@ -1,0 +1,81 @@
+{
+  "slug": "imagem-de-referencia-de-estilo-na-ia",
+  "dia": "2026-12-23",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "A IA não pega o clima que você quer",
+  "legenda": "Você enche o prompt de adjetivo e a imagem sai chapada, sem clima.\n\nClima não se descreve bem em texto. Sobe uma imagem de referência de estilo: a IA não copia o conteúdo dela, copia a paleta, a luz e a textura. Aí a sua imagem sai com a atmosfera que você imaginou.\n\nQual clima você nunca consegue explicar pra IA?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: documentação do Midjourney e Chase Jarvis, sobre style reference.",
+  "fontes": [
+    {
+      "titulo": "Midjourney Docs - Style Reference",
+      "url": "https://docs.midjourney.com/docs/style-reference"
+    },
+    {
+      "titulo": "Chase Jarvis - How to control Midjourney style references, image references and moodboards",
+      "url": "https://chasejarvis.com/blog/how-to-control-midjourney-style-references-image-references-and-moodboards/"
+    }
+  ],
+  "notas": "Gerado em 23/12/2026 (tarefa diaria). 7 imagens geradas no ChatGPT com a character sheet do Anderson, nenhuma desenhada por codigo. Educativo, @andrstudios.",
+  "slides": [
+    {
+      "texto": "O **clima** certo",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/imagem-de-referencia-de-estilo-na-ia/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Você enche o prompt de adjetivo (\"cinematográfico\", \"climático\", \"lindo\") e a imagem sai **chapada**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/imagem-de-referencia-de-estilo-na-ia/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Na sua cabeça era uma coisa. A IA entrega outra, **sem alma nenhuma**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/imagem-de-referencia-de-estilo-na-ia/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Clima não se descreve bem em texto. O atalho é uma **imagem de referência de estilo**: uma foto com a cor e a atmosfera que você quer.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/imagem-de-referencia-de-estilo-na-ia/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Você **sobe essa imagem** como referência de estilo. A IA não copia o conteúdo, copia o clima: paleta, luz e textura.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/imagem-de-referencia-de-estilo-na-ia/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Aí a sua imagem sai com o **clima certo**, do jeito que você imaginou.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/imagem-de-referencia-de-estilo-na-ia/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Qual clima você nunca consegue explicar pra IA?\n\nComenta KIT que eu te mando o link do **Kit Editar com Claude**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/imagem-de-referencia-de-estilo-na-ia/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

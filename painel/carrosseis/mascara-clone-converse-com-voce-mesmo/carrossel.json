@@ -1,0 +1,81 @@
+{
+  "slug": "mascara-clone-converse-com-voce-mesmo",
+  "dia": "2026-12-23",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Apareça 2 vezes na mesma cena",
+  "legenda": "Dá pra aparecer duas vezes na mesma cena sem equipe nenhuma.\n\nTripé travado, grava duas vezes mudando de lugar, empilha os clipes no editor e desenha uma máscara pra revelar o de baixo. Só precisa de fundo verde se um passar na frente do outro.\n\nQue cena você faria com dois de você?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: No Film School e PetaPixel, sobre o efeito de clonagem no Premiere Pro.",
+  "fontes": [
+    {
+      "titulo": "No Film School - Easily Clone Yourself with Adobe Premiere Pro CC",
+      "url": "https://nofilmschool.com/2017/06/watch-easily-clone-yourself-adobe-premiere-pro-cc"
+    },
+    {
+      "titulo": "PetaPixel - How to Clone Yourself in Photoshop and Premiere Pro",
+      "url": "https://petapixel.com/2017/06/13/clone-photoshop-premiere-pro/"
+    }
+  ],
+  "notas": "Gerado em 23/12/2026 (tarefa diaria). 7 imagens geradas no ChatGPT com a character sheet do Anderson, nenhuma desenhada por codigo. Educativo, @andrstudios.",
+  "slides": [
+    {
+      "texto": "Você x **você**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/mascara-clone-converse-com-voce-mesmo/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Dois \"você\" na mesma cena, conversando.\n\nParece **efeito caro**, mas dá pra fazer com o que você já tem.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/mascara-clone-converse-com-voce-mesmo/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Primeiro: **tripé travado**.\n\nA câmera não pode mexer nada. Se tremer, os dois lados não encaixam.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/mascara-clone-converse-com-voce-mesmo/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Grava **duas vezes**.\n\nNa primeira você fica de um lado. Na segunda, do outro. Mesma luz, mesmo enquadramento.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/mascara-clone-converse-com-voce-mesmo/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "No editor, põe um clipe em cima do outro e **desenha uma máscara** no de cima, revelando a metade do de baixo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/mascara-clone-converse-com-voce-mesmo/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Pronto: os dois aparecem juntos.\n\nSó se um for passar na frente do outro é que precisa de **fundo verde**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/mascara-clone-converse-com-voce-mesmo/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Que cena você faria com dois de você?\n\nComenta KIT que eu te mando o link do **Kit Editar com Claude**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/mascara-clone-converse-com-voce-mesmo/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

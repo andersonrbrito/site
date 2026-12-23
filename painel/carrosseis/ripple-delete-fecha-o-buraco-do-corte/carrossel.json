@@ -1,0 +1,81 @@
+{
+  "slug": "ripple-delete-fecha-o-buraco-do-corte",
+  "dia": "2026-12-23",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Apagou e ficou o buraco no corte",
+  "legenda": "Apagou um pedaço no meio e sobrou aquele buraco preto entre os clipes?\n\nNão arrasta tudo à mão. Usa o ripple delete: ele apaga e puxa o resto pra trás, fechando o espaço sozinho. No Premiere é Shift + Delete; em outros editores procura por \"ripple delete\" ou \"fechar espaço\".\n\nQuantas vezes você arrastou tudo à mão sem saber disso?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe e Storyblocks, sobre ripple delete no Premiere Pro.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Remove, trim, and extend clips (Premiere Pro)",
+      "url": "https://www.adobe.com/learn/premiere-pro/web/remove-trim-extend-clips"
+    },
+    {
+      "titulo": "Storyblocks - Ripple Edit Tool in Premiere Pro",
+      "url": "https://www.storyblocks.com/resources/tutorials/ripple-edit-tool-premiere-pro"
+    }
+  ],
+  "notas": "Gerado em 23/12/2026 (tarefa diaria). 7 imagens geradas no ChatGPT com a character sheet do Anderson, nenhuma desenhada por codigo. Educativo, @andrstudios.",
+  "slides": [
+    {
+      "texto": "Ficou um **buraco**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ripple-delete-fecha-o-buraco-do-corte/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Você apaga um pedaço no meio da edição e sobra aquele **espaço preto** entre os clipes.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ripple-delete-fecha-o-buraco-do-corte/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Aperta Delete normal e o buraco **continua ali**.\n\nO clipe some, mas o vazio fica.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ripple-delete-fecha-o-buraco-do-corte/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Aí você começa a **arrastar tudo** à mão pra fechar. Desencaixa o áudio e bagunça a timeline inteira.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ripple-delete-fecha-o-buraco-do-corte/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Tem jeito melhor: o **ripple delete**.\n\nEle apaga e puxa todo o resto pra trás, fechando o buraco sozinho.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ripple-delete-fecha-o-buraco-do-corte/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "No Premiere é **Shift + Delete**.\n\nSeleciona o buraco (ou o clipe) e manda. Em outros editores procura por \"ripple delete\".",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ripple-delete-fecha-o-buraco-do-corte/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Quantas vezes você arrastou tudo à mão sem saber disso?\n\nComenta KIT que eu te mando o link do **Kit Editar com Claude**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ripple-delete-fecha-o-buraco-do-corte/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

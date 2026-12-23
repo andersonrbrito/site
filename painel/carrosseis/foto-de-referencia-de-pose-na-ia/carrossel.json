@@ -1,0 +1,81 @@
+{
+  "slug": "foto-de-referencia-de-pose-na-ia",
+  "dia": "2026-12-23",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "A IA nunca acerta a pose",
+  "legenda": "A IA nunca acerta a pose quando você só descreve no texto.\n\nO que resolve é uma imagem de referência de pose: uma foto de alguém na pose exata que você quer. Você sobe essa foto (tipo OpenPose/ControlNet) e a IA copia só o esqueleto, deixando rosto e roupa pro seu prompt.\n\nQuantas gerações você já queimou tentando acertar a pose no texto?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Machine Learning Mastery e documentação do ComfyUI, sobre OpenPose e ControlNet.",
+  "fontes": [
+    {
+      "titulo": "Machine Learning Mastery - Using OpenPose with Stable Diffusion",
+      "url": "https://machinelearningmastery.com/openpose-with-stable-diffusion/"
+    },
+    {
+      "titulo": "ComfyUI Docs - Pose ControlNet Usage Example",
+      "url": "https://docs.comfy.org/tutorials/controlnet/pose-controlnet-2-pass"
+    }
+  ],
+  "notas": "Gerado em 23/12/2026 (tarefa diaria). 7 imagens geradas no ChatGPT com a character sheet do Anderson, nenhuma desenhada por codigo. Educativo, @andrstudios.",
+  "slides": [
+    {
+      "texto": "A pose **errada**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/foto-de-referencia-de-pose-na-ia/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Você pede uma pose específica no texto e a IA entrega o personagem **todo torto**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/foto-de-referencia-de-pose-na-ia/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Escreve de mil jeitos, gera de novo, e vem **quatro poses erradas** de uma vez.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/foto-de-referencia-de-pose-na-ia/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O texto não dá conta de pose. O que resolve é uma **imagem de referência**: uma foto de alguém na pose exata que você quer.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/foto-de-referencia-de-pose-na-ia/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Você **sobe essa foto** como referência de pose (tipo OpenPose/ControlNet) e a IA copia só o esqueleto dela.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/foto-de-referencia-de-pose-na-ia/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Aí sim: seu personagem sai na **pose certa**, com o rosto e a roupa que você descreveu.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/foto-de-referencia-de-pose-na-ia/06.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Quantas gerações você já queimou tentando acertar a pose no texto?\n\nComenta KIT que eu te mando o link do **Kit Editar com Claude**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/foto-de-referencia-de-pose-na-ia/07.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
