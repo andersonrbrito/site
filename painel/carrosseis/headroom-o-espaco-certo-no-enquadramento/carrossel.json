@@ -1,0 +1,73 @@
+{
+  "slug": "headroom-o-espaco-certo-no-enquadramento",
+  "dia": "2026-12-24",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Cortou a testa? É o headroom",
+  "legenda": "Você enquadra pelo queixo e deixa um tanto de teto sobrando em cima da cabeça.\n\nO olho de quem assiste sobe pro vazio em vez de ir pro rosto. O ajuste é simples: menos headroom e os olhos na linha de cima da regra dos terços.\n\nVocê já reparava nisso quando grava?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: UNC Media Design Center e Wikipedia, sobre headroom e regra dos terços.",
+  "fontes": [
+    {
+      "titulo": "UNC Media Design Center - Video concepts (headroom)",
+      "url": "https://guides.lib.unc.edu/media-design-center/video-concepts"
+    },
+    {
+      "titulo": "Wikipedia - Headroom (photographic framing)",
+      "url": "https://en.wikipedia.org/wiki/Headroom_(photographic_framing)"
+    }
+  ],
+  "notas": "Criado em 24/12/2026 (rotina carrosseis-diarios). Texto novo e 6 imagens geradas no ChatGPT com a character sheet do Anderson, nenhuma desenhada por código.",
+  "slides": [
+    {
+      "texto": "Olha esse **teto**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/headroom-o-espaco-certo-no-enquadramento/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Espaço demais em cima e o olho vai direto pro **teto**, não pro rosto.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/headroom-o-espaco-certo-no-enquadramento/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Esse espaço tem nome: **headroom**. Deixa só uma folga em cima da cabeça.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/headroom-o-espaco-certo-no-enquadramento/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Tem o primo dele, o **lookroom**: espaço na frente de pra onde a pessoa olha.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/headroom-o-espaco-certo-no-enquadramento/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Atalho que quase nunca erra: alinha os **olhos** na linha de cima da regra dos terços.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/headroom-o-espaco-certo-no-enquadramento/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Enquadrar certo é de graça e muda tudo.\n\nVocê já reparava no headroom?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/headroom-o-espaco-certo-no-enquadramento/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

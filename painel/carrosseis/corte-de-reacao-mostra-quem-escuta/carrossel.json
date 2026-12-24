@@ -1,0 +1,73 @@
+{
+  "slug": "corte-de-reacao-mostra-quem-escuta",
+  "dia": "2026-12-24",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Seu vídeo só mostra quem fala?",
+  "legenda": "Seu vídeo mostra o tempo todo só quem está falando.\n\nO corte de reação resolve: você mostra quem escuta reagindo. Dá ritmo, esconde corte e ainda conta a história sem precisar falar. Pra isso, grave reação sobrando.\n\nVocê já usa corte de reação?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: StudioBinder, sobre reaction shot e cobertura de cena.",
+  "fontes": [
+    {
+      "titulo": "StudioBinder - What is a reaction shot",
+      "url": "https://www.studiobinder.com/blog/what-is-a-reaction-shot/"
+    },
+    {
+      "titulo": "StudioBinder - Shot reverse shot, cutaways and coverage",
+      "url": "https://www.studiobinder.com/blog/shot-reverse-shot-cutaways-coverage/"
+    }
+  ],
+  "notas": "Criado em 24/12/2026 (rotina carrosseis-diarios). Texto novo e 6 imagens geradas no ChatGPT com a character sheet do Anderson, nenhuma desenhada por código.",
+  "slides": [
+    {
+      "texto": "Mostra quem **escuta**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/corte-de-reacao-mostra-quem-escuta/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "A tela fica o tempo todo em cima de **quem fala**. Depois de um tempo cansa.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/corte-de-reacao-mostra-quem-escuta/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Corte de reação: você mostra **quem escuta** reagindo. O vídeo respira.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/corte-de-reacao-mostra-quem-escuta/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Intercalar dois ângulos dá **ritmo** e disfarça corte feio no meio da fala.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/corte-de-reacao-mostra-quem-escuta/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "A reação entra bem em cima do corte e ele fica **invisível**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/corte-de-reacao-mostra-quem-escuta/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Na hora de gravar, registra **reação sobrando**. No corte você agradece.\n\nVocê usa corte de reação nos seus vídeos?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/corte-de-reacao-mostra-quem-escuta/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "noise-gate-corta-o-ruido-entre-as-falas",
+  "dia": "2026-12-24",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "O mic pega tudo? Põe um gate",
+  "legenda": "Seu microfone não grava só a sua voz: entre as falas ele capta ventilador, teclado e a rua.\n\nO noise gate é uma portinha que só abre quando sua voz passa do limiar (threshold). Abaixo disso, silêncio. E atenção: gate fecha o silêncio, denoise limpa o chiado, são coisas diferentes.\n\nVocê já usava gate?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: iZotope e Audacity, sobre noise gate e threshold.",
+  "fontes": [
+    {
+      "titulo": "iZotope - What is a noise gate and how to use it",
+      "url": "https://www.izotope.com/en/learn/noise-gates"
+    },
+    {
+      "titulo": "Audacity - Noise Gate",
+      "url": "https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-gate"
+    }
+  ],
+  "notas": "Criado em 24/12/2026 (rotina carrosseis-diarios). Texto novo e 6 imagens geradas no ChatGPT com a character sheet do Anderson, nenhuma desenhada por código.",
+  "slides": [
+    {
+      "texto": "Põe um **gate**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/noise-gate-corta-o-ruido-entre-as-falas/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Entre uma fala e outra o mic capta **ventilador, teclado**, a rua inteira.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/noise-gate-corta-o-ruido-entre-as-falas/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O gate é uma **portinha**: só abre quando sua voz passa de um nível.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/noise-gate-corta-o-ruido-entre-as-falas/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O segredo é o **limiar** (threshold): acima dele abre, abaixo fica mudo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/noise-gate-corta-o-ruido-entre-as-falas/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Gate não é **denoise**. Um fecha o silêncio, o outro limpa o chiado da fala.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/noise-gate-corta-o-ruido-entre-as-falas/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Resultado: o silêncio entre as falas fica **limpo** de verdade.\n\nVocê já usava gate no seu áudio?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/noise-gate-corta-o-ruido-entre-as-falas/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

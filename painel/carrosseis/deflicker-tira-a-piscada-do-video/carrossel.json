@@ -1,0 +1,73 @@
+{
+  "slug": "deflicker-tira-a-piscada-do-video",
+  "dia": "2026-12-24",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Seu vídeo fica piscando?",
+  "legenda": "Você grava, abre no editor e o vídeo fica piscando sem explicação.\n\nNormalmente é o obturador descasado da frequência da luz: casa 1/50 em rede de 50Hz e 1/60 em 60Hz. Se já pegou piscando, o deflicker (anti-flicker) ajuda no pós, mas prevenir na luz é sempre melhor.\n\nSeu vídeo já piscou sem você saber por quê?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe e Boris FX, sobre eliminar flicker e casar o obturador.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Eliminate flicker (Premiere Pro)",
+      "url": "https://helpx.adobe.com/premiere-pro/using/eliminate-flicker.html"
+    },
+    {
+      "titulo": "Boris FX - How to stop light flickering in your videos",
+      "url": "https://borisfx.com/blog/how-to-stop-light-flickering-in-your-videos/"
+    }
+  ],
+  "notas": "Criado em 24/12/2026 (rotina carrosseis-diarios). Texto novo e 6 imagens geradas no ChatGPT com a character sheet do Anderson, nenhuma desenhada por código.",
+  "slides": [
+    {
+      "texto": "Para de **piscar**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/deflicker-tira-a-piscada-do-video/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "LED barato e telas na cena piscam numa frequência que a câmera **enxerga**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/deflicker-tira-a-piscada-do-video/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A causa quase sempre é o **obturador** descasado da frequência da luz da sua região.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/deflicker-tira-a-piscada-do-video/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Casa o obturador com a rede: **1/50** em 50Hz, **1/60** em 60Hz.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/deflicker-tira-a-piscada-do-video/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Pegou piscando? No editor o **deflicker** (anti-flicker) ajuda a salvar.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/deflicker-tira-a-piscada-do-video/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Mas prevenir na **luz** e no obturador é sempre melhor que corrigir no pós.\n\nSeu vídeo já piscou e você não sabia por quê?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/deflicker-tira-a-piscada-do-video/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
