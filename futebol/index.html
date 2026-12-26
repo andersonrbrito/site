@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0C0E">
+  <title>Memes de futebol | Anderson Brito</title>
+  <meta name="description" content="Os memes de futebol de maior sucesso do Anderson Brito.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andersonbrito.com/futebol/">
+  <meta property="og:title" content="Memes de futebol | Anderson Brito">
+  <meta property="og:description" content="Os memes de futebol de maior sucesso do Anderson Brito.">
+  <meta property="og:image" content="https://andersonbrito.com/assets/cine/avatar.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/ab.css?v=20261218a">
+  <link rel="stylesheet" href="/assets/port.css?v=20261110b">
+  <style>
+    .main section > :not(.sec-h) + :not(.sec-cta) { margin-top: 12px; }
+    .vcap .vw { display: inline; color: var(--matrix); font-size: inherit; }
+    .vplay { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(0,0,0,.15); }
+    .vplay i { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: rgba(0,0,0,.55); border: 2px solid rgba(255,255,255,.8); transition: background .2s; }
+    .vplay:hover i { background: var(--matrix); border-color: var(--matrix); }
+    .vplay svg { width: 20px; height: 20px; fill: #fff; margin-left: 2px; }
+  </style>
+</head>
+<body>
+  <canvas id="bgRain" class="bg-rain" aria-hidden="true"></canvas>
+
+  <div class="wrap">
+    <header class="banner">
+      <img src="/assets/cine/mitty-banner.jpg" alt="" fetchpriority="high">
+      <canvas id="rain" aria-hidden="true"></canvas>
+      <button class="lang" type="button" data-lang-toggle aria-label="Switch to English">EN</button>
+    </header>
+
+    <div class="layout">
+
+      <!-- Coluna da esquerda (igual em todas as páginas) -->
+      <aside class="side">
+        <section id="sobre" aria-label="Sobre">
+          <div class="avatar"><img src="/assets/cine/avatar.jpg" alt="Anderson Brito"></div>
+          <h1 class="name">Anderson Brito</h1>
+          <div class="role">
+            <span class="tag"><i style="background:var(--c-iris)"></i>Editor de vídeo</span>
+            <span class="tag"><i style="background:var(--matrix)"></i>Criador de conteúdo IA</span>
+          </div>
+          <div class="bio">
+            <p>Criador de conteúdo digital</p>
+            <p><b>Agente da Skynet</b> | Especialista em conteúdo viral: +100 milhões de views nos últimos 6 meses.</p>
+          </div>
+          <div class="actions">
+            <button class="btn btn-pr span2" type="button" data-open-form>Fazer pedido</button>
+            <a class="btn btn-ghost" href="/bio/">Saber mais</a>
+            <a class="btn btn-ghost" href="/links/">Links</a>
+          </div>
+        </section>
+
+        <div class="card card-pad m-contato">
+          <div class="eyebrow"><span class="dot" style="background:#25D366"></span>Contato</div>
+          <div class="list">
+            <a class="row" href="https://wa.me/5511992392104?text=Oi%20Anderson%2C%20vim%20do%20seu%20portfolio!" target="_blank" rel="noopener">
+              <span class="ico" style="background:#25D366"><svg><use href="/assets/icons.svg#i-wa"/></svg></span>
+              <span class="row-t"><b>WhatsApp</b><span>(11) 99239-2104</span></span>
+              <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+            </a>
+            <a class="row" href="mailto:contato@andersonbrito.com">
+              <span class="ico" style="background:var(--c-iris)"><svg><use href="/assets/icons.svg#i-mail"/></svg></span>
+              <span class="row-t"><b>E-mail</b><span>contato@andersonbrito.com</span></span>
+              <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card m-redes">
+          <div class="scene" style="aspect-ratio: 21/8"><img src="/assets/cine/truman.jpg" alt="" loading="lazy"></div>
+          <div class="card-pad" style="padding-top:12px">
+            <div class="eyebrow"><span class="dot" style="background:var(--c-rose)"></span>O que eu tenho feito</div>
+            <div class="list">
+              <a class="row" href="https://www.instagram.com/andersonbrito.mp4" target="_blank" rel="noopener">
+                <span class="ico" style="background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)"><svg><use href="/assets/icons.svg#i-ig"/></svg></span>
+                <span class="row-t"><b>Instagram</b><span>10 mil seguidores · 1,5 mi de views/mês</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+              <a class="row" href="https://www.tiktok.com/@andersonbrito.mp4" target="_blank" rel="noopener">
+                <span class="ico" style="background:#111;border:1px solid var(--line-2)"><svg><use href="/assets/icons.svg#i-tt"/></svg></span>
+                <span class="row-t"><b>TikTok</b><span>@andersonbrito.mp4</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+              <a class="row" href="https://www.youtube.com/@andersonbrito.mp4" target="_blank" rel="noopener">
+                <span class="ico" style="background:#FF0033"><svg><use href="/assets/icons.svg#i-yt"/></svg></span>
+                <span class="row-t"><b>YouTube</b><span>@andersonbrito.mp4</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+              <a class="row" href="https://www.linkedin.com/in/andbrito/" target="_blank" rel="noopener">
+                <span class="ico" style="background:#0A66C2"><svg><use href="/assets/icons.svg#i-in"/></svg></span>
+                <span class="row-t"><b>LinkedIn</b><span>/in/andbrito</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a class="card m-port" href="/portfolio" id="portfolio">
+          <div class="scene"><img src="/assets/cine/mitty-portfolio.jpg" alt="Anderson Brito" loading="lazy"></div>
+          <div class="card-pad">
+            <div class="eyebrow"><span class="dot" style="background:var(--c-forest)"></span>Portfólio</div>
+            <h3>Portfólio</h3>
+            <p class="sub">Criativos, eventos, institucional, motion e IA. CV em PT e EN.</p>
+          </div>
+        </a>
+      </aside>
+
+      <!-- Conteúdo do portfólio -->
+      <main class="main">
+
+        <nav class="topnav m-first" aria-label="Menu do site">
+          <a href="/">Home</a>
+          <a href="/bio/">Bio</a>
+          <a href="/portfolio">Portfólio</a>
+          <a href="/#produtos">Produtos</a>
+          <a href="/ia.html">Guias</a>
+          <a href="/links/">Links</a>
+        </nav>
+
+        <section id="inicio" class="m-first">
+          <div class="card p-hero">
+            <div>
+              <div class="eyebrow"><span class="dot"></span>Futebol</div>
+              <h1>Memes de futebol</h1>
+              <p>Os vídeos de futebol que mais bombaram entre os que eu fiz, no meu perfil e no Cavadin.ia. Todos feitos com IA.</p>
+              <div class="btns">
+                <a class="btn btn-pr" href="https://wa.me/5511992392104" target="_blank" rel="noopener">WhatsApp</a>
+                <a class="btn btn-ghost" href="/bio/">Saiba mais sobre mim</a>
+                <a class="btn btn-ghost" href="https://www.tiktok.com/@andersonbrito.mp4" target="_blank" rel="noopener">TikTok</a>
+              </div>
+            </div>
+            <div class="p-photo"><img src="/assets/anderson-2026.jpg" alt="Anderson Brito"></div>
+          </div>
+          <div class="p-stats" style="margin-top:12px">
+            <div><b>17 mi+</b><span>Views nestes 12 vídeos</span></div>
+            <div><b>4,4 mi</b><span>Vídeo mais visto</span></div>
+            <div><b>5</b><span>Vídeos com 1 milhão ou mais</span></div>
+          </div>
+        </section>
+
+        <section id="meu-perfil">
+          <div class="sec-h"><h2>No meu perfil</h2><small>@andersonbrito.mp4</small></div>
+          <div class="vgrid">
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/cazetv-pausa.mp4" poster="/futebol/videos/cazetv-pausa.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>CazéTV · A pausa pra hidratação tá diferente</b><p><b class="vw">4,4 milhões</b> de views. Collab com a CazéTV.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/hidratacao.mp4" poster="/futebol/videos/hidratacao.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Pausa pra hidratação</b><p><b class="vw">3,5 milhões</b> de views. Vini Jr, Haaland e Ancelotti.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/neymar-plastico-bolha.mp4" poster="/futebol/videos/neymar-plastico-bolha.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Neymar no plástico bolha</b><p><b class="vw">1,4 milhão</b> de views. Seleção Brasileira.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/branquelas-vini.mp4" poster="/futebol/videos/branquelas-vini.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>As Branquelas com Vini Jr e Haaland</b><p><b class="vw">413 mil</b> de views. Brasil x Noruega.</p></div></div>
+          </div>
+        </section>
+
+        <section id="cavadin">
+          <div class="sec-h"><h2>No Cavadin.ia</h2><small>@cavadin.ia</small></div>
+          <div class="vgrid">
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/nao-estudou.mp4" poster="/futebol/videos/nao-estudou.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Não estudou</b><p><b class="vw">3,1 milhões</b> de views. Memphis e o Corinthians na Libertadores.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/neymarverso.mp4" poster="/futebol/videos/neymarverso.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Neymarverso</b><p><b class="vw">1,1 milhão</b> de views. A festa dos sósias do Neymar.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/corinthians-stf.mp4" poster="/futebol/videos/corinthians-stf.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Corinthians no STF</b><p><b class="vw">998 mil</b> de views. Collab com o Futebol Modo Global.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/invasao-ct.mp4" poster="/futebol/videos/invasao-ct.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Invasão ao CT do Corinthians</b><p><b class="vw">734 mil</b> de views. Torcida com dó dos jogadores.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/bailao-lino.mp4" poster="/futebol/videos/bailao-lino.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Bailão do Lino</b><p><b class="vw">671 mil</b> de views. Flamengo e Palmeiras.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/inter-debutante.mp4" poster="/futebol/videos/inter-debutante.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Internacional debutante</b><p><b class="vw">536 mil</b> de views. 15 anos sem título de expressão.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/neymar-fisio.mp4" poster="/futebol/videos/neymar-fisio.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Neymar cansado</b><p><b class="vw">494 mil</b> de views. Neymar após horas de fisioterapia.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/futebol/videos/festa-memes-1.mp4" poster="/futebol/videos/festa-memes-1.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Festa dos memes do fute BR</b><p><b class="vw">452 mil</b> de views. Parte 1.</p></div></div>
+          </div>
+        </section>
+
+        <section id="contato">
+          <div class="card p-cta">
+            <div><b>Quer memes assim no seu canal?</b><span>Me chama no WhatsApp. Resposta em poucas horas.</span></div>
+            <div class="btns"><a class="btn btn-pr" href="https://wa.me/5511992392104?text=Oi%20Anderson%2C%20vim%20do%20seu%20portfolio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+          </div>
+        </section>
+
+        <footer class="m-foot">
+          <span>© 2026 Anderson Brito</span>
+          <span><a href="/bio/">Bio</a> · <a href="/links/">Links</a> · <a href="/portfolio">Portfólio</a> · <a href="/privacidade/">Privacidade</a></span>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <nav class="tl" aria-label="Linha do tempo da página">
+    <div class="tl-tc"><b id="tc">00:00:00;00</b><span>Portfólio</span></div>
+    <div class="tl-track">
+      <div class="tl-ruler" aria-hidden="true"></div>
+      <div class="tl-clips">
+        <a class="clip" href="#sobre" data-sec="sobre" style="--cc:var(--c-iris)"><span>Home</span></a>
+        <a class="clip" href="#meu-perfil" data-sec="meu-perfil" style="--cc:var(--c-forest)"><span>Meu perfil</span></a>
+        <a class="clip" href="#cavadin" data-sec="cavadin" style="--cc:var(--c-mango)"><span>Cavadin.ia</span></a>
+        <a class="clip" href="#contato" data-sec="contato" style="--cc:var(--c-rose)"><span>Contato</span></a>
+      </div>
+      <i class="tl-ph" id="ph" aria-hidden="true"></i>
+    </div>
+    <a class="tl-wa" href="https://wa.me/5511992392104?text=Oi%20Anderson%2C%20vim%20do%20seu%20portfolio!" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="/assets/icons.svg#i-wa"/></svg></a>
+  </nav>
+
+  <script>
+    document.querySelectorAll('.vplay').forEach(b => b.addEventListener('click', () => {
+      const url = b.dataset.src, third = url.includes('instagram') || url.includes('tiktok');
+      const f = document.createElement('iframe');
+      f.src = third ? url : url + (url.includes('?') ? '&' : '?') + 'autoplay=1';
+      f.title = b.getAttribute('aria-label').replace('Assistir: ', '');
+      f.allow = 'autoplay; fullscreen; picture-in-picture';
+      f.allowFullscreen = true;
+      b.parentNode.replaceChildren(f);
+    }));
+  </script>
+  <script src="/assets/ab.js?v=20261218a" defer></script>
+</body>
+</html>
