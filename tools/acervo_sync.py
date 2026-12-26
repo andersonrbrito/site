@@ -11,12 +11,12 @@ sons, referências de terceiros e fichas de personagem. O painel lê por /_local
 Os textos ficam em tools/acervo_textos.py. Para regerar um exemplo, apague a miniatura e rode de novo.
 """
 from urllib.parse import unquote
-import csv, html, json, os, re, subprocess, sys, glob, unicodedata, datetime
+import csv, html, json, os, re, subprocess, tempfile, sys, glob, unicodedata, datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from PIL import Image
 sys.path.insert(0, str(Path(__file__).parent))
-import acervo_textos as T
+import acervo_textos as T, acervo_aivl as A
 
 SITE = Path(__file__).resolve().parent.parent
 PUB = SITE / "painel/acervo"; MAC = Path("/Volumes/ANDY 1TB/BANCO DE MIDIA/aprovacoes/acervo")
@@ -24,6 +24,7 @@ KIT = Path("/Volumes/ANDY 1TB/1. RENDERIZADOS/_editar-com-claude/kit/pacote-de-e
 PEN = Path("/Volumes/PEN 128GB"); MAT = Path("/Volumes/ANDY 1TB/MATERIAL"); REF = Path("/Volumes/ANDY 1TB/BANCO DE MIDIA/REFERENCIAS")
 KITR = KIT.parent; ECC = KITR.parent  # kit completo e pasta da aula e dos packs de som
 GAR = Path("/Volumes/ANDY 1TB/BANCO DE MIDIA/garimpo"); PERS = Path("/Volumes/ANDY 1TB/anderson_Os/02_personagens"); LEMO = Path.home() / "lemo-opuscar/styles"
+AIVL = Path("/Volumes/ANDY 1TB/BANCO DE MIDIA/AI-VIDEO-LIBRARY"); AIVS = AIVL.with_name("AI-VIDEO-SKILLS")
 FUNDO = (22, 25, 26); falhas = []; tarefas = []
 VID = (".mp4", ".mov", ".webm", ".gif"); AUD = (".mp3", ".wav", ".m4a", ".aac", ".ogg", ".aif", ".aiff")
 
@@ -104,6 +105,63 @@ def item(c, sl, n, d, g="", q="", u="", p="", l="", i="", v="", st="", ex="", **
 def dados_kit():
     """Prompts e tipos da área do comprador (acesso/dados.js)."""
     return json.loads(subprocess.run(["node", "-e", f"console.log(JSON.stringify(require({json.dumps(str(SITE / 'acesso/dados.js'))})))"], capture_output=True, text=True, check=True).stdout)
+
+def aivl():
+    """AI Video Library (MIT): tudo do clone em BANCO DE MIDIA. A prévia animada e o som vêm do site aberto da biblioteca.
+    c = categoria do tipo da peça; c2/g2 = coleção "AI Video Library", que mostra o conjunto inteiro por seção."""
+    if not (AIVL / "data.js").exists(): sys.exit("AI Video Library não encontrada em " + str(AIVL))
+    s = (AIVL / "data.js").read_text(); D = json.loads(s[s.index("{"):].rstrip().rstrip(";")); S = D["sections"]; L = []; web = "https://aaryan6.github.io/ai-video-library/"
+    tx = {a: (b, c) for a, b, c in (l.split("|") for l in A.TXT.strip().splitlines())}; tx.update({"asset-round-" + a: (b, "") for a, b in (l.split("|") for l in A.RED.splitlines())})
+    def texto(x):
+        i = x["id"].removeprefix("anim-")
+        if i not in tx: falhas.append("AI Video Library sem texto: " + x["id"])
+        return tx.get(i, (x["title"], x.get("desc", "")))
+    def mini(rel, nome, fundo=FUNDO):
+        if not rel: return ""
+        f = AIVL / rel; dest = PUB / f"aivl-{nome}.webp"
+        if f.suffix != ".svg": return img(f, dest, 300, fundo=fundo)
+        def go():
+            # navegador sem janela: o pymupdf ignora clip-path e deixa um quadrado atrás da cabeça
+            nav = sorted((Path.home() / "Library/Caches/ms-playwright").glob("chromium_headless_shell-*/*/chrome-headless-shell"))[-1]
+            _, _, w, a = map(float, re.search(r'viewBox="([^"]+)"', f.read_text())[1].split()); w, a = 300, round(300 * a / w)
+            with tempfile.TemporaryDirectory() as td:
+                pg = Path(td) / "p.html"; pg.write_text(f'<body style="margin:0;background:rgb{fundo}"><img src="{f.as_uri()}" width="{w}" style="display:block">')
+                subprocess.run([str(nav), "--allow-file-access-from-files", f"--window-size={w},{a}", f"--screenshot={td}/p.png", pg.as_uri()], check=True, capture_output=True, timeout=60)
+                im = Image.open(f"{td}/p.png").convert("RGB"); im.thumbnail((300, 533)); im.save(dest, "WEBP", quality=78)
+        return agenda(dest, go)
+    usa = lambda x: f'Use "{x["title"]}" (id {x["id"]}) da AI Video Library. Copie para o projeto com: python3 "{AIVL}/skill/scripts/lib.py" use {x["id"]} ./projeto'
+    onde = {"speaker": "por cima de quem fala", "full": "tela cheia"}; PAPEL = (240, 233, 216)
+    def por(c, x, g, g2, q, u, d=None, fundo=FUNDO, **k):
+        n, dt = texto(x); viva = x.get("live"); h = ""
+        if viva: h = web + viva["page"] + (f"#a={viva['a']}&b={viva['b']}" if viva["b"] else "")
+        L.append(item(c, "aivl-" + x["id"], n, d or dt, g, q, u, AIVL / x["path"], web + x["url"] if x.get("url") else h.split("#")[0], mini(x.get("poster") or next(iter(x.get("previews") or []), ""), x["id"], fundo), k=x["title"], h=h, c2="aivl", g2=g2, **k))
+    for x in S["animations"]:
+        g, q = A.TIPOS[x["type"]]; por("transicoes" if x["type"] == "transition" else "motion", x, "AI Video Library" if x["type"] == "transition" else g, "Animações: " + g.lower(), f"{q}; {onde[x['where']]}", usa(x) + ". Troque textos, tempos e cores no bloco CONFIG do arquivo.")
+    for x in S["captions"]:
+        por("lettering", x, "AI Video Library", "Letreiros", f"frase de destaque, {onde.get(x['where'], 'tela cheia')}; {A.ESTILO_LEG[x['style']]}", usa(x) + ". Só em frase de destaque: a legenda da fala continua no pack oficial.")
+    for x in S["themes"]:
+        por("estilos", x, "AI Video Library", "Estilos completos", "dar a mesma cara ao vídeo inteiro", usa(x) + f'. Antes, leia "{AIVL / x["spec"]}" com cores, letras, tempos e o que evitar.')
+    for x in S["backgrounds"]:
+        por("graficos", x, "Fundos AI Video Library", "Fundos", "fundo animado" if x["kind"] == "animated" else "fundo parado", usa(x) + ".")
+    for x in S["assets"]:
+        red = x["pack"] == "Round Photos"; d = None
+        if red:
+            m = re.search(r"match-cut circle\. ?(.*?)\s*Source: (\S+)", x["desc"], re.S) or re.search(r"^(.*?)\s*Source: (\S+)", x["desc"], re.S); lic = m[1].replace("CC0, free to use.", "Licença CC0, uso livre.").replace("Public domain, free to use.", "Domínio público, uso livre.").replace("NASA picture (credit: ", "Imagem da NASA, uso livre com crédito: ").replace("), free to use.", ".").replace("A scientific simulation, not a photo. ", "Simulação científica, não é foto. ")
+            d = f"{'Imagem' if 'simula' in lic.lower() else 'Foto real'} em 1080x1920 com o círculo sempre no mesmo ponto. {lic} Fonte: {m[2]}"
+        por("graficos", x, {"Round Photos": "Fotos redondas", "Cartoon People": "Personagens em cartum", "Editorial Collage": "Recortes"}[x["pack"]], {"Round Photos": "Fotos redondas", "Cartoon People": "Personagens em cartum", "Editorial Collage": "Recortes"}[x["pack"]],
+            "corte por forma: troque de foto e o círculo não sai do lugar" if red else "camada sobre o vídeo", usa(x) + ".", d, FUNDO if red else PAPEL)
+    for x in S["sfx"]:
+        por("sons", x, "Efeitos AI Video Library", "Efeitos sonoros", A.SOM_G[x["category"]].lower(), usa(x) + ".", f"Efeito de {x['dur']:.1f} s criado por código, livre para usar.".replace(".", ",", 1), s=[dict(n=texto(x)[0], f=web + x["path"])])
+    for x in S["music"]:
+        por("sons", x, "Trilhas AI Video Library", "Trilhas", "trilha " + A.MUS_G[x["category"]], usa(x) + ".", f"Trilha sem voz feita com IA, {int(x['dur'] // 60)}min{int(x['dur'] % 60):02d}s.", s=[dict(n=texto(x)[0], f=web + x["path"])])
+    for x in D["skills"]:
+        n, d = texto(x); pasta = AIVS / x["folder"]
+        if not (pasta / "SKILL.md").exists(): falhas.append("skill não baixada: " + x["folder"])
+        L.append(item("skills", "aivl-" + x["slug"], n, d, "AI Video Library", "", f'Siga a skill em "{pasta}/SKILL.md".', pasta, x["url"], mini(x.get("poster"), x["id"]), st="instalar", ex=x["try"], k=x["title"], r="Precisa de: " + x["needs"], c2="aivl", g2="Skills"))
+    L.append(item("skills", "aivl-biblioteca", "AI Video Library", "Skill que procura e copia qualquer peça da biblioteca: letreiros, animações, estilos, fundos, recortes, sons e trilhas. Traz dicas de design para vídeo vertical.", "AI Video Library", "montar um vídeo com várias peças da biblioteca", f'Siga "{AIVL}/skill/SKILL.md" e "{AIVL}/skill/DESIGN-TIPS.md" para escolher e copiar as peças.', AIVL / "skill", web, mini(S["themes"][0]["poster"] if S["themes"][0].get("poster") else S["themes"][0]["previews"][0], "biblioteca"), k="ai-video-library", c2="aivl", g2="Skills"))
+    esp = sum(map(len, S.values())) + len(D["skills"]) + 1
+    if len(L) != esp: falhas.append(f"AI Video Library: {len(L)} itens, esperado {esp}")
+    return L
 
 def publico():
     PUB.mkdir(parents=True, exist_ok=True); L = []
@@ -198,6 +256,7 @@ def publico():
             im = Image.open(tmp).convert("RGB"); im.thumbnail((480, 300)); im.save(f, "WEBP", quality=78); tmp.unlink()
         L.append(item("ferramentas", s, n, d, g, u=f"Use {n} (github.com/{r}).", l=f"https://github.com/{r}", i=agenda(f, og), st=st, ex=ex))
     for n, g, d, ex, st, l in T.SITES: L.append(item("ferramentas", slug(n), n, d, g, u=f"Use {n} ({l}).", l=l, st=st, ex=ex))
+    L += aivl()
     return L
 
 def mac():

@@ -2,6 +2,7 @@
 
 CATS = [  # id, nome, descrição
  ("novidades","Novidades","O que mudou com o Opus 5.6 e os fluxos novos que valem testar primeiro."),
+ ("aivl","AI Video Library","A biblioteca inteira do Aaryan, de uso livre: animações, letreiros, estilos, fundos, recortes, sons, trilhas e skills. As peças também aparecem na categoria de cada tipo."),
  ("estilos","Estilos de vídeo","Visuais completos feitos só com código. Escolha um e o vídeo inteiro segue essa cara."),
  ("motores","Motores próprios","Os scripts que já usamos nos perfis: notícias, pontilhismo, vidro, quadrinho, cortes."),
  ("lettering","Lettering","Texto de destaque para gancho, palavra-chave e chamada. Não é legenda da fala."),

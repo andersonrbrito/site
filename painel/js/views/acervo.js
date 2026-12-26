@@ -5,7 +5,7 @@ import { h } from "../util.js";
 import { alertBox, toast, copiarTexto } from "../ui.js?v=20261117a";
 
 const PUB = new URL("../../acervo/", import.meta.url).href;
-const DV = "20261222c", TAB = "acervo_itens", LOTE = 48;
+const DV = "20261226a", TAB = "acervo_itens", LOTE = 48;
 const PERFIS = ["@andersonbrito.mp4", "@ander.sbrito", "@andrstudios", "Fato Indigesto", "Kairos", "Mazzaropi", "Índia Narah", "Transe Visual", "Cliente"];
 const FORMATOS = ["Reel 9:16", "Carrossel 4:5", "Story", "Vídeo 16:9", "Anúncio"];
 const guarda = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
@@ -38,15 +38,15 @@ export default async function acervo(ctx) {
   const { sb, query } = ctx;
   const [{ pub, priv, mac }, meus] = await Promise.all([carregar(query), sb.from(TAB).select("*").is("archived_at", null).order("created_at", { ascending: false })]);
   const temTabela = !meus.error;
-  const url = (f) => (!f ? "" : f.startsWith("mac:") ? (priv ? mac + f.slice(4) : "") : PUB + f);
+  const url = (f) => (!f ? "" : /^https:/.test(f) ? f : f.startsWith("mac:") ? (priv ? mac + f.slice(4) : "") : PUB + f);
   const doBanco = (r) => ({ id: "meu-" + r.id, c: r.categoria, n: r.nome, d: r.descricao || "", g: r.grupo || "Adicionados por mim", q: r.quando || "", u: r.pedido || "", p: r.caminho || "", l: seguro(r.link), img: /^data:image\/(webp|jpeg|png);base64,/.test(r.imagem || "") ? r.imagem : "", vid: seguro(r.video), meu: r });
-  const base = [...pub.itens.map((x) => ({ ...x, img: url(x.i), vid: url(x.v) })),
+  const base = [...pub.itens.map((x) => ({ ...x, img: url(x.i), vid: url(x.v), sons: x.s?.map((s) => ({ n: s.n, f: url(s.f) })) })),
     ...(priv?.itens || []).map((x) => ({ ...x, img: x.i ? mac + x.i : "", vid: x.v ? mac + x.v : "", sons: (x.s || []).map((s) => ({ n: s.n, f: mac + s.f })) }))];
   const itens = [...(meus.data || []).map(doBanco), ...base];
   const porId = new Map(itens.map((x) => [x.id, x]));
-  const cats = pub.cats.map((c) => ({ ...c, l: itens.filter((x) => x.c === c.id) }));
+  const cats = pub.cats.map((c) => ({ ...c, l: itens.filter((x) => x.c === c.id || x.c2 === c.id) }));
   const nomeCat = (id) => cats.find((c) => c.id === id)?.n || id;
-  itens.forEach((x) => { x.busca = plano([x.n, x.k, x.d, x.g, x.q, x.st, nomeCat(x.c)].join(" ")); });
+  itens.forEach((x) => { x.busca = plano([x.n, x.k, x.d, x.g, x.g2, x.q, x.st, nomeCat(x.c), x.c2 ? nomeCat(x.c2) : ""].join(" ")); });
 
   let sel = le("ac-sel", []).filter((id) => porId.has(id)), fav = le("ac-fav", []);
   let busca = "", cat = cats.some((c) => c.id === query.cat) || query.cat === "favoritos" ? query.cat : "", grupo = "", mostra = LOTE;
@@ -61,7 +61,7 @@ export default async function acervo(ctx) {
   /* ---------- prévia ---------- */
   const obs = TOQUE && !CALMO && "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => e.target._toca?.(e.isIntersecting)), { threshold: 0.85 }) : null;
   function previa(x) {
-    const box = h("div", { class: "ac-prev" });
+    const box = h("div", { class: "ac-prev" + (x.c2 && !x.sons && !/Estilos|Skills|Recortes/.test(x.g2) ? " alto" : "") });
     if (x.img) box.append(h("img", { src: x.img, alt: "", loading: "lazy", decoding: "async", onerror: (e) => { e.target.remove(); if (!box.querySelector(".ac-capa")) box.prepend(capa(x)); } }));
     else box.append(capa(x));
     if (x.vid && !x.meu) {
@@ -72,9 +72,19 @@ export default async function acervo(ctx) {
       };
       box.append(h("span", { class: "ac-mov", "aria-hidden": "true" }));
       obs?.observe(box);
+    } else if (seguro(x.h)) { // animação ao vivo: a página do autor roda isolada, só enquanto o mouse está em cima
+      let q = null, esp = 0;
+      box._toca = (on) => {
+        clearTimeout(esp);
+        if (on && !q) esp = setTimeout(() => { q = quadro(x); q.addEventListener("load", () => q?.classList.add("on")); box.append(q); }, 250);
+        else if (!on && q) { q.remove(); q = null; }
+      };
+      box.append(h("span", { class: "ac-mov", "aria-hidden": "true" }));
     }
     return box;
   }
+  // Código de terceiros: sandbox sem allow-same-origin, então não enxerga o painel nem o login.
+  const quadro = (x, som) => h("iframe", { class: "ac-ao-vivo", src: x.h + (som ? (x.h.includes("#") ? "&" : "#") + "sound=1" : ""), title: `Exemplo animado de ${x.n}`, sandbox: "allow-scripts", allow: "autoplay", referrerpolicy: "no-referrer", scrolling: "no", tabindex: som ? "0" : "-1" });
   const capa = (x) => (x.sons?.length ? h("div", { class: "ac-capa ac-onda" }, ...Array.from({ length: 28 }, (_, i) => h("i", { style: { height: `${18 + ((x.id.charCodeAt(i % x.id.length) * (i + 3)) % 70)}%` } })))
     : h("div", { class: "ac-capa" }, h("span", null, x.ex || x.u || x.d)));
 
@@ -111,7 +121,7 @@ export default async function acervo(ctx) {
     d.addEventListener("keydown", (e) => { if (e.target.matches("input,textarea,video")) return; if (e.key === "ArrowRight") vai(1); if (e.key === "ArrowLeft") vai(-1); });
     const desenha = () => {
       parar(); const x = lista[i], linha = (t, v) => (v ? h("div", { class: "ac-lin" }, h("span", null, t), h("p", null, v)) : null);
-      const midia = x.vid ? h("video", { src: x.vid, poster: x.img || null, muted: true, loop: true, playsinline: true, controls: !!x.meu, autoplay: !CALMO }) : x.img ? h("img", { src: x.img, alt: `Exemplo de ${x.n}` }) : capa(x);
+      const midia = x.vid ? h("video", { src: x.vid, poster: x.img || null, muted: true, loop: true, playsinline: true, controls: !!x.meu, autoplay: !CALMO }) : seguro(x.h) ? h("div", { class: "ac-palco", style: x.img ? { backgroundImage: `url("${x.img}")` } : {} }, quadro(x, true)) : x.img ? h("img", { src: x.img, alt: `Exemplo de ${x.n}` }) : capa(x);
       if (x.vid) midia.muted = true;
       // Nos packs a folha mostra todas as amostras: fica junto do clipe.
       const folha = x.vid && x.img && x.vr ? h("img", { class: "ac-folha", src: x.img, alt: "Amostras do pack" }) : null;
@@ -119,7 +129,7 @@ export default async function acervo(ctx) {
       const bFav = h("button", { type: "button", class: "btn btn-ghost", "aria-pressed": fav.includes(x.id), onclick: () => { fav = fav.includes(x.id) ? fav.filter((f) => f !== x.id) : [...fav, x.id]; guarda("ac-fav", fav); desenha(); } }, fav.includes(x.id) ? "★ Favorito" : "☆ Favoritar");
       d.replaceChildren(fechaBt(d), h("div", { class: "ac-dm" }, midia, folha),
         h("div", { class: "ac-di" },
-          h("div", { class: "mono small muted" }, [nomeCat(x.c), x.g].filter(Boolean).join(" · ")),
+          h("div", { class: "mono small muted" }, [...new Set([nomeCat(x.c), x.g, x.c2 && nomeCat(x.c2)])].filter(Boolean).join(" · ")),
           h("h2", null, x.n), x.k && x.k !== x.n ? h("div", { class: "mono small muted" }, x.k) : null, h("p", { class: "ac-dd" }, x.d),
           linha("Quando usar", x.q), linha("Situação", x.st === "Premiere" ? "Arquivos editáveis para o Premiere" : x.st),
           x.sons?.length ? h("div", { class: "ac-lin" }, h("span", null, "Ouvir"), h("div", { class: "ac-sons" }, ...x.sons.map(botaoSom))) : null,
@@ -219,14 +229,14 @@ export default async function acervo(ctx) {
     parar(); obs?.disconnect(); const q = plano(busca).split(/\s+/).filter(Boolean);
     if (!q.length && !cat) return corpo.replaceChildren(inicio());
     const c = cats.find((k) => k.id === cat), dentro = cat === "favoritos" ? itens.filter((x) => fav.includes(x.id)) : c ? c.l : itens;
-    let l = dentro.filter((x) => q.every((t) => x.busca.includes(t))); const gs = c ? [...new Set(c.l.map((x) => x.g).filter(Boolean))] : [];
-    if (grupo) l = l.filter((x) => x.g === grupo);
+    let l = dentro.filter((x) => q.every((t) => x.busca.includes(t))); const gr = (x) => (c && x.c2 === c.id ? x.g2 : x.g), gs = c ? [...new Set(c.l.map(gr).filter(Boolean))] : [];
+    if (grupo) l = l.filter((x) => gr(x) === grupo);
     const chip = (v, t, n) => h("button", { type: "button", class: "chip" + (grupo === v ? " on" : ""), "aria-pressed": grupo === v, onclick: () => { grupo = v; mostra = LOTE; desenha(); } }, t, h("sup", null, n));
     const semMac = !priv && c && ["sons", "referencias", "personagens", "transicoes", "titulos", "efeitos", "graficos", "motion"].includes(c.id);
-    corpo.replaceChildren(h("div", { class: "stack" },
+    corpo.replaceChildren(h("div", { class: "stack" + (c?.id === "aivl" ? " ac-altos" : "") },
       h("div", { class: "ac-top" }, h("button", { type: "button", class: "btn btn-ghost btn-sm", onclick: () => { if (cat) irCat(""); else { busca = ""; campoBusca.value = ""; desenha(); } } }, "← Todas"), h("h2", null, c ? c.n : cat === "favoritos" ? "Favoritos" : "Resultados"), h("span", { class: "mono muted small" }, l.length)),
       c ? h("p", { class: "muted" }, c.d) : null, semMac ? avisoMac() : null,
-      gs.length > 1 ? h("div", { class: "ac-chips ac-gs" }, chip("", "Tudo", dentro.length), ...gs.map((g) => chip(g, g, c.l.filter((x) => x.g === g).length))) : null, grade(l)));
+      gs.length > 1 ? h("div", { class: "ac-chips ac-gs" }, chip("", "Tudo", dentro.length), ...gs.map((g) => chip(g, g, c.l.filter((x) => gr(x) === g).length))) : null, grade(l)));
   }
   const avisoMac = () => h("p", { class: "ac-aviso", role: "note" }, "Sons, packs comprados, referências e fichas ficam só no seu Mac. Para ver aqui, abra o painel no Mac pela porta 8090 ou entre uma vez pelo link do túnel, como na AprovaçõeS_.");
 

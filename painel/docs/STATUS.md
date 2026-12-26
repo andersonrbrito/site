@@ -98,3 +98,8 @@
 - NÃO testado com login real nem pelo túnel do Mac fora de casa.
 - Publicado em 2026-12-22. Migration 0045 aplicada no banco real em 2026-12-22; Adicionar e Arquivar testados no painel publicado.
 - Atualizar o catálogo: `python3 tools/acervo_sync.py` (com o PEN e o ANDY conectados).
+
+## AcervO_: AI Video Library · 2026-12-26 (falta publicar)
+- 498 itens de https://aaryan6.github.io/ai-video-library entraram no `publico.json` pela função `aivl()` de `tools/acervo_sync.py`; nomes e textos em `tools/acervo_aivl.py`.
+- Cada item aparece na categoria do seu tipo e na coleção `aivl` (campos `c2` e `g2`). Campo `h` = prévia ao vivo em iframe isolado (`sandbox="allow-scripts"`), carregada do site do autor.
+- Arquivos completos em `/Volumes/ANDY 1TB/BANCO DE MIDIA/AI-VIDEO-LIBRARY`. Nenhuma das skills foi instalada.
