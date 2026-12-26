@@ -155,9 +155,10 @@ def aivl():
     for x in S["music"]:
         por("sons", x, "Trilhas AI Video Library", "Trilhas", "trilha " + A.MUS_G[x["category"]], usa(x) + ".", f"Trilha sem voz feita com IA, {int(x['dur'] // 60)}min{int(x['dur'] % 60):02d}s.", s=[dict(n=texto(x)[0], f=web + x["path"])])
     for x in D["skills"]:
-        n, d = texto(x); pasta = AIVS / x["folder"]
+        n, d = texto(x); pasta = Path.home() / ".claude/skills" / x["folder"]; ok = (pasta / "SKILL.md").exists(); pasta = pasta if ok else AIVS / x["folder"]
+        st = {"omni-flow": "falta seu login", "gemini-tts": "falta a chave"}.get(x["folder"], "instalado") if ok else "instalar"
         if not (pasta / "SKILL.md").exists(): falhas.append("skill não baixada: " + x["folder"])
-        L.append(item("skills", "aivl-" + x["slug"], n, d, "AI Video Library", "", f'Siga a skill em "{pasta}/SKILL.md".', pasta, x["url"], mini(x.get("poster"), x["id"]), st="instalar", ex=x["try"], k=x["title"], r="Precisa de: " + x["needs"], c2="aivl", g2="Skills"))
+        L.append(item("skills", "aivl-" + x["slug"], n, d, "AI Video Library", "", f"Use a skill {x['folder']}." if ok else f'Siga a skill em "{pasta}/SKILL.md".', pasta, x["url"], mini(x.get("poster"), x["id"]), st=st, ex=x["try"], k=x["title"], r="Precisa de: " + x["needs"], c2="aivl", g2="Skills"))
     L.append(item("skills", "aivl-biblioteca", "AI Video Library", "Skill que procura e copia qualquer peça da biblioteca: letreiros, animações, estilos, fundos, recortes, sons e trilhas. Traz dicas de design para vídeo vertical.", "AI Video Library", "montar um vídeo com várias peças da biblioteca", f'Siga "{AIVL}/skill/SKILL.md" e "{AIVL}/skill/DESIGN-TIPS.md" para escolher e copiar as peças.', AIVL / "skill", web, mini(S["themes"][0]["poster"] if S["themes"][0].get("poster") else S["themes"][0]["previews"][0], "biblioteca"), k="ai-video-library", c2="aivl", g2="Skills"))
     esp = sum(map(len, S.values())) + len(D["skills"]) + 1
     if len(L) != esp: falhas.append(f"AI Video Library: {len(L)} itens, esperado {esp}")
