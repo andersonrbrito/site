@@ -19,6 +19,14 @@
     .vfeature.hz { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
     @media (max-width: 640px) { .vfeature.hz { grid-template-columns: 1fr; } .vfeature.hz .vbox { max-width: none; } }
   </style>
+<style>
+.ad{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:24px;align-items:center;padding:16px}
+.ad .vbox{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden;border-radius:14px}
+.ad video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ad-t b{display:block;margin-bottom:10px}
+.ad-t ul{margin:0;padding-left:18px;line-height:1.8}
+@media(max-width:640px){.ad{grid-template-columns:1fr;gap:16px}.ad .vbox{width:100%;max-width:300px;margin:0 auto}}
+</style>
 </head>
 <body>
   <canvas id="bgRain" class="bg-rain" aria-hidden="true"></canvas>
@@ -123,74 +131,44 @@
           <div class="card p-hero">
             <div>
               <div class="eyebrow"><span class="dot"></span>Portfólio · vídeo com IA</div>
-              <h1>Personagens, clones e clipes<br><em>feitos com IA.</em></h1>
-              <p>Alguns trabalhos meus: séries 100% IA com gancho viral, personagens consistentes, clipe musical e narrativa emocional. Toque no vídeo para assistir com som.</p>
+              <h1>Vídeos<br><em>feitos com IA.</em></h1>
+              <p>Alguns trabalhos meus: virais, criativos para anúncio e vídeos conceituais. Toque no vídeo para assistir com som.</p>
             </div>
           </div>
         </section>
 
-        <section id="trabalhos">
-          <div class="sec-h"><h2>Personagens e clipes</h2></div>
+        <section id="antes-depois">
+          <div class="sec-h"><h2>Antes e depois</h2><small>Bruto x editado</small></div>
+          <div class="card ad">
+            <div class="vbox"><video src="/portfolio-v/antes-depois.mp4" poster="/portfolio-v/antes-depois.jpg" controls playsinline preload="none" aria-label="Comparação do vídeo bruto com o vídeo editado"></video></div>
+            <div class="ad-t"><b>O que entrou na edição</b><ul><li>Correção de cor</li><li>Zoom e close na fala</li><li>Palavras-chave na tela</li><li>Gráficos e ícones animados</li><li>Telas de celular em motion</li></ul></div>
+          </div>
+        </section>
+
+        <section id="virais-ia">
+          <div class="sec-h"><h2>Vídeos de IA virais</h2></div>
           <div class="vgrid">
-            <div class="card vcard">
-              <div class="vbox"><video src="v/kingpanda1.mp4" poster="v/kingpanda1.jpg" controls playsinline preload="metadata"></video></div>
-              <div class="vcap"><b>King Panda</b><span>100% IA, com gancho viral nos primeiros segundos.</span></div>
-            </div>
-            <div class="card vcard">
-              <div class="vbox"><video src="v/kingpanda2.mp4" poster="v/kingpanda2.jpg" controls playsinline preload="metadata"></video></div>
-              <div class="vcap"><b>King Panda</b><span>Personagem consistente em série de episódios.</span></div>
-            </div>
-            <div class="card vcard">
-              <div class="vbox"><video src="v/andrack.mp4" poster="v/andrack.jpg" controls playsinline preload="metadata"></video></div>
-              <div class="vcap"><b>Andrack</b><span>Personagem com IA no formato comentário.</span><a href="https://www.instagram.com/p/DZxKKF1x5uV/" target="_blank" rel="noopener">Ver no Instagram →</a></div>
-            </div>
-            <div class="card vcard">
-              <div class="vbox"><video src="v/kairos.mp4" poster="v/kairos.jpg" controls playsinline preload="metadata"></video></div>
-              <div class="vcap"><b>Kairos · cantor</b><span>Clipe musical feito com IA.</span><a href="https://www.instagram.com/p/DZ55WLMPsNs/" target="_blank" rel="noopener">Ver no Instagram →</a></div>
-            </div>
+            <div class="card vcard"><div class="vbox"><iframe src="https://www.instagram.com/p/DaBZyQIDItB/embed" title="Cazé TV · Pausa pra hidratação" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><div class="vcap"><b>Cazé TV · Pausa pra hidratação</b><p>Collab com a Cazé TV.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/portfolio-v/tnt-memes.mp4" poster="/portfolio-v/tnt-memes.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>TNT Sports · Festa dos memes</b><p>Memes do futebol brasileiro.</p></div></div>
+            <div class="card vcard"><div class="vbox"><iframe src="https://www.instagram.com/p/DdZIfhtBsfu/embed" title="Cavadin_IA · Doti" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><div class="vcap"><b>Cavadin_IA · Doti</b><p>Personagem de IA.</p></div></div>
           </div>
         </section>
 
-        <section id="animacao">
-          <div class="sec-h"><h2>Animação</h2></div>
+        <section id="criativos-ads">
+          <div class="sec-h"><h2>Criativos para anúncios</h2></div>
           <div class="vgrid">
-            <div class="card vcard">
-              <div class="vbox"><video src="v/fi-avo.mp4" poster="v/fi-avo.jpg" controls playsinline preload="metadata"></video></div>
-              <div class="vcap"><b>Fato Indigesto</b><span>"Seu avô já foi milionário": cenário ilustrado e personagens animados.</span></div>
-            </div>
-            <div class="card vcard">
-              <div class="vbox"><video src="v/fi-nvidia.mp4" poster="v/fi-nvidia.jpg" controls playsinline preload="metadata"></video></div>
-              <div class="vcap"><b>Fato Indigesto</b><span>O dono da NVIDIA, em caricatura animada.</span></div>
-            </div>
+            <div class="card vcard"><div class="vbox"><video src="/dr/videos/viva-franks1.mp4" poster="/portfolio-v/viva-franks1.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Viva America</b><p>Criativo de anúncio.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/dr/videos/viva-franks2.mp4" poster="/portfolio-v/viva-franks2.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Viva America</b><p>Criativo de anúncio.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/dr/videos/viva-ia.mp4" poster="/portfolio-v/viva-ia.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>Viva America</b><p>Criativo de anúncio com IA.</p></div></div>
           </div>
         </section>
 
-        <section id="fotorrealista">
-          <div class="sec-h"><h2>Pessoa falando e fotorrealista</h2></div>
+        <section id="conceituais">
+          <div class="sec-h"><h2>Conceituais</h2></div>
           <div class="vgrid">
-            <div class="card vcard">
-              <div class="vbox"><video src="v/bomba.mp4" poster="v/bomba.jpg" controls playsinline preload="metadata"></video></div>
-              <div class="vcap"><b>Bomba atômica</b><span>Curta cinematográfico 100% IA, fotorrealista.</span></div>
-            </div>
-            <div class="card vcard">
-              <div class="vbox"><video src="v/viva-ad.mp4" poster="v/viva-ad.jpg" controls playsinline preload="metadata"></video></div>
-              <div class="vcap"><b>Viva America</b><span>Pessoa falando, com edição, legenda e motion.</span></div>
-            </div>
-            <div class="card vcard">
-              <div class="vbox"><video src="v/viva-film.mp4" poster="v/viva-film.jpg" controls playsinline preload="metadata"></video></div>
-              <div class="vcap"><b>Viva America</b><span>Filme com cenas fotorrealistas.</span></div>
-            </div>
-          </div>
-        </section>
-
-        <section id="narrativa">
-          <div class="sec-h"><h2>Narrativa emocional</h2></div>
-          <div class="vfeature hz card">
-            <div class="vbox" style="aspect-ratio:4/3"><video src="v/schroeder.mp4" poster="v/schroeder.jpg" controls playsinline preload="metadata"></video></div>
-            <div class="p-text">
-              <h3>Eduardo Schroeder · "Cheirin bão"</h3>
-              <p>Vídeo sentimental com IA: uma história contada com emoção, que prende do começo ao fim.</p>
-            </div>
+            <div class="card vcard"><div class="vbox"><video src="/portfolio-v/taca-derretida.mp4" poster="/portfolio-v/taca-derretida.jpg" controls playsinline preload="none"></video></div><div class="vcap"><b>A taça derretida</b><p>Vídeo conceitual com IA.</p></div></div>
+            <div class="card vcard"><div class="vbox"><iframe src="https://www.youtube.com/embed/ksi7zN5OogU" title="Bomba atômica" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><div class="vcap"><b>Bomba atômica</b><p>Vídeo conceitual com IA.</p></div></div>
+            <div class="card vcard"><div class="vbox"><iframe src="https://www.instagram.com/reel/Da1VNQvJPto/embed" title="Conceitual" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><div class="vcap"><b>Conceitual</b><p>Vídeo conceitual com IA.</p></div></div>
           </div>
         </section>
 
@@ -215,8 +193,10 @@
       <div class="tl-ruler" aria-hidden="true"></div>
       <div class="tl-clips">
         <a class="clip" href="#sobre" data-sec="sobre" style="--cc:var(--c-iris)"><span>Home</span></a>
-        <a class="clip" href="#trabalhos" data-sec="trabalhos" style="--cc:var(--c-violet)"><span>Vídeos</span></a>
-        <a class="clip" href="#narrativa" data-sec="narrativa" style="--cc:var(--c-forest)"><span data-s="Narrat.">Narrativa</span></a>
+        <a class="clip" href="#antes-depois" data-sec="antes-depois" style="--cc:var(--c-violet)"><span>Antes e depois</span></a>
+        <a class="clip" href="#virais-ia" data-sec="virais-ia" style="--cc:var(--c-forest)"><span>Virais</span></a>
+        <a class="clip" href="#criativos-ads" data-sec="criativos-ads" style="--cc:var(--c-iris)"><span>Anúncios</span></a>
+        <a class="clip" href="#conceituais" data-sec="conceituais" style="--cc:var(--c-violet)"><span>Conceituais</span></a>
         <a class="clip" href="#contato" data-sec="contato" style="--cc:var(--c-rose)"><span>Contato</span></a>
       </div>
       <i class="tl-ph" id="ph" aria-hidden="true"></i>
