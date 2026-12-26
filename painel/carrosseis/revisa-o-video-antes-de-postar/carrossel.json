@@ -1,0 +1,73 @@
+{
+  "slug": "revisa-o-video-antes-de-postar",
+  "dia": "2026-12-26",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Revisa antes de postar",
+  "legenda": "Terminou a edição e já quer jogar no ar? Espera.\n\nAssiste o vídeo inteiro uma vez, do começo ao fim, sem pausar pra mexer. Confere o áudio (narração nítida, trilha baixa, sem estouro e sem silêncio no meio), olha a legenda (sincronizada, sem erro de digitação e dentro da área segura) e vê os primeiros 3 segundos: o gancho prende ou dá vontade de deslizar? Só então exporta. Uma revisão rápida evita o 'ai, saiu com erro'.\n\nQual erro já te escapou num vídeo postado?\n\nSalva pro próximo corte e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: Adobe e PremiumBeat, sobre checklist de pós-produção.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Video post-production checklist",
+      "url": "https://www.adobe.com/creativecloud/video/hub/guides/video-post-production-checklist.html"
+    },
+    {
+      "titulo": "PremiumBeat - The video editing final draft checklist",
+      "url": "https://www.premiumbeat.com/blog/video-editing-final-draft-checklist"
+    }
+  ],
+  "notas": "Educativo de 26/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT com o rosto do Anderson (sheet), nenhuma desenhada por código. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "Revisa **antes** de postar",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/revisa-o-video-antes-de-postar/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Terminou a edição? **Não exporta ainda.**\n\nAssiste o vídeo inteiro uma vez, do começo ao fim, sem pausar pra mexer.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/revisa-o-video-antes-de-postar/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Confere o **áudio**: narração nítida, trilha baixa, sem estouro e sem buraco de silêncio no meio.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/revisa-o-video-antes-de-postar/03.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Olha a **legenda**: sincronizada com a fala, sem erro de digitação e dentro da área segura.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/revisa-o-video-antes-de-postar/04.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Vê os primeiros **3 segundos** com olhar de quem tá rolando o feed.\n\nO gancho prende ou dá vontade de deslizar?",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/revisa-o-video-antes-de-postar/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Só então **exporta e posta**.\n\nUma revisão evita o 'ai, saiu com erro'.\n\nQual erro já te escapou num vídeo postado?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/revisa-o-video-antes-de-postar/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

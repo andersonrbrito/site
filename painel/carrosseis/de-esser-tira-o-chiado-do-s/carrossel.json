@@ -1,0 +1,73 @@
+{
+  "slug": "de-esser-tira-o-chiado-do-s",
+  "dia": "2026-12-26",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "O 'sss' tá cortando o ouvido",
+  "legenda": "Sabe quando a pessoa fala e o S vem estourando, tipo um chiado agudo? Isso tem nome: sibilância.\n\nO conserto se chama de-esser. É um filtro que abaixa só a faixa aguda do S (uns 5 a 8 kHz) sem mexer no resto da voz. Põe um leve em toda narração e o ouvido agradece. Só não exagera, senão a voz perde o brilho.\n\nQue parte do seu áudio mais te incomoda?\n\nSalva pro próximo corte e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: iZotope e Splice, sobre de-essing e sibilância.",
+  "fontes": [
+    {
+      "titulo": "iZotope - The dos and don'ts of de-essing",
+      "url": "https://izotope.com/en/learn/the-dos-and-donts-of-de-essing.html"
+    },
+    {
+      "titulo": "Splice - What is a de-esser (and how do I use it for vocals)?",
+      "url": "https://splice.com/blog/what-is-a-de-esser/"
+    }
+  ],
+  "notas": "Educativo de 26/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT com o rosto do Anderson (sheet), nenhuma desenhada por código. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "O **'sss'** tá cortando o ouvido",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/de-esser-tira-o-chiado-do-s/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "A pessoa fala e o **S vem estourando**, tipo um chiado agudo que incomoda.\n\nIsso tem nome: sibilância.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/de-esser-tira-o-chiado-do-s/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O conserto se chama **de-esser**.\n\nÉ um filtro que abaixa só a faixa do S, sem mexer no resto da voz.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/de-esser-tira-o-chiado-do-s/03.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Ele age numa faixa aguda, uns **5 a 8 kHz**.\n\nVocê aponta pra lá e diz o quanto baixar.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/de-esser-tira-o-chiado-do-s/04.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Não exagera: de-esser demais deixa a voz **sem brilho**, com cara de abafada.\n\nO certo é quase nem perceber que tá ali.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/de-esser-tira-o-chiado-do-s/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Põe um de-esser **leve** em toda narração e o ouvido agradece.\n\nQue parte do seu áudio mais te incomoda?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/de-esser-tira-o-chiado-do-s/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "efeito-sonoro-que-falta-com-ia",
+  "dia": "2026-12-26",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "O som que não existe no banco",
+  "legenda": "Já procurou o efeito sonoro certo em todo banco de SFX e não achou? Acontece direto.\n\nHoje dá pra descrever o som em texto e a IA gera o arquivo pra você. Chama text-to-SFX. Você escreve algo tipo 'whoosh grave com eco curto' e sai pronto pra linha do tempo. Serve pro detalhe que falta: um impacto, um clique, um ambiente específico da sua cena. Só usa com moderação, SFX é tempero.\n\nQue som você nunca acha pros seus vídeos?\n\nSalva pro próximo corte e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: ElevenLabs, sobre geração de efeitos sonoros por texto.",
+  "fontes": [
+    {
+      "titulo": "ElevenLabs - Sound effects (docs)",
+      "url": "https://elevenlabs.io/docs/capabilities/sound-effects"
+    },
+    {
+      "titulo": "ElevenLabs - Sound effects",
+      "url": "https://elevenlabs.io/sound-effects"
+    }
+  ],
+  "notas": "Educativo de 26/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT com o rosto do Anderson (sheet), nenhuma desenhada por código. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "O som que **não existe** no banco",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/efeito-sonoro-que-falta-com-ia/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Procurou o efeito certo em todo banco de SFX e **não achou**?\n\nAcontece direto.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/efeito-sonoro-que-falta-com-ia/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Dá pra **descrever o som** em texto e a IA gera pra você.\n\nChama text-to-SFX.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/efeito-sonoro-que-falta-com-ia/03.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Escreve algo tipo **'whoosh grave com eco curto'** e sai o arquivo pronto pra jogar na linha do tempo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/efeito-sonoro-que-falta-com-ia/04.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Serve pro **detalhe que falta**: um impacto, um clique, um ambiente específico da sua cena.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/efeito-sonoro-que-falta-com-ia/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Usa com **moderação**: SFX é tempero, não enche o vídeo.\n\nQue som você nunca acha pros seus vídeos?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/efeito-sonoro-que-falta-com-ia/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

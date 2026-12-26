@@ -1,0 +1,73 @@
+{
+  "slug": "restaura-foto-antiga-com-ia",
+  "dia": "2026-12-26",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "A foto antiga volta à vida",
+  "legenda": "Aquela foto da família toda rasgada, desbotada e amarelada guardada na gaveta.\n\nA IA consegue tirar os vincos, recuperar o rosto e deixar nítida de novo. Dá pra colorir também: a foto em sepia ganha cor como se fosse tirada hoje (é uma interpretação da cor, não a original, mas fica linda). Vale pra post de memória, homenagem ou só pra guardar melhor a lembrança. Escaneia no maior tamanho possível antes de subir.\n\nQue foto antiga você restauraria primeiro?\n\nSalva e manda pra quem tem foto de família na gaveta.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: getimg.ai e Let's Enhance, sobre restauração de fotos com IA.",
+  "fontes": [
+    {
+      "titulo": "getimg.ai - How to restore old photos with AI",
+      "url": "https://getimg.ai/blog/how-to-restore-old-photos-with-ai"
+    },
+    {
+      "titulo": "Let's Enhance - AI photo restoration guide",
+      "url": "https://letsenhance.io/blog/all/ai-photo-restoration-guide/"
+    }
+  ],
+  "notas": "Educativo de 26/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT com o rosto do Anderson (sheet), nenhuma desenhada por código. Sem texto queimado nas imagens. A foto na mão passa de sepia danificada (slides 1 a 3) pra colorida restaurada (slides 4 e 5).",
+  "slides": [
+    {
+      "texto": "A foto antiga **volta à vida**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restaura-foto-antiga-com-ia/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Aquela foto da família toda **rasgada**, desbotada e amarelada, guardada na gaveta.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restaura-foto-antiga-com-ia/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A IA consegue tirar os vincos, recuperar o rosto e deixar **nítida** de novo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restaura-foto-antiga-com-ia/03.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Dá pra **colorir** também: a foto em sepia ganha cor como se fosse tirada hoje.\n\n(É uma interpretação da cor, não a original, mas emociona.)",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restaura-foto-antiga-com-ia/04.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Vale pra post de memória, **homenagem** ou só pra guardar melhor a lembrança.\n\nEscaneia no maior tamanho possível antes de subir.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restaura-foto-antiga-com-ia/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Testa com uma foto da sua família e se **emociona**.\n\nQue foto antiga você restauraria primeiro?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restaura-foto-antiga-com-ia/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
