@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0C0E">
+  <title>AI video editing | Anderson Brito</title>
+  <meta name="description" content="Short form demos, tutorials and 3D explainers made with AI by Anderson Brito.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andersonbrito.com/ai-editing/">
+  <meta property="og:title" content="AI video editing | Anderson Brito">
+  <meta property="og:description" content="Short form demos, tutorials and 3D explainers made with AI by Anderson Brito.">
+  <meta property="og:image" content="https://andersonbrito.com/assets/cine/avatar.jpg">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/ab.css?v=20261218a">
+  <link rel="stylesheet" href="/assets/port.css?v=20261110b">
+  <style>
+    .main section > :not(.sec-h) + :not(.sec-cta) { margin-top: 12px; }
+    .main .vgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @media (max-width: 760px) { .main .vgrid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <canvas id="bgRain" class="bg-rain" aria-hidden="true"></canvas>
+
+  <div class="wrap">
+    <header class="banner">
+      <img src="/assets/cine/mitty-banner.jpg" alt="" fetchpriority="high">
+      <canvas id="rain" aria-hidden="true"></canvas>
+    </header>
+
+    <div class="layout">
+
+      <!-- Left column in English -->
+      <aside class="side">
+        <section id="sobre" aria-label="About">
+          <div class="avatar"><img src="/assets/cine/avatar.jpg" alt="Anderson Brito"></div>
+          <h1 class="name">Anderson Brito</h1>
+          <div class="role">
+            <span class="tag"><i style="background:var(--c-iris)"></i>Video editor</span>
+            <span class="tag"><i style="background:var(--matrix)"></i>AI content creator</span>
+          </div>
+          <div class="bio">
+            <p>Short form video editor working with AI every day.</p>
+            <p>100M+ views on viral content.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-pr span2" href="mailto:contato@andersonbrito.com">Email me</a>
+            <a class="btn btn-ghost" href="/portfolio?lang=en">Portfolio</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/andersonbrito.mp4" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </section>
+
+        <div class="card card-pad m-contato">
+          <div class="eyebrow"><span class="dot" style="background:#25D366"></span>Contact</div>
+          <div class="list">
+            <a class="row" href="https://wa.me/5511992392104" target="_blank" rel="noopener">
+              <span class="ico" style="background:#25D366"><svg><use href="/assets/icons.svg#i-wa"/></svg></span>
+              <span class="row-t"><b>WhatsApp</b><span>+55 11 99239-2104</span></span>
+              <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+            </a>
+            <a class="row" href="mailto:contato@andersonbrito.com">
+              <span class="ico" style="background:var(--c-iris)"><svg><use href="/assets/icons.svg#i-mail"/></svg></span>
+              <span class="row-t"><b>Email</b><span>contato@andersonbrito.com</span></span>
+              <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card m-redes">
+          <div class="scene" style="aspect-ratio: 21/8"><img src="/assets/cine/truman.jpg" alt="" loading="lazy"></div>
+          <div class="card-pad" style="padding-top:12px">
+            <div class="eyebrow"><span class="dot" style="background:var(--c-rose)"></span>Social</div>
+            <div class="list">
+              <a class="row" href="https://www.instagram.com/andersonbrito.mp4" target="_blank" rel="noopener">
+                <span class="ico" style="background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)"><svg><use href="/assets/icons.svg#i-ig"/></svg></span>
+                <span class="row-t"><b>Instagram</b><span>@andersonbrito.mp4</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+              <a class="row" href="https://www.tiktok.com/@andersonbrito.mp4" target="_blank" rel="noopener">
+                <span class="ico" style="background:#111;border:1px solid var(--line-2)"><svg><use href="/assets/icons.svg#i-tt"/></svg></span>
+                <span class="row-t"><b>TikTok</b><span>@andersonbrito.mp4</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+              <a class="row" href="https://www.youtube.com/@andersonbrito.mp4" target="_blank" rel="noopener">
+                <span class="ico" style="background:#FF0033"><svg><use href="/assets/icons.svg#i-yt"/></svg></span>
+                <span class="row-t"><b>YouTube</b><span>@andersonbrito.mp4</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+              <a class="row" href="https://www.linkedin.com/in/andbrito/" target="_blank" rel="noopener">
+                <span class="ico" style="background:#0A66C2"><svg><use href="/assets/icons.svg#i-in"/></svg></span>
+                <span class="row-t"><b>LinkedIn</b><span>/in/andbrito</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a class="card m-port" href="/portfolio?lang=en" id="portfolio">
+          <div class="scene"><img src="/assets/cine/mitty-portfolio.jpg" alt="Anderson Brito" loading="lazy"></div>
+          <div class="card-pad">
+            <div class="eyebrow"><span class="dot" style="background:var(--c-forest)"></span>Portfolio</div>
+            <h3>Full portfolio</h3>
+            <p class="sub">Ads, events, corporate, motion and AI.</p>
+          </div>
+        </a>
+      </aside>
+
+      <!-- Portfolio content -->
+      <main class="main">
+
+        <section id="inicio" class="m-first">
+          <div class="card p-hero">
+            <div>
+              <div class="eyebrow"><span class="dot"></span>AI video editing</div>
+              <h1>Short form demos and tutorials</h1>
+              <p>I turn tools and complex ideas into short videos that are easy to follow. I direct the idea, script and style, and I build the animation in code with Claude.</p>
+              <div class="btns">
+                <a class="btn btn-pr" href="mailto:contato@andersonbrito.com">Email me</a>
+                <a class="btn btn-ghost" href="/portfolio?lang=en">Full portfolio</a>
+              </div>
+            </div>
+            <div class="p-photo"><img src="/assets/anderson-2026.jpg" alt="Anderson Brito"></div>
+          </div>
+        </section>
+
+        <section id="edits">
+          <div class="sec-h"><h2>3 edits</h2><small>Voice over in Portuguese</small></div>
+          <div class="vgrid">
+            <div class="card vcard"><div class="vbox"><video src="/ai-editing/videos/product-demo.mp4" poster="/ai-editing/videos/product-demo.jpg" controls playsinline preload="none" aria-label="Product demo"></video></div><div class="vcap"><b>Product demo</b><p>Claude Code edits a raw video: it cuts the silences, builds the timeline, and I approve the result.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/ai-editing/videos/layers-3d.mp4" poster="/ai-editing/videos/layers-3d.jpg" controls playsinline preload="none" aria-label="Complex idea made simple"></video></div><div class="vcap"><b>Complex idea made simple</b><p>A video opens in 3D into its 5 layers: image, color, motion, captions and sound.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/ai-editing/videos/adjustment-layer.mp4" poster="/ai-editing/videos/adjustment-layer.jpg" controls playsinline preload="none" aria-label="Editing tutorial"></video></div><div class="vcap"><b>Editing tutorial</b><p>One adjustment layer instead of fixing the color of 40 clips one by one. Made with AI images.</p></div></div>
+          </div>
+        </section>
+
+        <section id="more">
+          <div class="sec-h"><h2>More AI work</h2></div>
+          <div class="vgrid">
+            <div class="card vcard"><div class="vbox"><video src="/ai-editing/videos/city-3d.mp4" poster="/ai-editing/videos/city-3d.jpg" controls playsinline preload="none" aria-label="3D scene in code"></video></div><div class="vcap"><b>3D scene in code</b><p>10 free tools for editing video with Claude, shown as neon signs in a 3D city.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/ai-editing/videos/ten-styles.mp4" poster="/ai-editing/videos/ten-styles.jpg" controls playsinline preload="none" aria-label="10 animation styles"></video></div><div class="vcap"><b>10 animation styles</b><p>The same scene in 10 different looks, all made with Claude.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/assets/tutorial-capcut/exemplo.mp4" poster="/ai-editing/videos/chatgpt-capcut.jpg" controls playsinline preload="none" aria-label="CapCut project built by AI"></video></div><div class="vcap"><b>CapCut project built by AI</b><p>A short film about editing, assembled in CapCut by ChatGPT.</p></div></div>
+          </div>
+        </section>
+
+        <section id="tools">
+          <div class="sec-h"><h2>Tools</h2></div>
+          <div class="card card-pad">
+            <p><b>AI:</b> Claude, Kling, Veo, Seedance, Nano Banana and ElevenLabs.</p>
+            <p style="margin-top:8px"><b>Editing:</b> Premiere, CapCut and DaVinci Resolve.</p>
+          </div>
+        </section>
+
+        <section id="contato">
+          <div class="card p-cta">
+            <div><b>Need videos like these?</b><span>I work remotely from Brazil and can start right away.</span></div>
+            <div class="btns"><a class="btn btn-pr" href="mailto:contato@andersonbrito.com">Email me</a></div>
+          </div>
+        </section>
+
+        <footer class="m-foot">
+          <span>© 2026 Anderson Brito</span>
+          <span><a href="/portfolio?lang=en">Portfolio</a></span>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <nav class="tl" aria-label="Page timeline">
+    <div class="tl-tc"><b id="tc">00:00:00;00</b><span>Portfolio</span></div>
+    <div class="tl-track">
+      <div class="tl-ruler" aria-hidden="true"></div>
+      <div class="tl-clips">
+        <a class="clip" href="#sobre" data-sec="sobre" style="--cc:var(--c-iris)"><span>Home</span></a>
+        <a class="clip" href="#edits" data-sec="edits" style="--cc:var(--c-forest)"><span>3 edits</span></a>
+        <a class="clip" href="#more" data-sec="more" style="--cc:var(--c-mango)"><span>More AI</span></a>
+        <a class="clip" href="#contato" data-sec="contato" style="--cc:var(--c-rose)"><span>Contact</span></a>
+      </div>
+      <i class="tl-ph" id="ph" aria-hidden="true"></i>
+    </div>
+    <a class="tl-wa" href="https://wa.me/5511992392104" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="/assets/icons.svg#i-wa"/></svg></a>
+  </nav>
+
+  <script>document.addEventListener('ab:lang', () => { document.documentElement.lang = 'en'; });</script>
+  <script src="/assets/ab.js?v=20261226a" defer></script>
+</body>
+</html>
