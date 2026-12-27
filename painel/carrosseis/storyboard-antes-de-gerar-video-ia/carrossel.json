@@ -1,0 +1,49 @@
+{
+  "slug": "storyboard-antes-de-gerar-video-ia",
+  "dia": "2026-12-27",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Rabisca antes de gerar",
+  "legenda": "Gerar vídeo de IA na tentativa e erro queima crédito e paciência: 10 gerações pra achar 1 que presta.\n\nO que mudou pra mim foi rabiscar a cena no papel antes de gerar: enquadramento, o que entra e o que sai de quadro. O storyboard vira a minha lista de prompts, cada quadro é uma geração pensada e não um chute. E tem o bônus: você vê se a história fecha antes de gastar 1 crédito, porque buraco de roteiro aparece no rascunho, não no render caro.\n\nVocê planeja a cena ou vai gerando até sair?\n\nSalva pro próximo vídeo e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: StudioBinder e Videomaker, sobre storyboard e shot list na pré-produção.",
+  "fontes": [
+    {
+      "titulo": "StudioBinder - Shot list vs storyboard",
+      "url": "https://www.studiobinder.com/blog/shot-list-vs-storyboard/"
+    },
+    {
+      "titulo": "Videomaker - The Perfect Plan: Storyboard and Shot List",
+      "url": "https://www.videomaker.com/article/14584"
+    }
+  ],
+  "notas": "Educativo de 27/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), óculos mantidos, uma cena por lâmina, nenhuma desenhada por código. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "Rabisca **antes de gerar**",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/storyboard-antes-de-gerar-video-ia/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Gerar vídeo de IA **na tentativa e erro** queima crédito e paciência.\n\n10 gerações pra achar 1 que presta.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/storyboard-antes-de-gerar-video-ia/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Antes de gerar, **desenha a cena** no papel.\n\nEnquadramento, o que entra e o que sai de quadro.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/storyboard-antes-de-gerar-video-ia/03.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "O storyboard vira a sua **lista de prompts**.\n\nCada quadro é uma geração pensada, não um chute.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/storyboard-antes-de-gerar-video-ia/04.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Bônus: você vê se a **história fecha** antes de gastar 1 crédito.\n\nBuraco de roteiro aparece no rascunho, não no render caro.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/storyboard-antes-de-gerar-video-ia/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Parei de gerar no escuro: **primeiro o desenho, depois a máquina**.\n\nVocê planeja a cena ou vai gerando até sair?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/storyboard-antes-de-gerar-video-ia/06.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

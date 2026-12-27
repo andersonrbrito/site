@@ -1,0 +1,49 @@
+{
+  "slug": "a-capa-decide-o-clique",
+  "dia": "2026-12-27",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Ninguém clicou? Olha a capa",
+  "legenda": "Vídeo bom com capa fraca ninguém abre. A capa é a porta: decide o clique antes de qualquer corte.\n\nPor anos eu deixava a capa pro final, feita no susto. Hoje começo por ela. O que funciona pra mim: rosto com expressão clara e bem iluminado (num estudo de 500 vídeos campeões, a maioria tinha um rosto), alto contraste, 2 ou 3 elementos no máximo. E o teste que quase ninguém faz: olhar a capa no tamanho do celular. Se não lê no polegar, não serve. O YouTube ainda deixa testar duas capas (A/B).\n\nVocê faz a capa antes ou depois de editar?\n\nSalva pro próximo vídeo e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: estudo de thumbnails da vidIQ e as dicas de capa do próprio YouTube.",
+  "fontes": [
+    {
+      "titulo": "vidIQ - YouTube Thumbnail Study",
+      "url": "https://vidiq.com/research/youtube-thumbnail-study/"
+    },
+    {
+      "titulo": "YouTube - Thumbnail & title tips",
+      "url": "https://support.google.com/youtube/answer/12340300"
+    }
+  ],
+  "notas": "Educativo de 27/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), óculos mantidos, uma cena por lâmina, nenhuma desenhada por código. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "Ninguém clicou? Olha a **capa**",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/a-capa-decide-o-clique/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Vídeo bom com **capa fraca** ninguém abre.\n\nA capa é a porta: decide o clique antes de qualquer corte.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/a-capa-decide-o-clique/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Começa pelo **rosto com expressão clara** e bem iluminado.\n\nNum estudo de 500 vídeos campeões, a maioria tinha um rosto.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/a-capa-decide-o-clique/03.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "**Alto contraste** e 2 ou 3 elementos, não mais.\n\nMuita coisa na capa vira borrão quando ela encolhe.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/a-capa-decide-o-clique/04.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "O teste que quase ninguém faz: olha a capa **no tamanho do celular**.\n\nSe não lê no polegar, não serve.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/a-capa-decide-o-clique/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Hoje a capa é a **primeira etapa**, não a última feita no susto.\n\nO YouTube ainda deixa testar duas capas. Você faz a capa antes ou depois de editar?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/a-capa-decide-o-clique/06.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

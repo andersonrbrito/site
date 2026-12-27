@@ -1,0 +1,49 @@
+{
+  "slug": "clone-de-voz-pra-narrar-sem-gravar",
+  "dia": "2026-12-27",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Narrou sem abrir o microfone",
+  "legenda": "Dia de gravar a narração e a voz tá rouca, o quarto com eco ou o vizinho na obra. Já perdi roteiro bom por causa disso.\n\nA saída que uso: clonar a minha própria voz. Grava 1 a 2 minutos da sua voz limpa uma vez só, a ferramenta aprende o timbre e depois é só digitar o texto que ela narra com a sua voz. O pulo do gato é gravar a amostra com a mesma energia que você fala no vídeo, senão a narração sai monótona.\n\nVocê gravaria a sua voz com IA ou prefere o microfone na hora?\n\nSalva pro próximo vídeo e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: documentação do ElevenLabs sobre clonagem de voz instantânea.",
+  "fontes": [
+    {
+      "titulo": "ElevenLabs - Instant Voice Cloning",
+      "url": "https://elevenlabs.io/docs/product-guides/voices/voice-cloning/instant-voice-cloning"
+    },
+    {
+      "titulo": "ElevenLabs - Voice cloning (concepts)",
+      "url": "https://elevenlabs.io/docs/eleven-api/concepts/voice-cloning"
+    }
+  ],
+  "notas": "Educativo de 27/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), óculos mantidos, uma cena por lâmina, nenhuma desenhada por código. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "Narrou **sem abrir o microfone**",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/clone-de-voz-pra-narrar-sem-gravar/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Dia de gravar a narração e a **voz tá rouca**.\n\nOu o quarto com eco, o vizinho na obra. O roteiro bom trava ali.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/clone-de-voz-pra-narrar-sem-gravar/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Grava **1 a 2 minutos** da sua voz limpa, uma vez só.\n\nA IA aprende o seu timbre e guarda.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/clone-de-voz-pra-narrar-sem-gravar/03.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Depois é só **digitar o texto** e ela narra com a sua voz.\n\nAté no dia que você tá sem voz.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/clone-de-voz-pra-narrar-sem-gravar/04.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "O pulo do gato: grava a amostra **do mesmo jeito** que você fala no vídeo.\n\nSe a amostra é monótona, a narração sai monótona.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/clone-de-voz-pra-narrar-sem-gravar/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Uso pra refazer uma frase que saiu errada **sem regravar tudo**.\n\nVocê gravaria a sua voz com IA ou prefere o microfone na hora?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/clone-de-voz-pra-narrar-sem-gravar/06.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
