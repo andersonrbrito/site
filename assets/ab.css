@@ -83,7 +83,7 @@ img, video { display: block; max-width: 100%; }
 /* ── Grade: coluna fixa à esquerda + conteúdo da página ── */
 .layout { display: grid; grid-template-columns: 340px 1fr; gap: 32px; align-items: start; }
 .side { position: relative; margin-top: -54px; display: grid; gap: 14px; z-index: 3; }
-.main { padding-top: 22px; display: grid; gap: 34px; min-width: 0; }
+.main { padding-top: 22px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 34px; min-width: 0; }
 
 /* ── Perfil ───────────────────────────────────────── */
 .avatar { width: 104px; height: 104px; border-radius: 50%; border: 4px solid var(--bg); background: var(--card-solid); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
