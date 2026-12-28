@@ -144,6 +144,8 @@ editar-com-ia|Edição|Seu método completo de editar com IA: corte, legenda, mo
 padrao-qualidade-video|Edição|Lista mínima de qualidade: sincronia por palavra, uma cena por frase, nada parado, áudio completo e revisão do render.|Confere esse vídeo no padrão de qualidade antes de entregar
 video-use|Edição|Edita conversando: transcreve, corta, gera animação por cima e queima legenda.|Tira as pausas e os erros desse vídeo
 capcut-projeto-por-script|Edição|Monta um projeto editável do CapCut a partir de uma lista de imagens, vídeos, textos e áudios.|Monta esse roteiro num projeto do CapCut que eu consiga mexer
+fluxo-de-edicao|Edição|Do Lucas Leite. Entrevista você, analisa suas referências e escreve as skills do seu fluxo de edição em 8 etapas, com uma skill mestra. Não edita vídeo: monta o fluxo.|Monta o meu fluxo de edição de reels
+edicao-por-etapas|Edição|Resumo da aula do Lucas Leite. Rotina de edição em 8 etapas com revisão entre elas, memória em arquivo, /clear entre etapas e esforço alto só nos motions.|Edita esse vídeo por etapas, no método do Lucas Leite
 motion-por-referencia|Motion|Estuda uma referência quadro a quadro, recria a técnica e guarda o estilo para reusar.|Aprende o motion deste vídeo e aplica no meu tema
 lemo-opuscar|Motion|Dirige curtas feitos inteiros em código, com dezenas de estilos prontos.|Faz um vídeo de 30 segundos em xilogravura sobre edição
 legendas-virais|Texto na tela|Lettering para gancho, palavra-chave e chamada. Proibido como legenda da fala.|Põe a palavra GRÁTIS em vermelho com brilho no gancho
