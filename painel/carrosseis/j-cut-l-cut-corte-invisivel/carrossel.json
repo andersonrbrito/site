@@ -1,0 +1,73 @@
+{
+  "slug": "j-cut-l-cut-corte-invisivel",
+  "dia": "2026-12-28",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "O corte que o olho não vê",
+  "legenda": "Corte seco no meio da fala é o que mais entrega vídeo amador. O ouvido percebe o talho antes do olho.\n\nO truque que mudou minha edição é bobo: destravar o áudio do vídeo e deixar o som do próximo plano entrar um pouco antes (J-cut), ou o som do plano atual continuar um pouco depois do corte (L-cut). São 4 a 8 quadros de sobra na ponta da faixa. A imagem passa a fluir e ninguém sabe explicar por quê.\n\nVocê já usava J-cut e L-cut ou cortava tudo no mesmo ponto?\n\nSalva pra testar no próximo corte e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: conceito de split edit (J-cut e L-cut) na Wikipedia e o guia do Adobe Premiere Pro.",
+  "fontes": [
+    {
+      "titulo": "Split edit (J-cut e L-cut) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Split_edit"
+    },
+    {
+      "titulo": "Adobe Premiere Pro - Guia do usuário",
+      "url": "https://helpx.adobe.com/br/premiere-pro/user-guide.html"
+    }
+  ],
+  "notas": "Educativo de 28/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), óculos claros mantidos, uma cena por lâmina, nenhuma desenhada por código. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "O corte que **o olho não vê**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/j-cut-l-cut-corte-invisivel/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Corte seco no meio da fala soa **amador**.\n\nO ouvido percebe o talho antes do olho.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/j-cut-l-cut-corte-invisivel/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O truque dos profissionais: **separa o áudio do vídeo**.\n\nNo seu editor isso é o 'unlink', destravar as faixas.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/j-cut-l-cut-corte-invisivel/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "**J-cut**: o áudio do próximo plano entra ANTES da imagem trocar.\n\nVocê já ouve a próxima cena enquanto ainda vê a atual.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/j-cut-l-cut-corte-invisivel/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "**L-cut**: o áudio do plano atual CONTINUA depois do corte.\n\nÓtimo pra diálogo: corta pra quem escuta sem perder a voz de quem fala.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/j-cut-l-cut-corte-invisivel/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Arrasta a ponta da faixa de áudio uns 4 a 8 quadros além do corte de vídeo. Só isso.\n\nA edição passa a fluir e ninguém sabe por quê.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/j-cut-l-cut-corte-invisivel/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

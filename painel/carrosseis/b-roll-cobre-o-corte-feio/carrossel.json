@@ -1,0 +1,73 @@
+{
+  "slug": "b-roll-cobre-o-corte-feio",
+  "dia": "2026-12-28",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "O pulo feio some com isso",
+  "legenda": "Cortou um 'ééé' no meio da fala e a cabeça deu um pulo na imagem? Isso é jump cut, e entrega o corte na hora.\n\nA solução não é gravar de novo, é cobrir. Põe um b-roll por cima da emenda: a tela que você mostra, sua mão, o produto, um plano do ambiente. Sua voz continua embaixo, a imagem de apoio fica em cima, e o olho não vê o corte. Por isso eu gravo 3 ou 4 planos de apoio antes de editar.\n\nVocê grava b-roll antes ou sempre lembra só na hora de editar?\n\nSalva pra lembrar na próxima gravação e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: conceito de B-roll na Wikipedia e o guia de edição do Adobe Premiere Pro.",
+  "fontes": [
+    {
+      "titulo": "B-roll - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/B-roll"
+    },
+    {
+      "titulo": "Adobe Premiere Pro - Guia do usuário",
+      "url": "https://helpx.adobe.com/br/premiere-pro/user-guide.html"
+    }
+  ],
+  "notas": "Educativo de 28/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), óculos claros mantidos, uma cena por lâmina, nenhuma desenhada por código. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "O pulo feio **some** com isso",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/b-roll-cobre-o-corte-feio/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Cortou um 'ééé' no meio da fala e a cabeça **deu um pulo** na imagem?\n\nIsso é jump cut, e entrega o corte.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/b-roll-cobre-o-corte-feio/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A solução não é gravar de novo. É **cobrir** o pulo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/b-roll-cobre-o-corte-feio/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Põe um **b-roll** por cima da emenda: a tela que você mostra, sua mão, o produto, um plano do ambiente.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/b-roll-cobre-o-corte-feio/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "A sua voz continua embaixo. Em cima, a imagem de apoio.\n\nO olho vê o b-roll, **não vê o corte**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/b-roll-cobre-o-corte-feio/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Grava uns 3 ou 4 planos de apoio ANTES de editar. Você vai agradecer.\n\nB-roll não é enfeite: é o que segura a edição de pé.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/b-roll-cobre-o-corte-feio/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "loudness-14-lufs-audio-na-medida",
+  "dia": "2026-12-28",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Seu vídeo sai baixo demais?",
+  "legenda": "No seu fone tá alto. Posta, e perto dos outros vídeos o seu som some. Não é o seu ouvido: é o volume errado.\n\nAs plataformas nivelam tudo por um alvo de volume, e quem sobe fora do alvo é abaixado (ou soa estourado). A medida certa não é o pico, é o loudness, em LUFS. Eu miro em torno de -14 LUFS integrado pra Reels e YouTube, usando o medidor de loudness do editor, com música e voz juntas, por último. Aí sai no mesmo volume dos grandes.\n\nVocê já media o loudness ou ia no olho (ouvido) mesmo?\n\nSalva pra conferir antes de postar e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: norma de loudness EBU R 128 e o verbete LUFS na Wikipedia.",
+  "fontes": [
+    {
+      "titulo": "LUFS - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LUFS"
+    },
+    {
+      "titulo": "EBU R 128 (loudness) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/EBU_R_128"
+    }
+  ],
+  "notas": "Educativo de 28/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), óculos claros mantidos, uma cena por lâmina, nenhuma desenhada por código. Sem texto queimado nas imagens. -14 LUFS é referência de streaming (Spotify/YouTube).",
+  "slides": [
+    {
+      "texto": "Seu vídeo sai **baixo** demais?",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/loudness-14-lufs-audio-na-medida/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "No seu fone tá alto. Postou, e o som **sumiu** perto dos outros.\n\nNão é o seu ouvido: é o volume errado.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/loudness-14-lufs-audio-na-medida/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "As plataformas **nivelam** tudo por um alvo de volume.\n\nQuem sobe fora do alvo é abaixado (ou soa estourado).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/loudness-14-lufs-audio-na-medida/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A medida certa não é o pico, é o **loudness** (LUFS).\n\nMira em torno de **-14 LUFS** integrado pra Reels e YouTube.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/loudness-14-lufs-audio-na-medida/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Abre o **medidor de loudness** do seu editor (Loudness Radar no Premiere ou no DaVinci).\n\nAjusta o ganho até cravar perto de -14.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/loudness-14-lufs-audio-na-medida/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Faz isso por último, com música e voz juntas.\n\nMesmo volume dos grandes, sem estourar, em qualquer celular.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/loudness-14-lufs-audio-na-medida/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

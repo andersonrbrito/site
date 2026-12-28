@@ -1,0 +1,73 @@
+{
+  "slug": "ultimo-frame-vira-o-comeco-do-proximo",
+  "dia": "2026-12-28",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Vídeo de IA que não corta",
+  "legenda": "Clipe de IA quase sempre dá 4 a 8 segundos. Aí você junta dois e o cenário muda, a luz pula, o personagem vira outro.\n\nO jeito que uso pra fazer cena longa é continuidade: exporto o último frame do clipe gerado e subo esse frame como imagem inicial da próxima geração. Mesma luz, mesmo cenário, mesmo personagem. A cena só continua. Repete de 6 em 6 segundos e emenda tudo na edição: parece um take só.\n\nVocê já tinha testado emendar clipes de IA pelo último frame?\n\nSalva pra usar no próximo vídeo e manda pra quem cria com IA.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: recurso de frame inicial e final dos geradores de vídeo (Runway, Kling) e o verbete text-to-video na Wikipedia.",
+  "fontes": [
+    {
+      "titulo": "Runway - geração de vídeo com keyframes",
+      "url": "https://runwayml.com/"
+    },
+    {
+      "titulo": "Text-to-video model - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Text-to-video_model"
+    }
+  ],
+  "notas": "Educativo de 28/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), óculos claros mantidos, uma cena por lâmina, nenhuma desenhada por código. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "Vídeo de IA que **não corta**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ultimo-frame-vira-o-comeco-do-proximo/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Clipe de IA quase sempre dá **4 a 8 segundos**.\n\nAí você junta dois e o cenário muda, a luz pula, o personagem vira outro.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ultimo-frame-vira-o-comeco-do-proximo/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O segredo é **continuidade**: o fim de um clipe vira o começo do outro.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ultimo-frame-vira-o-comeco-do-proximo/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Exporta o **último frame** do clipe gerado (um print ou o 'extract frame' do editor).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ultimo-frame-vira-o-comeco-do-proximo/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Sobe esse frame como **imagem inicial** da próxima geração.\n\nMesma luz, mesmo cenário, mesmo personagem. A cena só continua.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ultimo-frame-vira-o-comeco-do-proximo/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Repete quantas vezes quiser e emenda tudo na edição.\n\nDe 6 em 6 segundos você monta uma cena longa que parece **um take só**.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/ultimo-frame-vira-o-comeco-do-proximo/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
