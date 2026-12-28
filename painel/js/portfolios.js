@@ -1,6 +1,27 @@
 // Gerado por painel/dev/gen-portfolios.py
 export const PORTFOLIOS = [
  {
+  "path": "portfolio.html",
+  "title": "Portfólio de vídeos com IA e criativos | Anderson Brito, editor de vídeo",
+  "online": true,
+  "linked": false,
+  "updated": "2026-12-28"
+ },
+ {
+  "path": "portfolio-talking-head.html",
+  "title": "Portfólio — Anderson Brito | Editor de Vídeo e Criador de Conteúdo com IA",
+  "online": true,
+  "linked": false,
+  "updated": "2026-12-28"
+ },
+ {
+  "path": "filmes-ia/",
+  "title": "Histórias e humor com IA | Anderson Brito",
+  "online": true,
+  "linked": false,
+  "updated": "2026-12-28"
+ },
+ {
   "path": "lunar/",
   "title": "Anderson Brito para a Lunar Assessoria: editor de vídeo",
   "online": true,
@@ -15,13 +36,6 @@ export const PORTFOLIOS = [
   "updated": "2026-12-26"
  },
  {
-  "path": "portfolio.html",
-  "title": "Portfólio de vídeos com IA e criativos | Anderson Brito, editor de vídeo",
-  "online": true,
-  "linked": false,
-  "updated": "2026-12-26"
- },
- {
   "path": "xablau/",
   "title": "Anderson Brito para o Real Oficial: professor de IA",
   "online": true,
@@ -31,13 +45,6 @@ export const PORTFOLIOS = [
  {
   "path": "videos-ia/",
   "title": "Anderson Brito Portfólio",
-  "online": true,
-  "linked": false,
-  "updated": "2026-12-26"
- },
- {
-  "path": "portfolio-talking-head.html",
-  "title": "Portfólio — Anderson Brito | Editor de Vídeo e Criador de Conteúdo com IA",
   "online": true,
   "linked": false,
   "updated": "2026-12-26"

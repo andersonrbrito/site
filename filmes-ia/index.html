@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0C0E">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Histórias e humor com IA | Anderson Brito</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/ab.css?v=20261218a">
+  <link rel="stylesheet" href="/assets/port.css?v=20261110b">
+  <style>
+    .main section > * + * { margin-top: 12px; }
+    .vcap a { color: var(--matrix); font-size: 13px; margin-top: 2px; }
+    .vfeature.hz { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+    @media (max-width: 640px) { .vfeature.hz { grid-template-columns: 1fr; } .vfeature.hz .vbox { max-width: none; } }
+    .main .vgrid.um { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    .main .vgrid.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+    .main .vgrid.tres .vbox { aspect-ratio: 9/16; }
+    .main .vgrid .vbox video { width: 100%; height: 100%; object-fit: contain; background: #000; }
+    @media (max-width: 760px) { .main .vgrid.tres { grid-template-columns: 1fr; } .tl-clips .clip[data-sec="sobre"], .tl-clips .clip[data-sec="contato"] { display: none; } .tl-clips .clip { padding-left: 4px; padding-right: 4px; justify-content: center; } .tl-clips .clip span { font-size: 9.5px; letter-spacing: -.02em; text-overflow: clip; } }
+  </style>
+</head>
+<body>
+  <canvas id="bgRain" class="bg-rain" aria-hidden="true"></canvas>
+
+  <div class="wrap">
+    <header class="banner">
+      <img src="/assets/cine/mitty-banner.jpg" alt="" fetchpriority="high">
+      <canvas id="rain" aria-hidden="true"></canvas>
+    </header>
+
+    <div class="layout">
+
+      <!-- Coluna da esquerda (igual em todas as páginas) -->
+      <aside class="side">
+        <section id="sobre" aria-label="Sobre">
+          <div class="avatar"><img src="/assets/cine/avatar.jpg" alt="Anderson Brito"></div>
+          <h1 class="name">Anderson Brito</h1>
+          <div class="role">
+            <span class="tag"><i style="background:var(--c-iris)"></i>Editor de vídeo</span>
+            <span class="tag"><i style="background:var(--matrix)"></i>Criador de conteúdo IA</span>
+          </div>
+          <div class="bio">
+            <p>Criador de conteúdo digital</p>
+            <p><b>Agente da Skynet</b> | Especialista em conteúdo viral: +100 milhões de views nos últimos 6 meses.</p>
+          </div>
+          <div class="actions">
+            <button class="btn btn-pr span2" type="button" data-open-form>Fazer pedido</button>
+            <a class="btn btn-ghost" href="/bio/">Saber mais</a>
+            <a class="btn btn-ghost" href="/links/">Links</a>
+          </div>
+        </section>
+
+        <div class="card card-pad m-contato">
+          <div class="eyebrow"><span class="dot" style="background:#25D366"></span>Contato</div>
+          <div class="list">
+            <a class="row" href="https://wa.me/5511992392104?text=Oi%20Anderson%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto" target="_blank" rel="noopener">
+              <span class="ico" style="background:#25D366"><svg><use href="/assets/icons.svg#i-wa"/></svg></span>
+              <span class="row-t"><b>WhatsApp</b><span>(11) 99239-2104</span></span>
+              <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+            </a>
+            <a class="row" href="mailto:contato@andersonbrito.com">
+              <span class="ico" style="background:var(--c-iris)"><svg><use href="/assets/icons.svg#i-mail"/></svg></span>
+              <span class="row-t"><b>E-mail</b><span>contato@andersonbrito.com</span></span>
+              <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card m-redes">
+          <div class="scene" style="aspect-ratio: 21/8"><img src="/assets/cine/truman.jpg" alt="" loading="lazy"></div>
+          <div class="card-pad" style="padding-top:12px">
+            <div class="eyebrow"><span class="dot" style="background:var(--c-rose)"></span>O que eu tenho feito</div>
+            <div class="list">
+              <a class="row" href="https://www.instagram.com/andersonbrito.mp4" target="_blank" rel="noopener">
+                <span class="ico" style="background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)"><svg><use href="/assets/icons.svg#i-ig"/></svg></span>
+                <span class="row-t"><b>Instagram</b><span>10 mil seguidores · 1,5 mi de views/mês</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+              <a class="row" href="https://www.tiktok.com/@andersonbrito.mp4" target="_blank" rel="noopener">
+                <span class="ico" style="background:#111;border:1px solid var(--line-2)"><svg><use href="/assets/icons.svg#i-tt"/></svg></span>
+                <span class="row-t"><b>TikTok</b><span>@andersonbrito.mp4</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+              <a class="row" href="https://www.youtube.com/@andersonbrito.mp4" target="_blank" rel="noopener">
+                <span class="ico" style="background:#FF0033"><svg><use href="/assets/icons.svg#i-yt"/></svg></span>
+                <span class="row-t"><b>YouTube</b><span>@andersonbrito.mp4</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+              <a class="row" href="https://www.linkedin.com/in/andbrito/" target="_blank" rel="noopener">
+                <span class="ico" style="background:#0A66C2"><svg><use href="/assets/icons.svg#i-in"/></svg></span>
+                <span class="row-t"><b>LinkedIn</b><span>/in/andbrito</span></span>
+                <svg class="chev"><use href="/assets/icons.svg#i-chev"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a class="card m-port" href="/portfolio" id="portfolio">
+          <div class="scene"><img src="/assets/cine/mitty-portfolio.jpg" alt="Anderson Brito" loading="lazy"></div>
+          <div class="card-pad">
+            <div class="eyebrow"><span class="dot" style="background:var(--c-forest)"></span>Portfólio</div>
+            <h3>Portfólio</h3>
+            <p class="sub">Criativos, eventos, institucional, motion e IA. CV em PT e EN.</p>
+          </div>
+        </a>
+      </aside>
+
+      <!-- Conteúdo do portfólio -->
+      <main class="main">
+
+        <nav class="topnav m-first" aria-label="Menu do site">
+          <a href="/">Home</a>
+          <a href="/bio/">Bio</a>
+          <a href="/portfolio">Portfólio</a>
+          <a href="/#produtos">Produtos</a>
+          <a href="/ia.html">Guias</a>
+          <a href="/links/">Links</a>
+        </nav>
+
+        <section id="inicio" class="m-first">
+          <div class="card p-hero">
+            <div>
+              <div class="eyebrow"><span class="dot"></span>Portfólio · vídeo com IA</div>
+              <h1>Histórias<br><em>e humor com IA.</em></h1>
+              <p>Histórias, conceituais, anúncios e humor. Toque no vídeo para assistir com som.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="historias">
+          <div class="sec-h"><h2>Pequenas histórias</h2></div>
+          <div class="vgrid um">
+            <div class="card vcard"><div class="vbox" style="aspect-ratio:4/3"><video src="/filmes-ia/videos/eduardo-schroeder.mp4" poster="/filmes-ia/videos/eduardo-schroeder.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="Eduardo Schroeder · Cheirin Bão"></video></div><div class="vcap"><b>Eduardo Schroeder · Cheirin Bão</b><p>O fundador encontra a versão jovem de si mesmo. Voz clonada e cenas geradas por IA.</p></div></div>
+            <div class="card vcard"><div class="vbox" style="aspect-ratio:16/9"><video src="/filmes-ia/videos/viva-america.mp4" poster="/filmes-ia/videos/viva-america.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="Viva America"></video></div><div class="vcap"><b>Viva America</b><p>Filme sobre uma família que decide mudar para os Estados Unidos. Cenas feitas com IA.</p></div></div>
+          </div>
+        </section>
+
+        <section id="conceituais">
+          <div class="sec-h"><h2>Conceituais</h2></div>
+          <div class="vgrid tres">
+            <div class="card vcard"><div class="vbox"><video src="/trabalhos/videos/jantar-clube.mp4" poster="/filmes-ia/videos/jantar-clube.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="Jantar do Clube do Franchising"></video></div><div class="vcap"><b>Jantar do Clube do Franchising</b><p>Convite com cara de evento premium para os grandes franqueadores do Brasil, em Alphaville (SP).</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/portfolio-v/taca-derretida.mp4" poster="/portfolio-v/taca-derretida.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="A taça derretida"></video></div><div class="vcap"><b>A taça derretida</b><p>Simulação da taça da Copa virando barra de ouro.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/filmes-ia/videos/bomba-atomica.mp4" poster="/filmes-ia/videos/bomba-atomica.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="Bomba atômica"></video></div><div class="vcap"><b>Bomba atômica</b><p>Curta em que eu sou o personagem. Tudo gerado com IA.</p></div></div>
+          </div>
+        </section>
+
+        <section id="ads">
+          <div class="sec-h"><h2>Histórias ad</h2></div>
+          <div class="vgrid tres">
+            <div class="card vcard"><div class="vbox"><video src="/filmes-ia/videos/aviao.mp4" poster="/filmes-ia/videos/aviao.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="O ex no avião"></video></div><div class="vcap"><b>O ex no avião</b><p>Ela encontra o ex e a nova mulher dele no voo. História para anúncio, com personagens de IA.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/filmes-ia/videos/festa-da-filha.mp4" poster="/filmes-ia/videos/festa-da-filha.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="A festa da filha"></video></div><div class="vcap"><b>A festa da filha</b><p>O marido sai de casa e ela reaparece na festa da filha. História para anúncio, com personagens de IA.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/filmes-ia/videos/paulinho.mp4" poster="/filmes-ia/videos/paulinho.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="O filho craque"></video></div><div class="vcap"><b>O filho craque</b><p>A mãe cria o filho jogador sozinha e o pai só aparece na final. Animação cantada, para anúncio.</p></div></div>
+          </div>
+        </section>
+
+        <section id="humor">
+          <div class="sec-h"><h2>Humor com IA</h2></div>
+          <div class="vgrid tres">
+            <div class="card vcard"><div class="vbox"><video src="/assets/hidratacao.mp4" poster="/filmes-ia/videos/caze-hidratacao.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="Cazé TV · Pausa pra hidratação"></video></div><div class="vcap"><b>Cazé TV · Pausa pra hidratação</b><p>Collab com a Cazé TV.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/portfolio-v/tnt-memes.mp4" poster="/portfolio-v/tnt-memes.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="TNT Sports · Festa dos memes"></video></div><div class="vcap"><b>TNT Sports · Festa dos memes</b><p>Memes do futebol brasileiro.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/filmes-ia/videos/memphis-taco.mp4" poster="/filmes-ia/videos/memphis-taco.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="Memphis na sala do presidente"></video></div><div class="vcap"><b>Memphis na sala do presidente</b><p>Memphis Depay invade a sala com um taco para renovar com o Corinthians.</p></div></div>
+          </div>
+        </section>
+
+        <section id="famosos">
+          <div class="sec-h"><h2>Humor com famosos</h2></div>
+          <div class="vgrid tres">
+            <div class="card vcard"><div class="vbox"><video src="/filmes-ia/videos/diogo-portugal.mp4" poster="/filmes-ia/videos/diogo-portugal.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="Diogo Portugal"></video></div><div class="vcap"><b>Diogo Portugal</b><p>O humorista é substituído por uma versão de IA no próprio show.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/filmes-ia/videos/cocielo-pombos.mp4" poster="/filmes-ia/videos/cocielo-pombos.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="Cocielo"></video></div><div class="vcap"><b>Cocielo</b><p>Cocielo em versão pombo, espantando os outros.</p></div></div>
+            <div class="card vcard"><div class="vbox"><video src="/filmes-ia/videos/silvio-metaleiro.mp4" poster="/filmes-ia/videos/silvio-metaleiro.jpg" controls controlslist="nodownload" playsinline preload="none" aria-label="Rodrigo Scarpa e Ceará"></video></div><div class="vcap"><b>Rodrigo Scarpa e Ceará</b><p>Silvio metaleiro dando entrevista na rua.</p></div></div>
+          </div>
+        </section>
+
+        <section id="contato">
+          <div class="card p-cta">
+            <div><b>Anderson Brito</b><span>edição e vídeo com IA · Instagram @ander.sbrito</span></div>
+            <div class="btns"><a class="btn btn-pr" href="https://wa.me/5511992392104?text=Oi%20Anderson%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto" target="_blank" rel="noopener">Falar comigo no WhatsApp →</a></div>
+          </div>
+        </section>
+
+        <footer class="m-foot">
+          <span>© 2026 Anderson Brito · São Paulo, SP</span>
+          <span><a href="/bio/">Bio</a> · <a href="/links/">Links</a> · <a href="/portfolio">Portfólio</a> · <a href="/privacidade/">Privacidade</a></span>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <nav class="tl" aria-label="Linha do tempo da página">
+    <div class="tl-tc"><b id="tc">00:00:00;00</b><span>Portfólio</span></div>
+    <div class="tl-track">
+      <div class="tl-ruler" aria-hidden="true"></div>
+      <div class="tl-clips">
+        <a class="clip" href="#sobre" data-sec="sobre" style="--cc:var(--c-iris)"><span>Início</span></a>
+        <a class="clip" href="#historias" data-sec="historias" style="--cc:var(--c-forest)"><span>Histórias</span></a>
+        <a class="clip" href="#conceituais" data-sec="conceituais" style="--cc:var(--c-mango)"><span>Conceitos</span></a>
+        <a class="clip" href="#ads" data-sec="ads" style="--cc:var(--c-rose)"><span>Ads</span></a>
+        <a class="clip" href="#humor" data-sec="humor" style="--cc:var(--c-forest)"><span>Humor</span></a>
+        <a class="clip" href="#famosos" data-sec="famosos" style="--cc:var(--c-mango)"><span>Famosos</span></a>
+        <a class="clip" href="#contato" data-sec="contato" style="--cc:var(--c-iris)"><span>Contato</span></a>
+      </div>
+      <i class="tl-ph" id="ph" aria-hidden="true"></i>
+    </div>
+    <a class="tl-wa" href="https://wa.me/5511992392104?text=Oi%20Anderson%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="/assets/icons.svg#i-wa"/></svg></a>
+  </nav>
+
+  <script src="/assets/ab.js?v=20261226a" defer></script>
+  <script>document.addEventListener("contextmenu", function (e) { if (e.target.tagName === "VIDEO") e.preventDefault(); });</script>
+</body>
+</html>
