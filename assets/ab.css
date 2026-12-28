@@ -441,3 +441,15 @@ footer a:hover { color: var(--ink); }
 .logo .lg-ic { height: 60px; }
 @media (max-width: 640px) { .logo .wm:has(.lg-ic) { height: 46px; margin: -4px 0; } .logo .lg-ic { height: 46px; } }
 .logo .lg.lg-fgv { height: 16px; }
+
+/* celular: alvos de toque e textos mínimos */
+@media (max-width: 640px) {
+  :root { --tl-h: 68px; }
+  .tl-clips { height: 40px; }
+  .clip { font-size: 11px; }
+  .clip span[data-s]::after { font-size: 11px; }
+  .eyebrow, .partners-l { font-size: 11px; }
+  .partner { height: 40px; padding: 0 14px 0 8px; }
+  .lang { height: 40px; }
+  .m-foot a { display: inline-block; padding: 12px 4px; }
+}
