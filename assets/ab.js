@@ -120,6 +120,11 @@
   /* ── Timeline: agulha, timecode e clipe ativo seguem a rolagem ── */
   const ph = $('#ph'), tc = $('#tc'), clips = $$('.clip');
   if (ph && clips.length) {
+    /* no celular os blocos mudam de ordem; a barra acompanha */
+    const topo = c => { const s = document.getElementById(c.dataset.sec); return s ? s.getBoundingClientRect().top : Infinity; };
+    if (innerWidth <= 640 && clips.every(c => document.getElementById(c.dataset.sec))) {
+      clips.sort((a, b) => topo(a) - topo(b)).forEach((c, i) => { c.style.order = i; });
+    }
     const secs = clips.map(c => document.getElementById(c.dataset.sec));
     const fmt = p => {
       const total = p * 150, m = Math.floor(total / 60), s = Math.floor(total % 60), f = Math.floor((total % 1) * 30);

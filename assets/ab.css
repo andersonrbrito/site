@@ -453,3 +453,43 @@ footer a:hover { color: var(--ink); }
   .lang { height: 40px; }
   .m-foot a { display: inline-block; padding: 12px 4px; }
 }
+
+/* celular: primeira tela completa, sem sobra de espaço */
+@media (max-width: 640px) {
+  .banner { height: 96px; margin-top: 8px; }
+  .lang { top: 8px; right: 8px; height: 36px; }
+  #sobre { display: grid; grid-template-columns: auto 1fr; column-gap: 12px; align-items: end; margin-top: -44px; margin-bottom: 0; }
+  #sobre > * { grid-column: 1 / -1; min-width: 0; }
+  #sobre > .avatar { grid-column: 1; width: 84px; height: 84px; }
+  #sobre > .name { grid-column: 2; margin: 0 0 6px; font-size: 28px; }
+  #sobre .role { margin-top: 10px; }
+  #sobre .bio { margin-top: 10px; font-size: 15px; line-height: 1.45; }
+  #sobre .actions { grid-template-columns: 1.5fr 1.1fr .8fr; margin-top: 12px; }
+  #sobre .actions .span2 { grid-column: auto; }
+  #sobre .actions .btn { height: 44px; padding: 0 8px; font-size: 14.5px; white-space: nowrap; }
+  .layout { gap: 12px; }
+  .main > section { margin-top: 8px; }
+  .main > #parcerias, .main > .topnav { margin-top: 0; }
+  .topnav a { padding: 9px 8px; }
+  .partners { margin-top: 8px; }
+  .partner { height: 36px; }
+  .sec-h { padding-bottom: 8px; margin-bottom: 10px; }
+  .m-contato { order: 6; }
+  .m-redes { margin-top: 0; }
+  @media (max-width: 380px) { .topnav a { padding: 9px 5px; font-size: 12.5px; } }
+  /* home: serviços lado a lado, logo depois do menu */
+  .main > #parcerias { display: contents; }
+  #parcerias > .topnav { order: 2; }
+  #parcerias > .partners { order: 4; margin-top: 0; }
+  #sobre .bio .p-rep { display: none; }
+  #sobre .bio .p-rep + p { margin-top: 0; }
+  .main > #produtos { order: 3; margin-top: 0; }
+  #produtos > .sec-h { border: 0; padding: 0; margin-bottom: 8px; }
+  #produtos .grid2 { grid-template-columns: 1fr 1fr; gap: 8px; }
+  #produtos .prod { position: relative; }
+  #produtos .prod .scene { aspect-ratio: 2 / 1; }
+  #produtos .prod .scene::after { background: linear-gradient(180deg, transparent 25%, rgba(8,9,11,.92)); }
+  #produtos .prod-b { position: absolute; inset: auto 0 0; padding: 8px 10px; z-index: 1; }
+  #produtos .prod-b b { font-size: 14.5px; line-height: 1.2; }
+  #produtos .prod-b p { display: none; }
+}
