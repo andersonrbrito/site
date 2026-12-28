@@ -32,7 +32,7 @@
     '+100 mi': '100M+', 'views em 6 meses': 'views in 6 months', '10 mil': '10K', 'seguidores no IG': 'IG followers', 'Editor de vídeo com IA': 'AI video editor', 'Serviços, preços e como contratar.': 'Services, prices and how to hire.', 'Serviços, preços e como contratar': 'Services, prices and how to hire', 'Ver portfólio': 'See portfolio', 'Para tráfego pago': 'For paid traffic', 'Site': 'Website', '10+ anos': '10+ years',
     'de audiovisual': 'in film and video', 'Atual': 'Now', 'Desde 2015': 'Since 2015',
     'Conteúdo com IA generativa, do roteiro à publicação. Vídeos virais para CazéTV e TNT Sports.': 'Generative AI content, from script to publishing. Viral videos for CazéTV and TNT Sports.',
-    'Criativos, Reels, videoaulas e eventos para cerca de 200 franquias.': 'Ads, Reels, video lessons and events for about 200 franchises.',
+    'Criativos, Reels, videoaulas e eventos para franquias.': 'Ads, Reels, video lessons and events for franchises.',
     'Editor e produtor': 'Editor and producer', 'Criativos, VSL e direct response para Instagram, TikTok e YouTube.': 'Ads, VSLs and direct response for Instagram, TikTok and YouTube.',
     'FGV · Vice-Presidência': 'FGV · Vice-Presidency', 'Redes sociais, site, palestras, entrevistas e audiências públicas.': 'Social media, website, talks, interviews and public hearings.',
     'Shows, esportes, eventos e retratos.': 'Concerts, sports, events and portraits.', 'Gestão com ênfase em marketing e mídias digitais.': 'Management with a focus on marketing and digital media.',
