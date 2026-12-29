@@ -178,3 +178,4 @@ form input[type=file]{padding:10px}form input[type=file]::file-selector-button{f
 .list .dia{width:54px;height:56px;border-radius:13px}.list .dia strong{font-size:22px}.list .dia span{font-size:13px;color:inherit}
 @media(max-width:920px){.arq{grid-template-columns:1fr}.arq .ed{position:static;margin-top:0}.md-b>p{min-height:0}}
 /* links que chegam direto em uma seção */html{scroll-behavior:auto}
+/* promocao */.md-b>p.de{min-height:0;font-size:17px;margin-top:14px}.de{font-size:17px;color:var(--muted);margin-top:14px}.de+.preco{margin-top:4px}.mes{display:block;font-size:16px;font-weight:600;color:var(--matrix);margin-top:6px}.promo{display:inline-block;margin-top:14px;padding:8px 16px;border-radius:99px;border:1px solid var(--line-2);background:var(--card-2);font-size:15px;font-weight:600;color:var(--ink)}[data-promo][hidden]{display:none}
