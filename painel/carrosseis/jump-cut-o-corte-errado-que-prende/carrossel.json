@@ -1,0 +1,49 @@
+{
+  "slug": "jump-cut-o-corte-errado-que-prende",
+  "dia": "2026-12-29",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "O corte 'errado' que te prende",
+  "legenda": "Todo mundo aprende que corte bom é corte invisível. Aí você abre o YouTube e vê a imagem pulando a cada 3 segundos. Isso é jump cut.\n\nEle corta um pedaço da MESMA cena e a imagem dá um salto. Já foi erro de montador, hoje é a linguagem da internet. Serve pra uma coisa só: matar a pausa. Você fala, respira, erra, pensa, e tira tudo isso. O vídeo fica elétrico. O truque pra disfarçar o salto é mudar um pouco o zoom ou o ângulo a cada corte.\n\nVocê corta as pausas ou gosta de deixar o vídeo respirar?\n\nSalva pra testar no próximo corte e manda pra quem edita contigo.\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: conceito de jump cut na Wikipedia e o guia do Adobe Premiere Pro.",
+  "fontes": [
+    {
+      "titulo": "Jump cut - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jump_cut"
+    },
+    {
+      "titulo": "Adobe Premiere Pro - Guia do usuário",
+      "url": "https://helpx.adobe.com/br/premiere-pro/user-guide.html"
+    }
+  ],
+  "notas": "Educativo de 29/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena por lamina, nenhuma desenhada por codigo. Sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "O corte 'errado' que **te prende no vídeo**",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/jump-cut-o-corte-errado-que-prende/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Todo mundo aprende que corte bom é corte **invisível**.\n\nAí você abre o YouTube e vê a imagem pulando a cada 3 segundos. Tá errado?",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/jump-cut-o-corte-errado-que-prende/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Isso é **jump cut**: você corta um pedaço da MESMA cena e a imagem dá um salto.\n\nAntes era erro de montador. Hoje é linguagem de internet.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/jump-cut-o-corte-errado-que-prende/03.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Pra que serve? Pra **matar a pausa**.\n\nVocê fala, respira, erra, pensa, e corta tudo isso. Sobra só o que importa e o vídeo fica elétrico.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/jump-cut-o-corte-errado-que-prende/04.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "O segredo é **disfarçar o salto**: muda um pouco o zoom (punch-in) ou troca o ângulo a cada corte.\n\nO olho aceita melhor quando algo muda junto.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/jump-cut-o-corte-errado-que-prende/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Minha opinião? Pra vídeo falado, jump cut ganha do corte invisível. Mas depende do seu estilo.\n\nVocê corta as pausas ou deixa o vídeo respirar?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/jump-cut-o-corte-errado-que-prende/06.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
