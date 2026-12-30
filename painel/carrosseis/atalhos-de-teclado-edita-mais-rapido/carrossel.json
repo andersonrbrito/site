@@ -1,0 +1,43 @@
+{
+  "slug": "atalhos-de-teclado-edita-mais-rapido",
+  "dia": "2026-12-30",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Edite 2x mais rápido só com o teclado",
+  "legenda": "Editar arrastando tudo no mouse é o que mais rouba o seu tempo. Cada corte vira uma viagem até o botãozinho.\n\nComeça pelo corte no ponto da agulha (Ctrl+K no Premiere, Cmd+B no Final Cut) e pelo J K L pra navegar o vídeo sem tocar no mouse: J volta, L avança, K pausa. Depois monta um mapa dos 5 atalhos que você mais usa e cola do lado do monitor por uma semana. Vira memória muscular.\n\nNo começo parece mais devagar. Depois você edita quase no susto.\n\nQual atalho você não vive sem?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: atalhos padrão do Adobe Premiere Pro e do Final Cut Pro da Apple.",
+  "fontes": [
+    { "titulo": "Adobe Premiere Pro - Atalhos de teclado", "url": "https://helpx.adobe.com/premiere-pro/using/keyboard-shortcuts.html" },
+    { "titulo": "Apple Final Cut Pro - Atalhos de teclado", "url": "https://support.apple.com/guide/final-cut-pro/keyboard-shortcuts-ver90ba5929/mac" }
+  ],
+  "notas": "Educativo de 30/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena por lamina, nenhuma desenhada por codigo, sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "Edite **2x mais rápido** só no teclado",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/atalhos-de-teclado-edita-mais-rapido/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Editar arrastando tudo no mouse é o que mais **rouba o seu tempo**.\n\nCada corte vira uma viagem até o botãozinho.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/atalhos-de-teclado-edita-mais-rapido/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Comece pelo **corte no ponto da agulha**: Ctrl+K no Premiere, Cmd+B no Final Cut.\n\nUma tecla e o clipe parte onde você quer.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/atalhos-de-teclado-edita-mais-rapido/03.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Depois vem o **J K L**: J volta, L avança, K pausa.\n\nVocê navega o vídeo inteiro sem tocar no mouse.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/atalhos-de-teclado-edita-mais-rapido/04.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Faz um mapa dos **5 atalhos** que você mais usa e cola do lado do monitor por uma semana.\n\nVira memória muscular e não volta mais.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/atalhos-de-teclado-edita-mais-rapido/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "No começo parece mais devagar. Depois você edita quase no susto.\n\nQual atalho você não vive sem?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/atalhos-de-teclado-edita-mais-rapido/06.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

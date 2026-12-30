@@ -1,0 +1,43 @@
+{
+  "slug": "edicao-por-texto-apaga-a-palavra",
+  "dia": "2026-12-30",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Edite o vídeo apagando o texto",
+  "legenda": "Cortar 'é... então... tipo...' um por um cansa qualquer um. E tem um jeito de fazer isso lendo, como se fosse um documento de texto.\n\nChama edição por texto: o programa transcreve a sua fala e você apaga a PALAVRA. O pedaço do vídeo some junto com ela. Dá pra matar pausa, erro e repetição numa velocidade que na mão é impossível.\n\nNão troca o seu olho, o ajuste fino continua na mão. Mas pro primeiro corte de vídeo falado, é outro nível.\n\nVocê edita no texto ou ainda corta tudo na linha do tempo?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: guia de Text-Based Editing do Adobe Premiere Pro e o app Descript.",
+  "fontes": [
+    { "titulo": "Adobe Premiere Pro - Edição baseada em texto", "url": "https://helpx.adobe.com/premiere-pro/using/text-based-editing.html" },
+    { "titulo": "Descript - edição por transcrição", "url": "https://www.descript.com/" }
+  ],
+  "notas": "Educativo de 30/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena por lamina, nenhuma desenhada por codigo, sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "Edite o vídeo **apagando o texto**",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/edicao-por-texto-apaga-a-palavra/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Cortar 'é... então... tipo...' um por um **cansa qualquer um**.\n\nE se desse pra cortar lendo, igual num documento de texto?",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/edicao-por-texto-apaga-a-palavra/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Dá: chama **edição por texto**.\n\nO programa transcreve a sua fala e você apaga a PALAVRA. O pedaço do vídeo some junto com ela.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/edicao-por-texto-apaga-a-palavra/03.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Na prática você lê o texto, risca os erros, as pausas e as repetições, e o **corte acontece sozinho** na linha do tempo.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/edicao-por-texto-apaga-a-palavra/04.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Tem no **Premiere** (Text-Based Editing) e em apps como o Descript.\n\nPra vídeo falado, é o jeito mais rápido de fazer o primeiro corte.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/edicao-por-texto-apaga-a-palavra/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Não substitui o olho: o ajuste fino continua na mão. Mas pra tirar o enche-linguiça, é mágico.\n\nVocê edita no texto ou corta tudo na mão?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/edicao-por-texto-apaga-a-palavra/06.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

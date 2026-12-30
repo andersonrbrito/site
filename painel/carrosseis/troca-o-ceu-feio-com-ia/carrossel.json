@@ -1,0 +1,43 @@
+{
+  "slug": "troca-o-ceu-feio-com-ia",
+  "dia": "2026-12-30",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Troca o céu feio com IA",
+  "legenda": "Você grava uma cena linda e o céu tava estourado (aquele branco sem graça) ou nublado. Regravar nem sempre dá.\n\nA IA troca o céu pra você: ela separa o que é céu do resto da imagem e põe outro no lugar, acompanhando a luz da cena. Tem no Photoshop (Sky Replacement), no CapCut e dá pra fazer no After Effects. O pulo do gato é escolher um céu com a luz vindo do mesmo lado da sua cena, senão a sombra entrega que é montagem.\n\nUsado com cuidado, salva a gravação. Exagerou, vira cartão-postal fake.\n\nVocê trocaria o céu ou acha trapaça?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: recurso Sky Replacement do Adobe Photoshop e o editor CapCut.",
+  "fontes": [
+    { "titulo": "Adobe Photoshop - Substituição de céu (Sky Replacement)", "url": "https://helpx.adobe.com/photoshop/using/sky-replacement.html" },
+    { "titulo": "CapCut - editor de vídeo", "url": "https://www.capcut.com/" }
+  ],
+  "notas": "Educativo de 30/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena por lamina, cenas ao ar livre com antes e depois de ceu, nenhuma desenhada por codigo, sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "Troca o **céu feio** com IA",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/troca-o-ceu-feio-com-ia/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Você gravou uma cena linda e o **céu tava estourado** (aquele branco sem graça) ou nublado.\n\nRegravar? Nem sempre dá.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/troca-o-ceu-feio-com-ia/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "A IA **troca o céu** pra você.\n\nEla separa o que é céu do resto da imagem e põe outro no lugar, acompanhando a luz da cena.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/troca-o-ceu-feio-com-ia/03.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Tem no **Photoshop** (Sky Replacement), no CapCut e dá pra fazer no After Effects.\n\nVocê escolhe o céu e a ferramenta ajusta a cor do ambiente.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/troca-o-ceu-feio-com-ia/04.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "O pulo do gato: escolha um céu com a **luz vindo do mesmo lado** da sua cena.\n\nSenão a sombra entrega que é montagem.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/troca-o-ceu-feio-com-ia/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Usado com cuidado, salva a gravação. Exagerou, vira cartão-postal fake.\n\nVocê trocaria o céu ou acha trapaça?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/troca-o-ceu-feio-com-ia/06.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

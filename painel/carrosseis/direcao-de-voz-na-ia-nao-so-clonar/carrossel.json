@@ -1,0 +1,42 @@
+{
+  "slug": "direcao-de-voz-na-ia-nao-so-clonar",
+  "dia": "2026-12-30",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Clonar a voz é fácil. Dirigir é o segredo",
+  "legenda": "Você clona a sua voz na IA e ela sai sem emoção. Parece aquele leitor de PDF. Robótico.\n\nO que falta não é a voz, é a direção. Nas boas ferramentas você manda a voz sussurrar, acelerar, dar pausa, soar animada. Escreve como se fosse pra um ator: marca [sussurrando], [empolgado], vírgula pra respirar, ponto pra cortar seco. A pontuação vira respiração. Grava 2 ou 3 takes com direções diferentes e escolhe o que tem mais vida.\n\nA voz de IA não precisa soar de IA. Ela precisa de um diretor.\n\nVocê usa voz clonada nos seus vídeos ou prefere gravar?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteúdo de IA e edição.\n\nFonte: documentação de direção e configurações de voz do ElevenLabs.",
+  "fontes": [
+    { "titulo": "ElevenLabs - documentação", "url": "https://elevenlabs.io/docs" }
+  ],
+  "notas": "Educativo de 30/12/2026 (@andrstudios). 6 imagens geradas no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena por lamina, nenhuma desenhada por codigo, sem texto queimado nas imagens.",
+  "slides": [
+    {
+      "texto": "Clonar a voz é fácil. **Dirigir é o segredo**",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/direcao-de-voz-na-ia-nao-so-clonar/01.jpg", "foco": 0.5 },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Você clona a sua voz na IA e ela sai... **sem emoção**.\n\nParece aquele leitor de PDF. Robótico.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/direcao-de-voz-na-ia-nao-so-clonar/02.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "O que falta não é a voz, é a **direção**.\n\nNas boas ferramentas você manda a voz sussurrar, acelerar, dar pausa, soar animada.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/direcao-de-voz-na-ia-nao-so-clonar/03.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "Escreve como se fosse pra um ator: [sussurrando], [empolgado], vírgula pra respirar, ponto pra cortar seco.\n\nA **pontuação vira respiração**.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/direcao-de-voz-na-ia-nao-so-clonar/04.jpg", "foco": 0.5 },
+      "rodape": "segue o @andersonbrito.mp4 pra não perder os próximos →"
+    },
+    {
+      "texto": "Dá pra fazer no **ElevenLabs** e em vozes do tipo.\n\nGrava 2 ou 3 takes com direções diferentes e escolhe o que tem mais vida.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/direcao-de-voz-na-ia-nao-so-clonar/05.jpg", "foco": 0.5 }
+    },
+    {
+      "texto": "A voz de IA não precisa soar de IA. Ela precisa de um **diretor**.\n\nVocê usa voz clonada ou prefere gravar?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+      "midia": { "tipo": "imagem", "src": "/painel/carrosseis/direcao-de-voz-na-ia-nao-so-clonar/06.jpg", "foco": 0.5 },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
