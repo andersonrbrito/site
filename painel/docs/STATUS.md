@@ -103,3 +103,8 @@
 - 498 itens de https://aaryan6.github.io/ai-video-library entraram no `publico.json` pela função `aivl()` de `tools/acervo_sync.py`; nomes e textos em `tools/acervo_aivl.py`.
 - Cada item aparece na categoria do seu tipo e na coleção `aivl` (campos `c2` e `g2`). Campo `h` = prévia ao vivo em iframe isolado (`sandbox="allow-scripts"`), carregada do site do autor.
 - Arquivos completos em `/Volumes/ANDY 1TB/BANCO DE MIDIA/AI-VIDEO-LIBRARY`. As 7 skills foram instaladas em `~/.claude/skills` em 2026-12-26 (Python em `~/.cache/ai-video-skills`, Blender em `~/.cache/bpy-env`). Falta o login no omni-flow e a chave no gemini-tts.
+
+## ContabilidadE_ (2026-12-28)
+- Testado: cálculos e banco (`npm test`, 85), tela no harness com dados falsos (lançar, importar extrato duas vezes, editar, aprovar saque, celular) e agente com banco falso. Falta testar com um extrato real do Nubank.
+- **Pendente:** rodar `supabase/migrations/20261228000046_contabilidade.sql` no SQL Editor, gravar a configuração e as assinaturas (tela ou SQLs privados em `00_admin`) e publicar a função `meta`. Sem isso a tela mostra aviso e o agente não lê as tabelas.
+- Conferir todo janeiro: tabela do IRRF em `contabil.js` (hoje a de 2026) e teto do INSS na configuração.

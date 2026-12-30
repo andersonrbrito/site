@@ -375,3 +375,41 @@ describe("acervo_itens (0045)", () => {
     await expect(asUser(ownerId, () => db.query(`insert into acervo_itens (nome, descricao, categoria, imagem) values ('x', 'y', 'sons', 'https://a.com/a.png')`))).rejects.toThrow(/check constraint/);
   });
 });
+
+describe("ContabilidadE_ (0046)", () => {
+  const nova = (dia = "2027-02-22") => `insert into lancamentos (chave, dia, categoria, descricao, valor) values ('das-2027-02', '${dia}', 'das', 'DAS', 100) returning id, version`;
+  it("dono grava, estranho não vê, ninguém apaga e a chave não repete", async () => {
+    const r = (await asUser(ownerId, () => db.query<{ id: string; version: number }>(nova()))).rows[0];
+    await expect(asUser(ownerId, () => db.query(nova()))).rejects.toThrow(/unique/);
+    expect((await asUser(strangerId, () => db.query(`select * from lancamentos`))).rows.length).toBe(0);
+    await expect(asUser(strangerId, () => db.query(nova()))).rejects.toThrow(/row-level security/);
+    await expect(asUser(ownerId, () => db.query(`delete from lancamentos`))).rejects.toThrow(/permission denied/);
+    await expect(asUser(ownerId, () => db.query(`update lancamentos set status = 'pago' where id = $1`, [r.id]))).rejects.toThrow(/check constraint/);
+  });
+  it("agente: conta entra prevista, não duplica e a baixa exige a versão certa", async () => {
+    const aw = (op: string, t: string, rows: unknown, id: string | null = null, v: number | null = null) => asService(() => db.query(`select agent_write($1, $2, $3, $4, $5, $6)`, [integrationId, op, t, JSON.stringify(rows), id, v]));
+    const conta = [{ chave: "das-2027-03", dia: "2027-03-22", categoria: "das", descricao: "DAS", valor: 50, status: "pago", pago_em: "2027-03-01" }];
+    await aw("insert", "lancamentos", conta); await aw("insert", "lancamentos", conta);
+    const ler = async () => (await db.query<{ id: string; version: number; status: string; pago_em: unknown }>(`select id, version, status, pago_em from lancamentos where chave = 'das-2027-03'`)).rows;
+    const [l, ...resto] = await ler();
+    expect(resto.length).toBe(0); expect(l.status).toBe("previsto"); expect(l.pago_em).toBeNull();
+    await expect(aw("update", "lancamentos", [{ status: "pago", pago_em: "2027-03-22" }], l.id, 99)).rejects.toThrow(/conflito/);
+    await aw("update", "lancamentos", [{ status: "pago", pago_em: "2027-03-22" }], l.id, l.version);
+    expect((await ler())[0].status).toBe("pago");
+    await aw("insert", "receitas", [{ dia: "2027-02-01", valor: 10, descricao: "Teste" }]);
+    await aw("upsert", "fechamentos", [{ mes: "2027-02", resumo: "ok" }]); await aw("upsert", "fechamentos", [{ mes: "2027-02", resumo: "refeito" }]);
+    expect((await db.query<{ resumo: string }>(`select resumo from fechamentos`)).rows).toEqual([{ resumo: "refeito" }]);
+    await expect(aw("insert", "empresa_config", [{ nome: "x" }])).rejects.toThrow(/não permitida/);
+    await expect(aw("upsert", "receitas", [{ dia: "2027-02-01", valor: 10, descricao: "x" }])).rejects.toThrow(/só aceita insert/);
+  });
+  it("saque do pró-labore: só fica pago depois da aprovação, e o agente não aprova", async () => {
+    const aw = (op: string, rows: unknown, id: string | null = null, v: number | null = null) => asService(() => db.query(`select agent_write($1, $2, 'lancamentos', $3, $4, $5)`, [integrationId, op, JSON.stringify(rows), id, v]));
+    await aw("insert", [{ chave: "pro-labore-2027-02", dia: "2027-02-10", categoria: "pro_labore", descricao: "Pró-labore", valor: 80, valor_bruto: 100, aprovado_em: "2027-02-01T00:00:00Z" }]);
+    const ler = async () => (await db.query<{ id: string; version: number; status: string; aprovado_em: unknown }>(`select id, version, status, aprovado_em from lancamentos where chave = 'pro-labore-2027-02'`)).rows[0];
+    let l = await ler(); expect(l.aprovado_em).toBeNull();
+    await expect(aw("update", [{ status: "pago", pago_em: "2027-02-10", aprovado_em: "2027-02-01T00:00:00Z" }], l.id, l.version)).rejects.toThrow(/saque_aprovado/);
+    await asUser(ownerId, () => db.query(`update lancamentos set aprovado_em = now() where id = $1`, [l.id]));
+    l = await ler(); await aw("update", [{ status: "pago", pago_em: "2027-02-10" }], l.id, l.version);
+    expect((await ler()).status).toBe("pago");
+  });
+});

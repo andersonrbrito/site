@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-28 · ContabilidadE_
+- Tela nova `/contabilidade` (só o dono): entradas, contas do mês, pró-labore, impostos, caixa, meta e Fator R. Cálculos em `painel/js/contabil.js`, usados também pelo agente (`tools/contabilidade.mjs`) e pelo FinanceirO_ (câmbio e períodos).
+- Migration 0046: `empresa_config`, `lancamentos` e `fechamentos` (permissão `financeiro`). `agent_write` aceita `receitas` e `lancamentos` (só insert, sempre previsto, mais a baixa por versão) e `fechamentos` (upsert por mês). Configuração não é gravável pelo agente.
+- Função `meta`: o agente passa a ler `receitas`, `subscriptions`, `empresa_config`, `lancamentos` e `fechamentos`.
+- CNPJ, salário e metas ficam só no banco. O mock usa valores inventados.
+- Tela no formato de internet banking (`views/contabilidade.js` e `views/contabil-banco.js`), com a estrutura do Mercury: barra fina da meta com marcador no topo, saldo e resumo do mês, seções Extrato, Contas a pagar, Pró-labore, Resumo e Impostos, extrato em tabela com categoria editável na linha, gaveta lateral para lançar, editar, pagar e configurar.
+- Importação do extrato do banco em OFX ou CSV, com conferência antes de gravar. `banco_id` (único) impede importar duas vezes. O agente faz o mesmo com `extrato <arquivo> [--gravar]`.
+- Aba Assinaturas (`views/contabil-assinaturas.js`): logo, dia e próxima cobrança, preço sempre em real, com adicionar, editar e remover. Em Contas a pagar, plano anual entra inteiro só no mês em que cobra. Usa a tabela `subscriptions` (cartão cinza).
+- Os recados flutuantes ficam escondidos só nesta tela.
+- Saque do pró-labore: `lancamentos.aprovado_em`. O banco recusa marcar como pago sem aprovação, e o agente não aprova. O INSS e o IR do mês seguinte usam o valor aprovado.
+- Skill e rotina de ganhos por vídeo saíram do acervo; a 0046 arquiva as linhas no banco.
+
 ## 2026-12-22 (tarde) · AcervO_: kit, aula e posts
 - Total de 817 itens em 18 categorias (eram 622 em 16). Nenhum item saiu: conferido id por id.
 - Categorias novas: Prompts (103 do kit, 5 da página grátis e 2 do tutorial do CapCut) e Kit e aula (aula, e-book, manual, modelos de arquivo, packs de som).

@@ -1,10 +1,10 @@
 import { h, fmtDate, todayISO } from "../util.js";
 import { pageHead, alertBox, toast } from "../ui.js";
+import { PER, rates } from "../contabil.js?v=20261228c";
 
 // Financeiro: assinaturas por cartão. Roxo = pessoal, Cinza = empresa.
 // Valores em moeda estrangeira viram real pela cotação do dia (open.er-api.com, grátis e sem chave).
 const CARDS = [["cinza", "CARTÃO CINZA NUBANK", "assinaturas da empresa", "#8a8f98"], ["roxo", "CARTÃO ROXO NUBANK", "assinaturas pessoais", "#8a05be"]];
-const PER = { mensal: 1, trimestral: 3, semestral: 6, anual: 12 };
 const MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 const SYM = { BRL: "R$", USD: "US$", EUR: "€", EGP: "E£", TRY: "₺", GBP: "£" };
 const brl = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -12,11 +12,6 @@ const favicon = (d) => (d ? `https://www.google.com/s2/favicons?domain=${d}&sz=6
 const NS = "http://www.w3.org/2000/svg";
 const svg = (tag, a) => { const e = document.createElementNS(NS, tag); Object.entries(a).forEach(([k, v]) => e.setAttribute(k, v)); return e; };
 const PALETTE = ["#ff4f32", "#ff8a00", "#ffd166", "#2ec86e", "#40a9ff", "#9b6dff", "#ff6fae", "#7ad7f0", "#c0c0c0", "#ffdca9", "#6ee7b7", "#f472b6"];
-
-async function rates() {
-  try { const j = await (await fetch("https://open.er-api.com/v6/latest/BRL")).json(); return { ok: true, r: j.rates, when: j.time_last_update_utc }; }
-  catch { return { ok: false, r: { BRL: 1 } }; }
-}
 
 function donut(items) {
   const s = svg("svg", { viewBox: "0 0 120 120", class: "fdonut" }), tot = items.reduce((n, i) => n + i.v, 0) || 1;

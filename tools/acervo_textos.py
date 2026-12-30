@@ -169,7 +169,6 @@ postador|Conteúdo|Método, pilares e proibições do PostadoR_ para X e LinkedI
 tiktok-shop-avatar-ia|Conteúdo|Método de escolha de produto, volume e melhoria para vender com avatar.|Escolhe o próximo produto da Narah
 negociacao-leads|Conteúdo|Conduz conversa com lead: diagnóstico primeiro, preço depois.|Me ajuda a responder esse lead
 vidiq-youtube-data|Conteúdo|Pesquisa palavras-chave, títulos e tendências do YouTube.|Procura temas em alta de edição com IA
-ganhos-duracoes|Sistema|Preenche a duração dos vídeos na página de ganhos.|Atualiza as durações pendentes
 design-md-template|Design|Modelo de manual de estética para um perfil ou marca.|Cria o manual visual desse perfil
 refero-styles|Design|Catálogo de estilos de sites reais para inspirar tela e capa.|Acha três referências de site escuro
 awesome-design-md|Design|Coleção de manuais visuais de sites conhecidos.|Usa esse manual como base da página
