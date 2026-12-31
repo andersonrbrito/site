@@ -1,0 +1,73 @@
+{
+ "slug": "clima-no-prompt-de-video-ia",
+ "dia": "2026-12-31",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Peca chuva e neblina no video de IA",
+ "legenda": "Seu video de IA sai num dia claro e sem graca quando a cena pedia uma atmosfera? O modelo nao inventa o tempo sozinho, voce precisa descrever.\n\nVoce manda o clima no prompt e ele monta a cena em volta. Um prompt copiavel: rua a noite depois da chuva, neblina leve, pocas refletindo as luzes, ar com particulas de poeira. Um clima so, bem descrito. E o clima tambem conta historia: chuva pra drama, neblina pro misterio, poeira dourada pro nostalgico. Casa o tempo com a emocao da cena.\n\nO mesmo cenario muda de filme so mudando o clima.\n\nQual clima deixa a sua cena mais bonita?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: boas praticas de prompt de video dos geradores de IA (Runway, Kling, Veo).",
+ "fontes": [
+  {
+   "titulo": "Runway - Guia de prompt de video",
+   "url": "https://help.runwayml.com/"
+  },
+  {
+   "titulo": "Google - Guia de prompt do Veo",
+   "url": "https://deepmind.google/technologies/veo/"
+  }
+ ],
+ "notas": "Educativo 31/12/2026 (@andrstudios). 6 imagens no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, atmosfera de clima, nenhuma desenhada por codigo, sem texto queimado.",
+ "slides": [
+  {
+   "texto": "Peca **chuva e neblina** no prompt",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/clima-no-prompt-de-video-ia/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Seu video de IA sai num **dia claro e sem graca**, quando a cena pedia um clima, uma atmosfera.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/clima-no-prompt-de-video-ia/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O modelo nao inventa o tempo sozinho: voce **descreve o clima** no prompt e ele monta a cena em volta.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/clima-no-prompt-de-video-ia/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Prompt copiavel: **\"rua a noite depois da chuva, neblina leve, pocas refletindo as luzes, ar com particulas de poeira\"**. Um clima so, bem descrito.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/clima-no-prompt-de-video-ia/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+  },
+  {
+   "texto": "O clima conta historia: **chuva pra drama, neblina pro misterio, poeira dourada pro nostalgico**. Casa o tempo com a emocao da cena.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/clima-no-prompt-de-video-ia/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O mesmo cenario **muda de filme** so mudando o clima.\n\nQual clima deixa a sua cena mais bonita?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/clima-no-prompt-de-video-ia/06.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

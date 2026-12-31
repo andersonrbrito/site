@@ -1,0 +1,73 @@
+{
+ "slug": "multicam-edita-duas-cameras-como-tv",
+ "dia": "2026-12-31",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Edite 2 cameras como num programa de TV",
+ "legenda": "Gravou a mesma cena com dois celulares e ficou com dois arquivos soltos pra alinhar na mao? Da um trabalho enorme.\n\nO editor tem um modo pronto pra isso: multicamera. Voce bate uma palma no comeco das duas gravacoes, ele alinha tudo pelo som e dai voce troca de angulo com um clique, como num switcher de TV. A regra de ouro: corta no movimento ou na fala, nunca no meio de um gesto parado, e so troca de angulo quando tem motivo.\n\nDuas cameras baratas viram um programa com cara de estudio.\n\nVoce edita entrevista com uma camera so ou ja testou multicamera?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de edicao multicamera do Premiere Pro e do DaVinci Resolve.",
+ "fontes": [
+  {
+   "titulo": "Adobe - Edicao multicamera no Premiere Pro",
+   "url": "https://helpx.adobe.com/premiere-pro/using/multi-camera-editing-workflow.html"
+  },
+  {
+   "titulo": "DaVinci Resolve - Multicam",
+   "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+  }
+ ],
+ "notas": "Educativo 31/12/2026 (@andrstudios). 6 imagens no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, nenhuma desenhada por codigo, sem texto queimado.",
+ "slides": [
+  {
+   "texto": "Edite 2 cameras como num **programa de TV**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/multicam-edita-duas-cameras-como-tv/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Gravou a mesma cena com **2 celulares** (ou camera + close) e ficou com dois arquivos soltos pra sincronizar na mao?",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/multicam-edita-duas-cameras-como-tv/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "O editor tem um modo pronto pra isso: **multicamera**.\n\nEle junta os angulos e sincroniza tudo pelo audio.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/multicam-edita-duas-cameras-como-tv/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Voce bate uma **palma** no comeco das duas gravacoes. O programa alinha pelo som e dai voce **troca de angulo com um clique**, igual a um switcher de TV.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/multicam-edita-duas-cameras-como-tv/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+  },
+  {
+   "texto": "A regra de ouro: **corta no movimento ou na fala**, nunca no meio de um gesto parado. E nao fica trocando a toa, cada corte precisa de motivo.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/multicam-edita-duas-cameras-como-tv/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Duas cameras baratas viram um programa com **cara de estudio**.\n\nVoce edita entrevista com uma camera so?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/multicam-edita-duas-cameras-como-tv/06.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

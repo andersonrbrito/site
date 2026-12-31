@@ -1,0 +1,73 @@
+{
+ "slug": "denoise-tira-o-granulado-do-video-escuro",
+ "dia": "2026-12-31",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Gravou no escuro? Tira o chuvisco",
+ "legenda": "Gravou num lugar com pouca luz e o video ficou cheio de pontinhos, aquele chuvisco tremulando? Isso chama ruido, e tem conserto.\n\nNo editor voce liga o denoise de video (reducao de ruido). O pulo do gato e comecar leve: quanto mais voce limpa, mais a imagem vira plastico e perde a textura da pele. Acha o ponto em que some o chuvisco mas o rosto ainda parece real. O ideal e gravar com mais luz, mas quando nao da, o denoise com um grao de cinema de leve por cima disfarca o resto.\n\nTake salvo em vez de regravar no escuro.\n\nVoce perde take por causa de pouca luz?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de reducao de ruido de video do DaVinci Resolve e do Premiere Pro.",
+ "fontes": [
+  {
+   "titulo": "Blackmagic - Reducao de ruido no DaVinci Resolve",
+   "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+  },
+  {
+   "titulo": "Adobe - Reduzir ruido de video no Premiere Pro",
+   "url": "https://helpx.adobe.com/premiere-pro/using/reduce-noise.html"
+  }
+ ],
+ "notas": "Educativo 31/12/2026 (@andrstudios). 6 imagens no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, clima de pouca luz, nenhuma desenhada por codigo, sem texto queimado.",
+ "slides": [
+  {
+   "texto": "Gravou no escuro? Tira o **chuvisco**",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/denoise-tira-o-granulado-do-video-escuro/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Gravou num lugar com **pouca luz** e o video ficou cheio de pontinhos, aquele chuvisco tremulando?",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/denoise-tira-o-granulado-do-video-escuro/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Isso chama ruido e tem conserto: o **denoise de video** limpa os pontinhos sem apagar a cena.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/denoise-tira-o-granulado-do-video-escuro/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Comeca leve: **quanto mais voce limpa, mais a imagem vira plastico** e perde textura da pele. Acha o ponto em que some o chuvisco mas o rosto ainda parece real.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/denoise-tira-o-granulado-do-video-escuro/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+  },
+  {
+   "texto": "O ideal e gravar com **mais luz** (prevenir). Mas quando nao da, o denoise com um **grao de cinema** de leve por cima disfarca o resto.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/denoise-tira-o-granulado-do-video-escuro/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Take salvo em vez de **regravar no escuro**.\n\nVoce perde take por causa de pouca luz?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/denoise-tira-o-granulado-do-video-escuro/06.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}

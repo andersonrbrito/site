@@ -1,0 +1,73 @@
+{
+ "slug": "mascara-com-tracking-borra-rosto-ou-placa",
+ "dia": "2026-12-31",
+ "tipo": "educativo",
+ "perfil": "@andrstudios",
+ "titulo": "Borra a placa (e ela segue sozinha)",
+ "legenda": "Apareceu uma placa de carro, um rosto ou um logo que voce nao podia mostrar no meio do take. Da pra resolver sem cortar a cena inteira.\n\nVoce poe um borrao em cima e trava uma mascara nele. Sozinho o borrao fica parado e o objeto foge, entao a sacada e o rastreamento: o editor segue o movimento quadro a quadro e o borrao gruda no objeto, mesmo com a camera andando. No final confere em velocidade normal, e se o borrao atrasar num quadro voce ajusta um ponto no meio do caminho. Melhor sobrar borrao que vazar o que nao pode.\n\nDa pra censurar sem regravar nada.\n\nVoce ja teve que jogar fora um take bom por causa de um detalhe no fundo?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de mascara e rastreamento (tracking) do After Effects e do Premiere Pro.",
+ "fontes": [
+  {
+   "titulo": "Adobe - Rastreamento de mascaras no After Effects",
+   "url": "https://helpx.adobe.com/after-effects/using/tracking-masks.html"
+  },
+  {
+   "titulo": "Adobe - Mascaras e tracking no Premiere Pro",
+   "url": "https://helpx.adobe.com/premiere-pro/using/masking-tracking.html"
+  }
+ ],
+ "notas": "Educativo 31/12/2026 (@andrstudios). 6 imagens no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, placa sempre ilegivel, nenhuma desenhada por codigo, sem texto queimado.",
+ "slides": [
+  {
+   "texto": "Borra a **placa** (e ela segue sozinha)",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/mascara-com-tracking-borra-rosto-ou-placa/01.jpg",
+    "foco": 0.5
+   },
+   "capa": true,
+   "rodape": "arrasta pro lado →"
+  },
+  {
+   "texto": "Apareceu uma **placa de carro**, um rosto ou um logo que voce nao podia mostrar bem no meio do take.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/mascara-com-tracking-borra-rosto-ou-placa/02.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Poe um borrao em cima e trava uma **mascara** nele.\n\nSozinho, o borrao fica parado e o objeto foge.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/mascara-com-tracking-borra-rosto-ou-placa/03.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "A sacada e o **rastreamento (tracking)**: o editor segue o movimento quadro a quadro e o borrao gruda no objeto, mesmo com a camera andando.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/mascara-com-tracking-borra-rosto-ou-placa/04.jpg",
+    "foco": 0.5
+   },
+   "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+  },
+  {
+   "texto": "Confere no final em **velocidade normal**: se o borrao atrasar num quadro, ajusta um ponto no meio do caminho. Melhor sobrar borrao que vazar o que nao pode.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/mascara-com-tracking-borra-rosto-ou-placa/05.jpg",
+    "foco": 0.5
+   }
+  },
+  {
+   "texto": "Da pra censurar **sem cortar a cena inteira**.\n\nVoce ja regravou por causa de um detalhe no fundo?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude.",
+   "midia": {
+    "tipo": "imagem",
+    "src": "/painel/carrosseis/mascara-com-tracking-borra-rosto-ou-placa/06.jpg",
+    "foco": 0.5
+   },
+   "rodape": "comenta KIT ↓"
+  }
+ ]
+}
