@@ -34,6 +34,9 @@ async function listaMidia(base) {
   return new Set(nomes);
 }
 
+// Sem o arquivo do Mac, o post toca no player do próprio Instagram (precisa de um clique no play; alguns com música só abrem no Instagram).
+const embedDe = (l) => { const m = l.platform === "instagram" && l.url.match(/instagram\.com\/(?:[\w.]+\/)?(p|reels?|tv)\/([\w-]+)/i); return m ? `https://www.instagram.com/${/^reel/i.test(m[1]) ? "reel" : "p"}/${m[2]}/embed/` : ""; };
+
 export default async function miner({ sb, query, go, refresh }) {
   const base = baseMidia(query);
   const [tem, links, profiles] = await Promise.all([
@@ -78,7 +81,7 @@ export default async function miner({ sb, query, go, refresh }) {
     toast(ok); refresh();
   };
 
-  const temVideo = (l) => tem.has(l.id + ".mp4");
+  const temVideo = (l) => tem.has(l.id + ".mp4") || !!embedDe(l);
   // thumb do disco; se não houver, busca a capa salva no link só quando o card aparece (a lista inteira pesava uns 10 MB do Supabase por visita)
   let fila = [], timer;
   const buscaCapas = async () => {
@@ -196,10 +199,12 @@ async function reelMode({ sb, base, tem, inicio, all, collections, nav, refresh,
     return hd && ["instagram", "x", "tiktok", "youtube"].includes(pl) ? `https://unavatar.io/${pl}/${hd}` : null;
   };
   const passa = (d) => feed.scrollBy({ top: d * feed.clientHeight, behavior: "smooth" });
-  const itens = all.filter((l) => tem.has(l.id + ".mp4"));
+  const noMac = (l) => tem.has(l.id + ".mp4");
+  const itens = all.filter((l) => noMac(l) || embedDe(l));
   const copias = new Map();
   const pegaCopia = async (l) => {
     if (copias.has(l.id)) return copias.get(l.id);
+    if (!noMac(l)) return "";
     const t = await fetch(base + l.id + ".txt").then((r) => (r.ok ? r.text() : "")).then((x) => x.trim()).catch(() => "");
     copias.set(l.id, t); return t;
   };
@@ -213,19 +218,20 @@ async function reelMode({ sb, base, tem, inicio, all, collections, nav, refresh,
   const botao = (ic, rot, fn, extra = "") => h("button", { class: "rbtn " + extra, type: "button", "aria-label": rot, onclick: (e) => { e.stopPropagation(); fn(e); } }, h("span", { class: "ri" }, ic), h("small", null, rot));
 
   const slide = (l) => {
-    const v = h("video", { "data-src": base + l.id + ".mp4", "data-poster": tem.has(l.id + ".jpg") && base + l.id + ".jpg", loop: true, playsinline: true, muted: true, preload: "none" });
-    v.muted = true;
+    const mac = noMac(l);
+    const v = !mac ? h("div", { style: { position: "absolute", left: "0", right: "66px", top: "0", bottom: "0", display: "flex", alignItems: "center" } }) : h("video", { "data-src": base + l.id + ".mp4", "data-poster": tem.has(l.id + ".jpg") && base + l.id + ".jpg", loop: true, playsinline: true, muted: true, preload: "none" });
+    if (mac) v.muted = true;
     const legenda = h("p", { class: "rcopy" }, l.note || "");
     const s = h("section", { class: "rslide" },
       v,
-      h("div", { class: "rinfo" }, h("div", { class: "rautor" }, fotoDe(l) ? h("img", { class: "ravatar", src: fotoDe(l), alt: "", loading: "lazy", onerror: (e) => e.target.remove() }) : null, h("b", null, l.author || PLAT[l.platform])), h("span", { class: "rcol" }, l.collection), legenda),
+      h("div", { class: "rinfo", style: mac ? {} : { display: "none" } }, h("div", { class: "rautor" }, fotoDe(l) ? h("img", { class: "ravatar", src: fotoDe(l), alt: "", loading: "lazy", onerror: (e) => e.target.remove() }) : null, h("b", null, l.author || PLAT[l.platform])), h("span", { class: "rcol" }, l.collection), legenda),
       h("div", { class: "rside" },
         botao("♥", "Curtir", () => escolherCategoria(l, s), "like"),
         botao("⧉", "Copy", async () => {
           const t = await pegaCopia(l);
           try { await navigator.clipboard.writeText(t || l.url); toast(t ? "Copy copiada." : "Sem copy, copiei o link."); } catch { toast("Não deu pra copiar.", { kind: "err" }); }
         }),
-        botao("↓", "Baixar", async () => {
+        mac && botao("↓", "Baixar", async () => {
           const nome = `${(l.author || "garimpo").replace("@", "")}_${l.id.slice(0, 6)}.mp4`;
           let href = base + l.id + ".mp4";
           if (!LOCAL) { // de outro endereço o navegador ignora "download": baixa e entrega como arquivo
@@ -241,7 +247,12 @@ async function reelMode({ sb, base, tem, inicio, all, collections, nav, refresh,
           if (LOCAL) [".mp4", ".txt", ".jpg"].forEach((x) => fetch(base + l.id + x, { method: "DELETE" }).catch(() => {}));
           toast("Excluído do garimpo."); tirar(s);
         }, "del")),
-      h("div", { class: "rsom" }, "🔇"));
+      mac && h("div", { class: "rsom" }, "🔇"));
+    if (!mac) {
+      s.liga = () => { if (!v.firstChild) v.append(h("iframe", { src: embedDe(l), title: `Post de ${l.author || "Instagram"}`, allow: "autoplay; encrypted-media; fullscreen", scrolling: "no", style: { width: "100%", height: "100%", border: "0", background: "#fff" } })); };
+      s.desliga = () => { if (v.contains(document.activeElement)) document.activeElement.blur(); v.replaceChildren(); };
+      return s;
+    }
     s.carrega = () => pegaCopia(l).then((t) => { if (t) legenda.textContent = t; });
     s.addEventListener("click", () => {
       if (v.muted) { somLigado = true; feed.querySelectorAll("video").forEach((x) => (x.muted = false)); s.querySelector(".rsom").textContent = "🔊"; return; }
@@ -270,16 +281,24 @@ async function reelMode({ sb, base, tem, inicio, all, collections, nav, refresh,
 
   const feed = h("div", { class: "rfeed" }, ...itens.map(slide));
   // toca sozinho o vídeo que está na tela, pausa os outros, pré-carrega o próximo
-  const io = new IntersectionObserver((ents) => ents.forEach((e) => {
-    const v = e.target.querySelector("video");
-    if (e.isIntersecting) {
-      [e.target, e.target.nextElementSibling].forEach((x) => { const vv = x?.querySelector("video"); if (vv && !vv.src) x.carrega(); if (vv?.dataset.poster && !vv.poster) vv.poster = vv.dataset.poster; if (vv && !vv.src) { vv.src = vv.dataset.src; vv.preload = "auto"; } });
-      v.muted = !somLigado; v.currentTime = 0; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); });
-    } else v.pause();
+  const prepara = (x) => {
+    if (!x) return;
+    if (x.liga) return x.liga();
+    const v = x.querySelector("video"); if (!v || v.src) return;
+    x.carrega(); if (v.dataset.poster) v.poster = v.dataset.poster;
+    v.src = v.dataset.src; v.preload = "auto";
+  };
+  const io = new IntersectionObserver((ents) => [...ents].sort((a, b) => a.isIntersecting - b.isIntersecting).forEach((e) => {
+    const s = e.target, v = s.querySelector("video");
+    if (!e.isIntersecting) return s.desliga ? s.desliga() : v.pause();
+    prepara(s); prepara(s.nextElementSibling);
+    if (!v) return;
+    v.muted = !somLigado; v.currentTime = 0; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); });
   }), { root: feed, threshold: 0.6 });
   feed.querySelectorAll(".rslide").forEach((s) => io.observe(s));
   // aberto pela grade: começa no vídeo clicado
   const ini = itens.findIndex((l) => l.id === inicio);
+  prepara(feed.children[Math.max(0, ini)]);
   if (ini > 0) { const vai = (n) => (feed.clientHeight ? feed.children[ini].scrollIntoView({ block: "nearest" }) : n && requestAnimationFrame(() => vai(n - 1))); requestAnimationFrame(() => vai(60)); }
   const tecla = (e) => {
     if (!document.body.contains(feed)) return document.removeEventListener("keydown", tecla);
@@ -289,7 +308,7 @@ async function reelMode({ sb, base, tem, inicio, all, collections, nav, refresh,
   document.addEventListener("keydown", tecla);
 
   return h("div", { class: "page miner-reel" },
-    h("div", { class: "rtop" }, h("span", { class: "mono" }, `MineR_ · ${itens.length} vídeos`), h("div", { class: "grow" }),
+    h("div", { class: "rtop" }, h("span", { class: "mono" }, `MineR_ · ${itens.length} vídeos${tem.size ? "" : " · direto do Instagram"}`), h("div", { class: "grow" }),
       h("button", { class: "btn btn-ghost btn-sm", type: "button", onclick: () => nav({ grade: "1" }) }, "▦ Grade e links")),
-    itens.length ? h("div", { class: "rwrap" }, feed, h("div", { class: "rnav" }, botao("▲", "Anterior", () => passa(-1)), botao("▼", "Próximo", () => passa(1)))) : h("p", { class: "empty" }, all.length && !tem.size ? "Não consegui falar com o Mac, onde os vídeos ficam. Ligue o Mac com o painel local aberto, ou use Grade e links." : "Nenhum vídeo por aqui ainda. Veja em Grade e links."));
+    itens.length ? h("div", { class: "rwrap" }, feed, h("div", { class: "rnav" }, botao("▲", "Anterior", () => passa(-1)), botao("▼", "Próximo", () => passa(1)))) : h("p", { class: "empty" }, "Nenhum vídeo por aqui ainda. Veja em Grade e links."));
 }
