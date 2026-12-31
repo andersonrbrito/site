@@ -18,9 +18,27 @@ export function handleOf(url) {
   return m && !["p", "reel", "reels", "i", "status", "tv"].includes(m[1].toLowerCase()) ? "@" + m[1] : null;
 }
 
+// Vídeos e thumbs ficam no espelho do ANDY (tools/miner_baixar.py). No Mac (porta 8090) vêm do disco; fora dele, pelo túnel guardado em ap-mac.
+const PASTA = "aprovacoes/miner";
+const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === "8090";
+function baseMidia(query) {
+  if (LOCAL) return `/_local/${PASTA}/`;
+  let m = ""; try { if (query.mac) localStorage.setItem("ap-mac", query.mac); m = (localStorage.getItem("ap-mac") || "").replace(/\/$/, ""); } catch {}
+  return /^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(m) ? `${m}/_local/${PASTA}/` : "";
+}
+async function listaMidia(base) {
+  if (!base) return new Set();
+  const lim = new AbortController(), t = setTimeout(() => lim.abort(), 6000);
+  const nomes = await fetch(LOCAL ? "/_local/lista/miner" : base + "lista.json", { cache: "no-store", signal: lim.signal }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+  clearTimeout(t);
+  return new Set(nomes);
+}
+
 export default async function miner({ sb, query, go, refresh }) {
-  const [links, profiles] = await Promise.all([
-    sb.from("miner_links").select("id, url, platform, collection, author, note, idea, target, format, status, thumbnail_url, saved_at, version").is("archived_at", null).order("saved_at", { ascending: false }).limit(500),
+  const base = baseMidia(query);
+  const [tem, links, profiles] = await Promise.all([
+    listaMidia(base),
+    sb.from("miner_links").select("id, url, platform, collection, author, note, idea, target, format, status, saved_at, version").is("archived_at", null).order("saved_at", { ascending: false }).limit(1000),
     sb.from("miner_profiles").select("id, url, platform, handle, display_name, photo, note, followers, checked_at, version").is("archived_at", null).order("handle").limit(200),
   ]);
   if (links.error || profiles.error) return h("div", { class: "page" }, pageHead("Garimpo criativo.", "MineR_"), alertBox("Não foi possível carregar o garimpo. Atualize a página."));
@@ -32,7 +50,8 @@ export default async function miner({ sb, query, go, refresh }) {
   const today = todayISO();
   const collections = [...new Set(all.map((l) => l.collection))].sort();
   const shown = all.filter((l) => (status === "todos" || l.status === status) && (!col || l.collection === col) && (!q || `${l.url} ${l.note} ${l.author || ""}`.toLowerCase().includes(q)));
-  const nav = (patch) => { const p = new URLSearchParams({ ...(query.reel && { reel: "1" }), ...(status !== "todos" && { status }), ...(col && { col }), ...(q && { q }), ...patch }); [...p].forEach(([k, v]) => !v && p.delete(k)); go("/miner" + (p.toString() ? "?" + p : "")); };
+  const naGrade = !!(query.grade || query.novo);
+  const nav = (patch) => { const p = new URLSearchParams({ ...(naGrade && { grade: "1" }), ...(status !== "todos" && { status }), ...(col && { col }), ...(q && { q }), ...patch }); [...p].forEach(([k, v]) => !v && p.delete(k)); go("/miner" + (p.toString() ? "?" + p : "")); };
 
   // ---- formulário: colar novo link ----
   const urlIn = h("input", { class: "input", name: "url", type: "url", placeholder: "Cole o link do post, reel ou vídeo", required: true, autocomplete: "off" });
@@ -59,12 +78,31 @@ export default async function miner({ sb, query, go, refresh }) {
     toast(ok); refresh();
   };
 
+  const temVideo = (l) => tem.has(l.id + ".mp4");
+  // thumb do disco; se não houver, busca a capa salva no link só quando o card aparece (a lista inteira pesava uns 10 MB do Supabase por visita)
+  let fila = [], timer;
+  const buscaCapas = async () => {
+    const lote = fila.splice(0, 40); if (!lote.length) return;
+    const { data } = await sb.from("miner_links").select("id, thumbnail_url").in("id", lote.map((x) => x.id));
+    (data || []).forEach((d) => { const im = lote.find((x) => x.id === d.id)?.im; if (im && d.thumbnail_url) im.src = d.thumbnail_url; });
+    if (fila.length) buscaCapas();
+  };
+  const olho = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    olho.unobserve(e.target); fila.push({ id: e.target.dataset.capa, im: e.target });
+    clearTimeout(timer); timer = setTimeout(buscaCapas, 80);
+  }), { rootMargin: "300px" });
+  const imgThumb = (l) => {
+    if (tem.has(l.id + ".jpg")) return h("img", { src: `${base}${l.id}.jpg`, alt: "", loading: "lazy" });
+    const im = h("img", { alt: "", referrerpolicy: "no-referrer", dataset: { capa: l.id }, onerror: (e) => e.target.remove() });
+    olho.observe(im); return im;
+  };
+
   const card = (l) => h("article", { class: "mcard" + (l.status === "usado" ? " used" : "") },
     h("header", null, h("span", { class: "ptag p-" + l.platform }, PLAT_TAG[l.platform]), h("span", { class: "mono" }, PLAT[l.platform]),
       h("button", { class: "x", type: "button", title: "Arquivar", "aria-label": "Arquivar link", onclick: () => setLink(l, { archived_at: new Date().toISOString() }, "Link arquivado.") }, "×")),
-    h("a", { class: "thumb", href: l.url, target: "_blank", rel: "noopener" },
-      l.thumbnail_url && h("img", { src: l.thumbnail_url, alt: "", loading: "lazy", referrerpolicy: "no-referrer", onerror: (e) => e.target.remove() }),
-      h("span", { class: "play" }, "▶"), h("span", { class: "open mono" }, "Abrir ↗")),
+    h("a", { class: "thumb", ...(temVideo(l) ? { href: "#/miner?v=" + l.id } : { href: l.url, target: "_blank", rel: "noopener" }) },
+      imgThumb(l), temVideo(l) && h("span", { class: "play" }, "▶"), h("span", { class: "open mono" }, temVideo(l) ? "Assistir" : "Abrir ↗")),
     h("div", { class: "mbody" },
       h("div", { class: "mono mcol" }, h("i"), l.collection, l.author && h("span", { class: "muted" }, " · ", l.author)),
       l.note && h("p", { class: "mnote" }, l.note),
@@ -111,8 +149,8 @@ export default async function miner({ sb, query, go, refresh }) {
     p.photo || autoPhoto(p.url, p.handle) ? h("img", { src: p.photo || autoPhoto(p.url, p.handle), alt: "", loading: "lazy", referrerpolicy: "no-referrer", onerror: (e) => e.target.replaceWith(h("span", { class: "av" })) }) : h("span", { class: "av" }),
     h("div", { class: "grow", style: { minWidth: 0 } }, h("div", { class: "truncate" }, p.display_name || p.handle), h("div", { class: "muted small truncate" }, p.handle, p.followers != null ? ` · ${p.followers >= 1e6 ? (p.followers / 1e6).toFixed(1).replace(".", ",") + " mi" : p.followers >= 1e3 ? Math.round(p.followers / 1e3) + " mil" : p.followers} seguidores` : "")));
 
-  // ---- modo reel (padrão): vídeos baixados por tools/miner_baixar.py em aprovacoes/miner/<id>.mp4 ----
-  if (query.reel) return reelMode({ sb, all: shown, collections, nav, refresh, perfis: profiles.data || [] });
+  // ---- feed (padrão): rola e assiste, vídeos baixados por tools/miner_baixar.py ----
+  if (!naGrade) return reelMode({ sb, base, tem, inicio: query.v, all: shown, collections, nav, refresh, perfis: profiles.data || [] });
 
   const savedToday = all.filter((l) => dayOf(l.saved_at) === today).length;
   const last7 = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - 6 + i); const k = todayISO(d); return all.filter((l) => dayOf(l.saved_at) === k).length; });
@@ -134,7 +172,7 @@ export default async function miner({ sb, query, go, refresh }) {
       h("section", null,
         h("div", { class: "page-head" },
           h("div", null, h("div", { class: "mono eyebrow" }, "// biblioteca de referências"), h("h1", null, "Garimpo criativo.")),
-          h("button", { class: "btn btn-ghost", type: "button", onclick: () => nav({ reel: "1" }) }, "▶ Modo reel"),
+          h("button", { class: "btn btn-ghost", type: "button", onclick: () => nav({ grade: "" }) }, "▶ Feed"),
           h("button", { class: "btn", type: "button", onclick: () => { addForm.hidden = !addForm.hidden; if (!addForm.hidden) urlIn.focus(); } }, "Colar novo link ↗")),
         addForm,
         (() => { const ideas = all.filter((l) => l.idea && l.status !== "usado").slice(0, 6); return ideas.length ? hideable("miner_replicar", h("section", { class: "panel", style: { marginBottom: "16px" } },
@@ -147,10 +185,9 @@ export default async function miner({ sb, query, go, refresh }) {
           : h("p", { class: "empty" }, all.length ? "Nada com esse filtro." : "Nenhum link ainda. Cole o primeiro em “Colar novo link”."))));
 }
 
-const BUCKET = "anderson-os-arquivos", PASTA = "aprovacoes/miner";
 let somLigado = false;
 
-async function reelMode({ sb, all, collections, nav, refresh, perfis = [] }) {
+async function reelMode({ sb, base, tem, inicio, all, collections, nav, refresh, perfis = [] }) {
   const fotoDe = (l) => {
     const hd = (l.author || "").replace(/^@/, "").toLowerCase();
     const p = perfis.find((q) => (q.handle || "").replace(/^@/, "").toLowerCase() === hd);
@@ -159,25 +196,11 @@ async function reelMode({ sb, all, collections, nav, refresh, perfis = [] }) {
     return hd && ["instagram", "x", "tiktok", "youtube"].includes(pl) ? `https://unavatar.io/${pl}/${hd}` : null;
   };
   const passa = (d) => feed.scrollBy({ top: d * feed.clientHeight, behavior: "smooth" });
-  // os vídeos ficam no espelho do ANDY e só abrem no painel local do Mac (localhost:8090); o Storage não guarda mais
-  const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === "8090";
-  const loc = (n) => `/_local/${PASTA}/${n}`;
-  const nomes = LOCAL ? await fetch("/_local/lista/miner").then((r) => r.json()).catch(() => [])
-    : ((await sb.storage.from(BUCKET).list(PASTA, { limit: 1000 })).data || []).map((f) => f.name);
-  const tem = new Set(nomes);
   const itens = all.filter((l) => tem.has(l.id + ".mp4"));
-  const paths = itens.map((l) => `${PASTA}/${l.id}.mp4`);
-  const urls = new Map();
-  if (LOCAL) paths.forEach((p) => urls.set(p, "/_local/" + p));
-  else for (let i = 0; i < paths.length; i += 100) {
-    const { data } = await sb.storage.from(BUCKET).createSignedUrls(paths.slice(i, i + 100), 3600);
-    (data || []).forEach((d) => d.signedUrl && urls.set(d.path, d.signedUrl));
-  }
   const copias = new Map();
   const pegaCopia = async (l) => {
     if (copias.has(l.id)) return copias.get(l.id);
-    const t = LOCAL ? await fetch(loc(l.id + ".txt")).then((r) => (r.ok ? r.text() : "")).then((x) => x.trim()).catch(() => "")
-      : await sb.storage.from(BUCKET).download(`${PASTA}/${l.id}.txt`).then(({ data }) => (data ? data.text() : "")).then((x) => x.trim());
+    const t = await fetch(base + l.id + ".txt").then((r) => (r.ok ? r.text() : "")).then((x) => x.trim()).catch(() => "");
     copias.set(l.id, t); return t;
   };
   const tirar = (slide) => { const prox = slide.nextElementSibling || slide.previousElementSibling; slide.remove(); prox?.scrollIntoView({ behavior: "smooth" }); if (!feed.querySelector(".rslide")) refresh(); };
@@ -190,38 +213,36 @@ async function reelMode({ sb, all, collections, nav, refresh, perfis = [] }) {
   const botao = (ic, rot, fn, extra = "") => h("button", { class: "rbtn " + extra, type: "button", "aria-label": rot, onclick: (e) => { e.stopPropagation(); fn(e); } }, h("span", { class: "ri" }, ic), h("small", null, rot));
 
   const slide = (l) => {
-    const src = urls.get(`${PASTA}/${l.id}.mp4`);
-    const v = h("video", { "data-src": src, loop: true, playsinline: true, muted: true, preload: "none", poster: l.thumbnail_url || undefined });
+    const v = h("video", { "data-src": base + l.id + ".mp4", "data-poster": tem.has(l.id + ".jpg") && base + l.id + ".jpg", loop: true, playsinline: true, muted: true, preload: "none" });
     v.muted = true;
     const legenda = h("p", { class: "rcopy" }, l.note || "");
-    pegaCopia(l).then((t) => { if (t) legenda.textContent = t; });
     const s = h("section", { class: "rslide" },
       v,
       h("div", { class: "rinfo" }, h("div", { class: "rautor" }, fotoDe(l) ? h("img", { class: "ravatar", src: fotoDe(l), alt: "", loading: "lazy", onerror: (e) => e.target.remove() }) : null, h("b", null, l.author || PLAT[l.platform])), h("span", { class: "rcol" }, l.collection), legenda),
       h("div", { class: "rside" },
         botao("♥", "Curtir", () => escolherCategoria(l, s), "like"),
         botao("⧉", "Copy", async () => {
-          const t = copias.get(l.id) ?? "";
+          const t = await pegaCopia(l);
           try { await navigator.clipboard.writeText(t || l.url); toast(t ? "Copy copiada." : "Sem copy, copiei o link."); } catch { toast("Não deu pra copiar.", { kind: "err" }); }
         }),
         botao("↓", "Baixar", async () => {
           const nome = `${(l.author || "garimpo").replace("@", "")}_${l.id.slice(0, 6)}.mp4`;
-          let href = loc(l.id + ".mp4");
-          if (!LOCAL) {
-            const { data } = await sb.storage.from(BUCKET).createSignedUrl(`${PASTA}/${l.id}.mp4`, 600, { download: nome });
-            if (!data) return toast("Não foi possível baixar.", { kind: "err" });
-            href = data.signedUrl;
+          let href = base + l.id + ".mp4";
+          if (!LOCAL) { // de outro endereço o navegador ignora "download": baixa e entrega como arquivo
+            const blob = await fetch(href).then((r) => (r.ok ? r.blob() : null)).catch(() => null);
+            if (!blob) return toast("Não foi possível baixar.", { kind: "err" });
+            href = URL.createObjectURL(blob); setTimeout(() => URL.revokeObjectURL(href), 60000);
           }
           const a = h("a", { href, download: nome }); document.body.append(a); a.click(); a.remove();
         }),
         botao("↗", "Abrir", () => window.open(l.url, "_blank", "noopener")),
         botao("✕", "Excluir", async () => {
           if (!(await update(l, { archived_at: new Date().toISOString() }))) return;
-          if (LOCAL) [".mp4", ".txt"].forEach((x) => fetch(loc(l.id + x), { method: "DELETE" }).catch(() => {}));
-          sb.storage.from(BUCKET).remove([`${PASTA}/${l.id}.mp4`, `${PASTA}/${l.id}.txt`]);
+          if (LOCAL) [".mp4", ".txt", ".jpg"].forEach((x) => fetch(base + l.id + x, { method: "DELETE" }).catch(() => {}));
           toast("Excluído do garimpo."); tirar(s);
         }, "del")),
       h("div", { class: "rsom" }, "🔇"));
+    s.carrega = () => pegaCopia(l).then((t) => { if (t) legenda.textContent = t; });
     s.addEventListener("click", () => {
       if (v.muted) { somLigado = true; feed.querySelectorAll("video").forEach((x) => (x.muted = false)); s.querySelector(".rsom").textContent = "🔊"; return; }
       v.paused ? v.play() : v.pause();
@@ -252,11 +273,14 @@ async function reelMode({ sb, all, collections, nav, refresh, perfis = [] }) {
   const io = new IntersectionObserver((ents) => ents.forEach((e) => {
     const v = e.target.querySelector("video");
     if (e.isIntersecting) {
-      [e.target, e.target.nextElementSibling].forEach((x) => { const vv = x?.querySelector("video"); if (vv && !vv.src) { vv.src = vv.dataset.src; vv.preload = "auto"; } });
+      [e.target, e.target.nextElementSibling].forEach((x) => { const vv = x?.querySelector("video"); if (vv && !vv.src) x.carrega(); if (vv?.dataset.poster && !vv.poster) vv.poster = vv.dataset.poster; if (vv && !vv.src) { vv.src = vv.dataset.src; vv.preload = "auto"; } });
       v.muted = !somLigado; v.currentTime = 0; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); });
     } else v.pause();
   }), { root: feed, threshold: 0.6 });
   feed.querySelectorAll(".rslide").forEach((s) => io.observe(s));
+  // aberto pela grade: começa no vídeo clicado
+  const ini = itens.findIndex((l) => l.id === inicio);
+  if (ini > 0) { const vai = (n) => (feed.clientHeight ? feed.children[ini].scrollIntoView({ block: "nearest" }) : n && requestAnimationFrame(() => vai(n - 1))); requestAnimationFrame(() => vai(60)); }
   const tecla = (e) => {
     if (!document.body.contains(feed)) return document.removeEventListener("keydown", tecla);
     if (document.querySelector(".rdlg") || /INPUT|TEXTAREA/.test(document.activeElement?.tagName)) return;
@@ -266,6 +290,6 @@ async function reelMode({ sb, all, collections, nav, refresh, perfis = [] }) {
 
   return h("div", { class: "page miner-reel" },
     h("div", { class: "rtop" }, h("span", { class: "mono" }, `MineR_ · ${itens.length} vídeos`), h("div", { class: "grow" }),
-      h("button", { class: "btn btn-ghost btn-sm", type: "button", onclick: () => nav({ reel: "" }) }, "▦ Grade e links")),
-    itens.length ? h("div", { class: "rwrap" }, feed, h("div", { class: "rnav" }, botao("▲", "Anterior", () => passa(-1)), botao("▼", "Próximo", () => passa(1)))) : h("p", { class: "empty" }, "Nenhum vídeo baixado ainda. Rode tools/miner_baixar.py no Mac pra baixar os garimpados."));
+      h("button", { class: "btn btn-ghost btn-sm", type: "button", onclick: () => nav({ grade: "1" }) }, "▦ Grade e links")),
+    itens.length ? h("div", { class: "rwrap" }, feed, h("div", { class: "rnav" }, botao("▲", "Anterior", () => passa(-1)), botao("▼", "Próximo", () => passa(1)))) : h("p", { class: "empty" }, all.length && !tem.size ? "Não consegui falar com o Mac, onde os vídeos ficam. Ligue o Mac com o painel local aberto, ou use Grade e links." : "Nenhum vídeo por aqui ainda. Veja em Grade e links."));
 }
