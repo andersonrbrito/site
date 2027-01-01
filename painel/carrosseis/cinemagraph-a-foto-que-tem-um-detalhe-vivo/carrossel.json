@@ -1,0 +1,77 @@
+{
+  "slug": "cinemagraph-a-foto-que-tem-um-detalhe-vivo",
+  "dia": "2027-01-01",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "A foto que tem um detalhe vivo",
+  "legenda": "Tem um tipo de imagem que parece foto parada, mas um detalhe nao para de se mexer. Chama cinemagraph, e prende o olho sem a pessoa saber por que.\n\nA ideia: voce congela o quadro e deixa so uma area viva, em loop. Poe o video por cima da foto congelada e aplica uma mascara so na parte que se mexe (o cabelo ao vento, a fumaca do cafe, a agua correndo). O pulo do gato e o loop perfeito: o primeiro e o ultimo quadro precisam ser iguais, senao da um tranco feio na virada.\n\nUma foto comum vira algo hipnotico.\n\nQual foto sua ganharia um detalhe vivo?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de mascaras e animacao de quadros do After Effects, do Photoshop (linha do tempo) e do DaVinci Resolve.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Mascaras no After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/creating-masks.html"
+    },
+    {
+      "titulo": "Adobe - Animacao de quadros na linha do tempo do Photoshop",
+      "url": "https://helpx.adobe.com/photoshop/using/creating-frame-animations.html"
+    },
+    {
+      "titulo": "DaVinci Resolve - Masks e composicao",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+    }
+  ],
+  "notas": "Educativo 2027-01-01 (@andrstudios). 6 imagens no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, nenhuma desenhada por codigo, sem texto queimado.",
+  "slides": [
+    {
+      "texto": "A foto que tem um **detalhe vivo**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/cinemagraph-a-foto-que-tem-um-detalhe-vivo/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Sabe a imagem que parece **foto parada**, mas uma coisa nao para de se mexer?\n\nO cabelo ao vento, a fumaca subindo. Chama **cinemagraph**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/cinemagraph-a-foto-que-tem-um-detalhe-vivo/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "A ideia: **congela o quadro** e deixa **so uma area viva** se movendo em loop.\n\nO resto fica 100% parado.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/cinemagraph-a-foto-que-tem-um-detalhe-vivo/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Como fazer: poe o video por cima da foto congelada e aplica uma **mascara** so na parte que se mexe.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/cinemagraph-a-foto-que-tem-um-detalhe-vivo/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+    },
+    {
+      "texto": "O pulo do gato e o **loop perfeito**: o primeiro e o ultimo quadro tem que ser **iguais**.\n\nSenao da um tranco na virada.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/cinemagraph-a-foto-que-tem-um-detalhe-vivo/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Uma foto comum vira algo **hipnotico**: a pessoa para pra olhar sem saber por que.\n\nQual foto sua ganharia um detalhe vivo?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/cinemagraph-a-foto-que-tem-um-detalhe-vivo/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
