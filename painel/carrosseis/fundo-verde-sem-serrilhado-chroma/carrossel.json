@@ -1,0 +1,73 @@
+{
+  "slug": "fundo-verde-sem-serrilhado-chroma",
+  "dia": "2027-01-01",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Fundo verde sem serrilhado",
+  "legenda": "Recortar o fundo verde e facil. Ficar limpo, sem borda serrilhada e sem verde no cabelo, e que e o problema.\n\nComeca antes da edicao: o verde precisa estar parelho, bem iluminado e sem sombra, porque key ruim quase sempre vem de luz ruim. No editor, aplica o chroma key, pega o verde com o conta-gotas e ajusta. O acabamento esta em dois lugares: o spill (tira o verde refletido na pele e no cabelo) e uma borda suave de 1px.\n\nFundo verde bem feito te poe em qualquer cenario.\n\nEm que lugar voce se colocaria?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de chroma key/Ultra Key do Premiere Pro e do DaVinci Resolve.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Ultra Key (chroma key) no Premiere Pro",
+      "url": "https://helpx.adobe.com/premiere-pro/using/compositing-alpha-channels-adjusting.html"
+    },
+    {
+      "titulo": "DaVinci Resolve - Qualifier e chroma key",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+    }
+  ],
+  "notas": "Educativo 2027-01-01 (@andrstudios). 6 imagens no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, nenhuma desenhada por codigo, sem texto queimado.",
+  "slides": [
+    {
+      "texto": "Fundo verde? Tira o verde **sem serrilhado**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/fundo-verde-sem-serrilhado-chroma/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Recortar o fundo verde e facil.\n\n**Ficar limpo** e o problema: borda serrilhada e contorno verde no cabelo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/fundo-verde-sem-serrilhado-chroma/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Primeiro: o **verde tem que estar parelho**, bem iluminado e sem sombra.\n\nKey ruim quase sempre vem de luz ruim.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/fundo-verde-sem-serrilhado-chroma/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "No editor, aplica o **chroma key**, pega o verde com o **conta-gotas** e ajusta ate a borda ficar nitida.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/fundo-verde-sem-serrilhado-chroma/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+    },
+    {
+      "texto": "O segredo do acabamento: **spill** (tira o verde refletido na pele e no cabelo) e uma **borda suave** de 1px.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/fundo-verde-sem-serrilhado-chroma/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Fundo verde bem feito te poe em **qualquer cenario**.\n\nEm que lugar voce se colocaria?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/fundo-verde-sem-serrilhado-chroma/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

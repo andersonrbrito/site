@@ -1,0 +1,77 @@
+{
+  "slug": "video-de-tras-pra-frente-reverse",
+  "dia": "2027-01-01",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Roda o video de tras pra frente",
+  "legenda": "Tem um efeito que parece magica e leva 2 cliques: rodar o video de tras pra frente.\n\nO suco volta pro copo, o salto vira pouso, o confete sobe de novo. E so clicar no clipe, abrir velocidade/duracao e marcar inverter (no CapCut e reverter). O detalhe que quase todo mundo esquece: o audio ao contrario fica esquisito, entao muta o som original e poe um efeito sonoro por cima.\n\nUm clipe comum vira efeito que segura o dedo na tela.\n\nQual cena sua ficaria boa de tras pra frente?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de velocidade/reverter do Premiere Pro, DaVinci Resolve e CapCut.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Alterar velocidade e reverter clipe no Premiere Pro",
+      "url": "https://helpx.adobe.com/premiere-pro/using/duration-speed.html"
+    },
+    {
+      "titulo": "DaVinci Resolve - Retime e reverse",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+    },
+    {
+      "titulo": "CapCut - Reverter video",
+      "url": "https://www.capcut.com/"
+    }
+  ],
+  "notas": "Educativo 2027-01-01 (@andrstudios). 6 imagens no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, nenhuma desenhada por codigo, sem texto queimado.",
+  "slides": [
+    {
+      "texto": "Roda o video de **tras pra frente**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/video-de-tras-pra-frente-reverse/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Todo editor tem um botao que **inverte o clipe**.\n\nO que acontece por ultimo passa a acontecer primeiro.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/video-de-tras-pra-frente-reverse/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Serve pra **momento magico**: o suco que volta pro copo, o salto que vira pouso, o confete que sobe de novo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/video-de-tras-pra-frente-reverse/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Como fazer: clica no clipe, abre **velocidade / duracao** e marca **inverter**.\n\nNo CapCut e o botao **reverter**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/video-de-tras-pra-frente-reverse/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+    },
+    {
+      "texto": "O pulo do gato: o **audio ao contrario fica estranho**.\n\nMuta o som original e poe um efeito sonoro por cima.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/video-de-tras-pra-frente-reverse/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Um clipe comum vira **efeito que prende o dedo**.\n\nQual cena sua ficaria boa de tras pra frente?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/video-de-tras-pra-frente-reverse/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

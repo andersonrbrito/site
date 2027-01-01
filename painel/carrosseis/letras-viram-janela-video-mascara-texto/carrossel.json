@@ -1,0 +1,77 @@
+{
+  "slug": "letras-viram-janela-video-mascara-texto",
+  "dia": "2027-01-01",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "As letras viram janela pro seu video",
+  "legenda": "Aquela abertura em que a palavra e recortada e o video aparece por dentro das letras? Chama mascara de texto, e e mais simples do que parece.\n\nVoce poe o texto em cima do video e aplica a mascara por fosco/alfa (track matte). No CapCut e mascara ou misturar. Onde tem letra, aparece o video; o resto fica no fundo. Dica: fonte bem grossa e curta funciona melhor, porque letra fina quase nao mostra o video.\n\nDa cara de abertura de cinema em 1 minuto.\n\nVai testar essa abertura em qual video?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de track matte/mascara do Premiere Pro, DaVinci Resolve e CapCut.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Efeitos de track matte no Premiere Pro",
+      "url": "https://helpx.adobe.com/premiere-pro/using/superimposing-mattes.html"
+    },
+    {
+      "titulo": "DaVinci Resolve - Masks e mattes",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+    },
+    {
+      "titulo": "CapCut - Mascara de texto",
+      "url": "https://www.capcut.com/"
+    }
+  ],
+  "notas": "Educativo 2027-01-01 (@andrstudios). 6 imagens no ChatGPT (Codex) com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, nenhuma desenhada por codigo. A palavra MAR na lamina 1 faz parte da demonstracao da tecnica (PT-BR).",
+  "slides": [
+    {
+      "texto": "As **letras** viram janela pro video",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/letras-viram-janela-video-mascara-texto/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Sabe aquela abertura em que o **texto e recortado** e mostra o video por dentro?\n\nChama **mascara de texto**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/letras-viram-janela-video-mascara-texto/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O texto vira uma **forma vazada**: onde tem letra, aparece o video; o resto fica no fundo.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/letras-viram-janela-video-mascara-texto/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Como fazer: poe o texto **em cima** do video e aplica **mascara por fosco/alfa** (track matte).\n\nNo CapCut e **mascara** ou **misturar**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/letras-viram-janela-video-mascara-texto/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+    },
+    {
+      "texto": "Dica: **fonte bem grossa e curta** funciona melhor.\n\nLetra fina quase nao mostra o video.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/letras-viram-janela-video-mascara-texto/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Uma abertura dessas da **cara de profissional** em 1 minuto.\n\nVai testar em qual video?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/letras-viram-janela-video-mascara-texto/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
