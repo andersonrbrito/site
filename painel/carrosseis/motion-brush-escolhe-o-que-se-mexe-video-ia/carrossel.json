@@ -1,0 +1,73 @@
+{
+  "slug": "motion-brush-escolhe-o-que-se-mexe-video-ia",
+  "dia": "2027-01-02",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Escolha so o que se mexe no video de IA",
+  "legenda": "Quando voce gera um video de IA e deixa a ferramenta decidir tudo, ela mexe em tudo: o rosto derrete, o fundo entorta, vira aquele sonho estranho. O pincel de movimento resolve isso.\n\nA ideia e pintar so a area que pode se mexer (o cabelo, a fumaca, o tecido) e marcar a direcao pra onde ela vai. O resto do quadro fica travado. Depois voce confere o mapa de movimento: se so a parte pintada se move, ta certo; se vazou pro resto, diminui a area. Menos movimento, mais controle.\n\nO resultado parece vivo, mas calmo. So a fumaca do cafe subindo.\n\nQual cena sua pediria so um detalhe em movimento?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao do recurso de Motion Brush do Runway e do Kling.",
+  "fontes": [
+    {
+      "titulo": "Runway - Motion Brush",
+      "url": "https://runwayml.com"
+    },
+    {
+      "titulo": "Kling AI - controle de movimento",
+      "url": "https://klingai.com"
+    }
+  ],
+  "notas": "Educativo 2027-01-02 (@andrstudios). 6 imagens no ChatGPT com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, nenhuma desenhada por codigo, sem texto queimado.",
+  "slides": [
+    {
+      "texto": "Escolha **so o que se mexe** no video de IA",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/motion-brush-escolhe-o-que-se-mexe-video-ia/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Voce gera um video de IA e **tudo** se mexe junto.\n\nO rosto derrete, o fundo entorta, vira aquele **sonho estranho**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/motion-brush-escolhe-o-que-se-mexe-video-ia/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O truque e o **pincel de movimento** (motion brush).\n\nVoce **pinta so a area** que pode se mexer: o cabelo, a fumaca, o tecido.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/motion-brush-escolhe-o-que-se-mexe-video-ia/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Depois voce marca **a direcao**: pra onde aquela area vai.\n\nO resto do quadro fica **travado**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/motion-brush-escolhe-o-que-se-mexe-video-ia/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+    },
+    {
+      "texto": "Confere o **mapa de movimento**: se so a parte pintada se mexe, ta certo.\n\nSe vazou pro resto, **diminui a area**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/motion-brush-escolhe-o-que-se-mexe-video-ia/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Resultado: um video que parece **vivo**, mas calmo. So a fumaca do cafe subindo.\n\nQual cena sua pediria so um detalhe em movimento?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/motion-brush-escolhe-o-que-se-mexe-video-ia/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

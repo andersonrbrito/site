@@ -1,0 +1,73 @@
+{
+  "slug": "desfoca-o-fundo-depois-de-gravar",
+  "dia": "2027-01-02",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Desfoca o fundo depois de gravar",
+  "legenda": "Gravou com o fundo bagunçado? Caixa, cabo, coisa no canto roubando a atencao? Da pra resolver na edicao, sem regravar nada.\n\nVoce recorta a pessoa com uma mascara e aplica o desfoque so no fundo: a pessoa fica nitida e o resto borra, simulando aquela profundidade de campo de lente boa. Duas coisas decidem se fica bom. A dose: pouco nao muda nada, demais fica falso; o natural e um borrao suave. E o rastreamento: a mascara tem que acompanhar voce quando se mexe, senao o recorte gruda no cabelo e entrega o truque.\n\nAi o fundo vira um borrao cinematografico e o olho vai direto em voce.\n\nSeus videos ganhariam com esse desfoque?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de mascaras e desfoque do After Effects e do recurso Magic Mask do DaVinci Resolve.",
+  "fontes": [
+    {
+      "titulo": "Adobe - After Effects (mascaras e desfoque)",
+      "url": "https://helpx.adobe.com/after-effects.html"
+    },
+    {
+      "titulo": "DaVinci Resolve - Magic Mask",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+    }
+  ],
+  "notas": "Educativo 2027-01-02 (@andrstudios). 6 imagens no ChatGPT com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, nenhuma desenhada por codigo, sem texto queimado.",
+  "slides": [
+    {
+      "texto": "Desfoca o fundo **depois de gravar**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/desfoca-o-fundo-depois-de-gravar/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Gravou com o fundo **bagunçado**?\n\nCaixa, cabo, coisa no canto **roubando a atencao**? Da pra resolver na edicao.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/desfoca-o-fundo-depois-de-gravar/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Voce **recorta** a pessoa (mascara) e aplica o desfoque **so no fundo**.\n\nA pessoa fica nitida, o resto borra.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/desfoca-o-fundo-depois-de-gravar/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Cuidado com a **dose**: pouco nao muda nada, demais fica falso.\n\nO natural e um borrao **suave**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/desfoca-o-fundo-depois-de-gravar/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+    },
+    {
+      "texto": "O pulo do gato: a mascara tem que **acompanhar** voce quando se mexe.\n\nRecorte preso no cabelo **entrega o truque**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/desfoca-o-fundo-depois-de-gravar/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Ai o fundo vira um **borrao cinematografico** e o olho vai direto em voce.\n\nSeus videos ganhariam com esse desfoque?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/desfoca-o-fundo-depois-de-gravar/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

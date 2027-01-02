@@ -1,0 +1,73 @@
+{
+  "slug": "erro-de-continuidade-raccord-no-corte",
+  "dia": "2027-01-02",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "O erro de continuidade que estraga o corte",
+  "legenda": "Tem um erro que faz o corte parecer amador e quase ninguem sabe nomear. Voce corta de uma tomada pra outra e alguma coisa pula: o copo muda de lugar, a mao troca de lado, o cafe que estava cheio aparece vazio. Chama erro de raccord, de continuidade.\n\nPra achar, compara o ultimo quadro da tomada A com o primeiro da B: a posicao do corpo e dos objetos tem que bater. A solucao mais facil e cortar no meio de um movimento, ou entrar com um plano de apoio (cutaway) entre as duas tomadas, que disfarca o salto. Ai o corte fica invisivel e o olho segue a acao sem perceber o talho.\n\nPequeno detalhe, diferenca enorme no resultado.\n\nJa pegou um desses nos seus videos?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de edicao e cortes do Premiere Pro e do DaVinci Resolve.",
+  "fontes": [
+    {
+      "titulo": "Adobe - Premiere Pro (edicao e cortes)",
+      "url": "https://helpx.adobe.com/premiere-pro.html"
+    },
+    {
+      "titulo": "DaVinci Resolve - edicao",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+    }
+  ],
+  "notas": "Educativo 2027-01-02 (@andrstudios). 6 imagens no ChatGPT com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, nenhuma desenhada por codigo, sem texto queimado.",
+  "slides": [
+    {
+      "texto": "O erro de continuidade que **estraga o corte**",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/erro-de-continuidade-raccord-no-corte/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Voce corta de uma tomada pra outra e algo **pula**:\n\no copo muda de lugar, a mao troca de lado. Chama **erro de raccord**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/erro-de-continuidade-raccord-no-corte/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O pior e que quase ninguem sabe dizer o que errou.\n\nSo **sente** que o corte ficou esquisito.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/erro-de-continuidade-raccord-no-corte/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Pra achar: compara o **ultimo quadro** da tomada A com o **primeiro** da B.\n\nPosicao do corpo e dos objetos tem que **bater**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/erro-de-continuidade-raccord-no-corte/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+    },
+    {
+      "texto": "A solucao mais facil: **corta no meio de um movimento**, ou entra com um **plano de apoio** (cutaway) entre as duas tomadas.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/erro-de-continuidade-raccord-no-corte/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Ai o corte fica **invisivel**: o olho segue a acao sem perceber o talho.\n\nJa pegou um desses nos seus videos?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/erro-de-continuidade-raccord-no-corte/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}

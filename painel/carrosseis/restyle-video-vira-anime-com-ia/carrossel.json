@@ -1,0 +1,73 @@
+{
+  "slug": "restyle-video-vira-anime-com-ia",
+  "dia": "2027-01-02",
+  "tipo": "educativo",
+  "perfil": "@andrstudios",
+  "titulo": "Transforme seu video em anime com IA",
+  "legenda": "Da pra gravar um video normal, do seu jeito, e a IA redesenhar cada quadro no traco de anime seguindo o seu movimento. O pulo do gato e como voce pede.\n\nO segredo e dar duas coisas pra IA: o seu video e uma referencia de estilo, um frame do anime que voce quer imitar. Sem a referencia, ela inventa um traco qualquer; com ela, o seu video adota aquele estilo. O erro mais comum e o rosto ficar fervendo, mudando a cada quadro, aquele flicker. Quanto mais coerencia entre os quadros voce pede, mais estavel fica.\n\nAi o seu video vira uma abertura de anime. Teu rosto, teu movimento, outro mundo.\n\nQue estilo de anime voce colocaria no seu video?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).\nSegue @andersonbrito.mp4 e @andrstudios pra mais conteudo de IA e edicao.\n\nFonte: documentacao de video para video (restyle) do Runway e do DomoAI.",
+  "fontes": [
+    {
+      "titulo": "Runway - Video to Video",
+      "url": "https://runwayml.com"
+    },
+    {
+      "titulo": "DomoAI - restyle de video",
+      "url": "https://domoai.app"
+    }
+  ],
+  "notas": "Educativo 2027-01-02 (@andrstudios). 6 imagens no ChatGPT com o rosto do Anderson (character sheet), oculos claros mantidos, uma cena diferente por lamina, nenhuma desenhada por codigo, sem texto queimado.",
+  "slides": [
+    {
+      "texto": "Transforme seu video em **anime** com IA",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restyle-video-vira-anime-com-ia/01.jpg",
+        "foco": 0.5
+      },
+      "capa": true,
+      "rodape": "arrasta pro lado →"
+    },
+    {
+      "texto": "Grava **normal**, do seu jeito.\n\nA IA pega o seu video e **redesenha** cada quadro no **traco de anime**, seguindo o seu movimento.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restyle-video-vira-anime-com-ia/02.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "O segredo e dar **duas coisas**:\n\no seu video + uma **referencia de estilo** (um frame do anime que voce quer imitar).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restyle-video-vira-anime-com-ia/03.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Sem referencia, a IA inventa um traco qualquer.\n\nCom ela, o seu video **adota aquele estilo**.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restyle-video-vira-anime-com-ia/04.jpg",
+        "foco": 0.5
+      },
+      "rodape": "segue o @andersonbrito.mp4 pra nao perder os proximos →"
+    },
+    {
+      "texto": "O erro comum: o rosto fica **fervendo**, mudando a cada quadro (flicker).\n\nQuanto mais **coerencia** voce pede, mais estavel fica.",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restyle-video-vira-anime-com-ia/05.jpg",
+        "foco": 0.5
+      }
+    },
+    {
+      "texto": "Ai seu video vira uma **abertura de anime**. Teu rosto, teu movimento, outro mundo.\n\nQue estilo de anime voce colocaria no seu video?\n\nComenta KIT que eu te mando o link do Kit Editar com Claude (andersonbrito.com/editar-com-claude.html).",
+      "midia": {
+        "tipo": "imagem",
+        "src": "/painel/carrosseis/restyle-video-vira-anime-com-ia/06.jpg",
+        "foco": 0.5
+      },
+      "rodape": "comenta KIT ↓"
+    }
+  ]
+}
